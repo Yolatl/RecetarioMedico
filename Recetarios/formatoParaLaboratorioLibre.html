@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitud de estudios clínicos</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+</head>
+
+<body onload="iniciar(3)">
+  <header>
+    <div id="titulo">
+      <section id="cajacanvas">
+        <canvas id="canvas" width="200" height="160"></canvas>
+      </section>
+    </div>
+    <div id="Texto">
+      <p id="nomMed"></p>
+      <p id="datosMed"></p>
+      <p id="especialidad"></p>
+      <p id="escuela"></p>
+      <hr>
+      <hr>
+      <hr>
+      <div id="DGral">
+        <div id="Grales">
+          <p id="fecha">Fecha de prescripción</p>
+          <p id="nomp">Nombre </p>
+        </div>
+        <div id="asto"></div>
+      </div>  
+      <div id="SeccImp">
+        <a href="#Imp">*Mandar a impresión</a>
+      </div> 
+    </div>
+  </header><br>
+  <p id="indica">Rx</p>
+  <p id="solicita">Favor de realizar los siguientes estudios:</p>
+  <div id="Prescripcion">
+    <textarea id="presc1" cols="80" rows="30"
+      placeholder="Escriba aquí los estudios a solicitar(hasta dieciséis)"></textarea>
+  </div>
+  <div id="pDx"></div>
+  <div id="Final1">
+    <div id="localizacion">
+    <hr>
+    <p id="domicilio1"></p><br>
+    <p id="telefonoD"></p><br>
+  </div>
+  <div id="Hosp1">
+    <img src="../Imagenes/EscudoMed.png" width="80" height="80">
+  </div>
+  <section>
+    <div id="SeccImpr">
+      <a name="Imp">
+          <button type="button" onclick="imprimeC()">Imprimir documento</button>
+      </a>
+    </div>
+  </section>
+  <script src="../JS/Funciones.js"></script>
+  </footer>
+</html>

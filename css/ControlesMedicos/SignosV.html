@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <title>API IndexedDB</title>
+  <link rel="stylesheet" href="SigVit.css">
+  <script src="SigVit.js"></script>
+</head>
+
+<body onload="iniciar()">
+  <div id="Generales">
+      <div id="lblNombre">Nombre de pila del paciente: </div>&nbsp;&nbsp;
+    </div> 
+  <div id="titulo">Formato para introducir datos de pacientes</div>
+  <br>
+  <div id="datos">
+    <section id="cajaformulario">
+      <form name="formulario">
+          <div id="SigVit">
+            <button type="button" id="btnIndica" name="recetas" onclick="meteMed()">Investigar los signos vitales </button><br><br>
+            <label id="lblFC">Frecuencia Cardíaca&nbsp;<input type="number" id="inpFC" name="SV" min="10" max="320">&nbsp;por minuto&nbsp;&nbsp;</label>
+            <label id="lblFR">Frecuencia respiratoria&nbsp;<input type="number" id="inpFR"name="SV" min="5" max="60">&nbsp;por minuto&nbsp;&nbsp;</label>
+            <label id="lblTemp">Temperatura&nbsp;<input type="number" id="inpTemp"name="SV" min="32" max="45">&nbsp;grados centígrados&nbsp;&nbsp;</label>
+            <label id="lblTAS">Tensión arterial sistólica&nbsp;<input type="number" id="inpTAS"name="SV" min="20" max="350">&nbsp;mm de Hg&nbsp;&nbsp;</label><br><br>
+            <label id="lblTAD">Tensión arterial diastólica&nbsp;<input type="number" id="inpTAD"name="SV"min="5" max="160">&nbsp;mm de Hg&nbsp;&nbsp;&nbsp;</label>
+            <label id="lblPeso">Peso&nbsp;<input type="number" id="inpPeso"name="SV" min="2" max="450">&nbsp;Kg&nbsp;&nbsp;&nbsp;</label>
+            <label id="lblEstatura">Estatura&nbsp;<input type="number" id="inpEst"name="SV" min=".12" max="3">&nbsp; Metros&nbsp;&nbsp;&nbsp;</label>
+            <label id="lblSatO2">Saturación de óxigeno&nbsp;<input type="number" id="inpSatO2"name="SV" min="2" max="119">&nbsp;%&nbsp;&nbsp;</label>
+            <label id="lblGlicemiaC">Glicemia capilar&nbsp;<input type="number" id="inpGlicC" name="SV" min="2" max="700">&nbsp;mg/dl&nbsp;&nbsp;</label><br><br>
+            <button type="button" id="btnGuarda" name="recetas" onclick="RevSV()">Guarda los signos vitales</button><br><br>
+          </p>
+        </div>
+      </form>
+    </section>
+  </div>
+  <div id="Resultados">
+    <section id="cajadatos">
+      <p>Información no disponible</p>
+    </section>
+  </div>
+ 
+  </div>
+</body>
+
+</html>

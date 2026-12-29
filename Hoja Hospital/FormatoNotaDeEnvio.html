@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es" >
+	<head>
+		<title>Formato de nota de envio</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta name="description" content="Este es un documento de historia clínica en HTML5">			
+		<link rel="Icon" href="EscudoMed.png" type ="image/png" size="20x20">
+		<linK rel="stylesheet" href="../css/estilosRQ.css">
+		<script src="../JS/Funciones.js"></script>
+	</head>
+	<body onload="iniciar(7)">
+		<div id="Describe">Hoja de nota de envio </div>
+		 <header>
+		<div id="Describe">
+			<div id="Texto">
+				<a href="../Imagenes/SistemasYSalud.png"><img src="../Imagenes/SistemasYSalud.png" width="100" height="115"></a>
+			</div>
+			<div id="titulo">
+				
+			</div>
+		</div><br>
+	</header>
+	<script>
+      localStorage.setItem("Dieta","Hoja de contestación de interconsulta");
+	</script>
+	<main>
+		<div id="Grales">
+			<form id="miFormulario">
+				<div id="fechDoc"></div>
+			</form>
+		|	<div id="SeccImp">
+        		<a href="#Imp">*Mandar a impresión</a>
+    		</div><br>
+		</div>
+	</main>
+		<form id="ficha">
+			<b>1.- Datos generales (ficha de identificación)</b>
+		</form>
+		<section id="Grales">
+			<form name="fichaId" method="get" action="procesar.php">
+				<label id="nomp"></label>&nbsp;&nbsp;<br>
+				Domicilio <input type="text" name="Ficha" id="domEsc" size="35" required />&nbsp;
+				Alcaldía <input type="textos" name="Ficha" id="delEsc" size="35" value="Álvaro Obregón" /><br>				
+				Teléfono: <label id="telEsc">...</label>&nbsp;&nbsp;
+				Religión <input type="text" name="Ficha" id="RelEsc" Size="20" /> <br>
+				Lugar de nacimiento <input type="text" name="Ficha" id="LugNacPac" size="40" required />
+				&emsp;&emsp;&nbsp;
+				Fecha de nacimiento <label vane="Ficha" id="fechNacP"></label><br>
+				<hr>
+			</form><br>
+		</section>
+		<div id="Motivos">
+			<h3>1.-Señale los motivos de envio del paciente</h3>
+			<h5><textarea name="padAct" placeholder="Escriba el motivo de envio" rows="3" cols="110"></textarea>
+		</div>
+
+		<section>
+			<form name="padAct" method="get" action="procesar:algo">
+				<h3>2.-Señale sintomatología actual, (Interrogatorio)</h3>
+				<h5><textarea name="padAct" placeholder="Escriba los síntomas actuales" cols="110"
+						rows="3"></textarea> </h5>
+			</form>
+		</section><br>
+		<h3><b>3-Examen físico:</b></h3>
+		<section id="sigVita">
+			<form name="sigVit" method="get" action="procesar:php">
+				<h5 align="center">Signos vitales
+					<table align="center">
+						<font>
+							<tr align="center">
+								<th>Temperatura&nbsp;</th>
+								<th>Frec. Card..&nbsp;</th>
+								<th>Frec. Resp..&nbsp;</th>
+								<th>T.A.Sistólica.&nbsp;</th>
+								<th>T.A.Diastólica.&nbsp;</th>
+								<th>Grupo y rH.&nbsp;</th>
+								<th>Peso en Kg.&nbsp;</th>
+								<th>Estatura en M.&nbsp;</th>
+							</tr>
+							<tr>
+								<td><input type="number" name="sigVit" id="tempPac" size="4" /></td>
+								<td><input type="number" name="sigVit" id="fCPac" size="3" /></td>
+								<td><input type="number" name="sigVit" id="fRPac" size="3" /></td>
+								<td><input type="number" name="sigVit" id="tA1Pac" size="3" /></td>
+								<td><input type="number" name="sigVit" id="tA2Pac" size="3" /></td>
+								<td><input type="text" name="sigVit" id="GpoSPac" size="5" /></td>
+								<td><input type="number" name="sigVit" size="3" id="peso" /></td>
+
+								<td><input type="number" name="sigVit" size="4" id="estatura" /></td>
+							</tr>
+					</table>
+				</h5>
+				<h4>Observaciones de los Signos vitales<br>
+					<textarea name="Comentario" id="txCSV" placeholder="Escriba aquí su resumen" cols="110" rows="2"
+						onclick="calcIMC()"></textarea>
+						<script>
+							function calcIMC() {
+								let numInc = 0;
+								let hipT = "";
+								let fcP = "";
+								let frP = "";
+								let tasP = "";
+								let tadP = "";
+								let imc = "";
+								let gpoRH = "";
+								let resumen = "";
+								let p = 0;
+								let e2 = 0;
+								let tempP = parseFloat(document.getElementById("tempPac").value);
+								let frecCard = parseFloat(document.getElementById("fCPac").value);
+								let frecResp = parseFloat(document.getElementById("fRPac").value);
+								let tSist = parseFloat(document.getElementById("tA1Pac").value);
+								let tDias = parseFloat(document.getElementById("tA2Pac").value);
+								let gpo = document.getElementById("GpoSPac");
+								p = parseFloat(document.getElementById("peso").value);
+								e2 = parseFloat(document.getElementById("estatura").value);
+								if (tempP >= 37.3) {
+									hipT = ", presenta hipertermia que debe investigarse, antes de proceder, sí no es está la razón de la solicitud";
+									numInc = numInc + 1
+								} else if (tempP <= 35.8) {
+									hipT = ", presenta hipotermia que debe investigarse";
+									numInc = numInc + 1
+								} else if (tempP >= 38) {
+									hipT = ", presenta fiebre, que deberá investigarse la causa antes de una intervención, sí no es, está la razón de la solicitud"
+									numInc = numInc + 1
+								}
+								if (numInc == 1) {
+									hipT = "El paciente " + hipT
+								}
+								if (frecCard >= 101) {
+									fcP = ", presenta taquicardia; que debe investigarse";
+									numInc = numInc + 1;
+								} else if (frecCard <= 50) {
+									fcP = ", presenta bradicardia; que debe investigarse";
+									numInc = numInc + 1;
+								}
+								if (numInc == 1 && fcP != "") {
+									fcP = "El paciente " + fcP;
+								}
+								if (frecResp >= 22) {
+									frP = ", presenta taquipnea; que debe investigarse";
+									numInc = numInc + 1;
+								} else if (frecResp <= 12) {
+									frP = ", presenta bradipnea; que debe investigarse ";
+									numInc = numInc + 1;
+								}
+								if (numInc == 1 && frP != "") {
+									frP = "El paciente " + frP;
+								}
+								if (tSist >= 150) {
+									tasP = ", presenta elevación de la TA sistólica que debe controlarse";
+									numInc = numInc + 1;
+								} else if (tSist <= 89) {
+									tasP = ", presenta disminución de la TA sistólica que debe investigarse ";
+									numInc = numInc + 1;
+								}
+								if (numInc == 1 && tasP != "") {
+									tasP = "El paciente " + tasP;
+								}
+								if (tDias >= 89) {
+									tadP = ", presenta hipertensión arterial diastólica descompensada";
+									numInc = numInc + 1;
+								} else if (tDias <= 40) {
+									tadP = ", presenta disminución de la TA diastólica en " + tDias + " se sugiere investigar posibles causas patológicas, y controlar";
+									numInc = numInc + 1;
+								}
+								if (numInc == 1 && tadP != "") {
+									tadP = "El paciente " + tadP;
+								}
+								if (gpoRH === "") {
+									gpoRH = " Se sugiere solicitar determinación de Grupo sanguíneo y rH";
+								}
+								if (p >= 1 && e2 >= 0.1) {
+									imc = p / (e2 * e2);
+									imc = imc.toString();
+									imc = imc.substr(0, 5);
+									imc = "Índice de masa corporal de " + imc;
+								} else {
+									imc = "Convendría conocer el peso y la talla del paciente, para calcular índice de masa corporal";
+								}
+								if (numInc <= 1) {
+									resumen = imc + gpoRH;
+								} else {
+									resumen = hipT + " " + fcP + frP + tasP + tadP + gpoRH + ", " + imc
+								}
+								let tx1 = document.getElementById("txCSV");
+								tx1.innerHTML = resumen
+						}
+					</script>
+				</h4>
+			</form>
+		</section>
+		<form name="padAct" method="get" action="procesar:algo"><br><br>
+			<h3>4.-Breve resumen de la exploración física general</h3>
+			<h5>
+				<textarea name="padAct" placeholder="Escriba aquí su resumen" cols="110" rows="5"></textarea>
+			</h5>
+		</form><br><br>
+		<div id="EstudiosDeLab"></div>
+			<h3>5.-Estudios de laboratorio y gabinete</h3>
+			Estudios de laboratorio realizados <br><textarea name="estLab" id="estLab"
+				placeholder="Escriba aquí su resumen" cols="110" rows="4"></textarea><br>
+			Radiografias realizadas<br><textarea name="RxTx" id="TeleTx" placeholder="Escriba aquí su resumen"
+				cols="110" rows="4"></textarea><br>
+			Otros estudios <br><textarea name="ECG" id="ECG" placeholder="Escriba aquí su resumen" cols="110"
+				rows="5></textarea><br>
+			Estudios sugeridos de acuerdo a patología previa o encontrada del paciente<br>
+			<textarea name="EstIn" id="EstIn" placeholder="Escriba aquí su resumen, si fue necesario ampliar estudio"
+				cols="110" rows="5"></textarea>
+		</div>
+		<div id="Dx">
+			<h3 align="center">6.-Diagnósticos</h3><br>
+			<h3><textarea name="DxPac" id="DxPac" placeholder="Escriba aquí sus diagnósticos" cols="110"
+					rows="3"></textarea></h3><br><br>
+		</div>
+		<div id="Conclusion">
+			<h3 align="center">7.-Recomendaciones</h3><br>
+			<h3><textarea name="ConcPac" id="DxPac" placeholder="Escriba aquí recomendaciones o sus conclusiones" cols="110"
+					rows="4"></textarea></h3><br><br>
+		</div>
+		
+		<h4><p id="nomMed">Nombre del médico </p></h4>
+			<h6><label id="datosMed"></label> &nbsp;Especialista en: &nbsp;<label id="especialidad"></label><br>
+				Domicilio &nbsp;<label id="domicilio1"></label><br>
+				&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Firma</b><br><br>
+				<hr><br>
+		</h6>
+		<div id="SeccImpr">
+      		<a name="Imp">
+        		<button type="button" id="btnImpresion" onclick="imprimeB()">Imprimir documento o respaldar como *.pdf</button>
+      		</a>
+    	</div>
+	</main>
+</body>
+
+</html>
+</DOCTYPE>

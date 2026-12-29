@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/estiloRecetaBl.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(9)">
+  <header>
+    <form action="datosmedico">
+      <div id="grales">
+        
+      </div>
+    </form>
+  </header><br>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div><br><br><br>
+  <div id="fecha">Fecha de prescripción:<input type="text" id="txtFecha"></div><br><br>
+  <div id="nomp">Nombre:<input type="text" id="txtNombre"></div>
+  <p id="indica">Rx</p> 
+  <p><textarea rows="30" cols="15" id="prescripcion"
+      placeholder="Escriba sus indicaciones con la computadora aquí, o si desea escribir manuscritas las indicaciones, simplemente oprima la tecla space, dentro del recuadro"></textarea>
+  </p>
+  <footer>
+    <section>
+      <div id="SeccImpr">
+        <a name="Imp">
+          <button type="button" onclick="imprime()">Imprimir documento</button>
+        </a>
+      </div>
+    </section>
+    <a id="continua"></a>
+  </footer>
+</body>
+
+</html>

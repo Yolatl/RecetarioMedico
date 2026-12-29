@@ -1,0 +1,82 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+body {
+  width: 100%;
+  font-size: 16px;
+  margin-left: 2%;
+  margin-top: 1%;
+}
+#grales{
+  width: 100%;
+}
+#titulo {
+  width: 100%;
+}
+#SeccImp{
+  margin-left: 80%;
+}
+#fecha{
+  width:35%;
+  float: right;
+  font-size:1em;
+}
+#fecha >input{
+  width: 60%;
+}
+#Grales{
+  width: 55%;
+  float: left;
+}
+#asto{
+  width: 30%;
+  float: left;
+}
+#txtFecha{
+  width:90px;
+  font-size:120%;
+}
+#nomp {
+  font-size: 1.2em;
+}
+#txtNombre{
+  width: 35%;
+  font-size: 1.4em;
+}
+#prescripcion {
+  width: 90%;
+  font: Gabriola 3em Lucida Handwriting Script ITC, Brutalism, Helvetica;
+  font-size: 1.4em;
+  margin-left:7%;
+  text-align: center;
+}
+footer {
+  width: 100%;
+  height: 25%;
+}
+#Final1{
+  width: 100%;
+}
+#localizacion {
+  width: 85%;
+  margin-top: 10px;
+  margin-left: 5%;
+  float: left;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

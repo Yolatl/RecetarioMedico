@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 800 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div Type="Text" id="Describe" value="Dieta de 800 Kc">Dieta de 800 Kc</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div> 
+    </form>
+    </header><br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>  
+  <main>
+    <p id="indica">Rx</p>
+  </main>
+  <div id="dia1">
+    <P><b>Primer día</b></P><br>
+    Desayuno:<br>
+    <ul>
+      <li>Huevo revuelto con tocino y queso:2 piezas de huevo + 2 Rebanadas fritas de tocino + Queso Oaxaca 2 tiras de 5
+        cm</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo de pescado sin verduras 1 taza </li>
+      <li>Filete de pescado con mayonesa de eneldo: Pescado un filete grande de 160 g + Mayonesa dos cucharadas + Eneldo
+        fresco + Limón gotas</li>
+      <li>Agua de Jamaica y/o limón de 6 a 8 vasos sin azúcar</li>
+    </ul><br>
+    Cena:<br>
+    <ul>
+      <li>Cuadros de queso c/pateé:Queso panela 2 rebanadas + Pateé</li>
+      <li>Café o té</li>
+    </ul>
+  </div>
+  <hr>
+  <div id="dia2">
+    <p><b>Segundo día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Puntas de filete con chipote:Puntas de filete 100 g. + Chile chipote para dar sabor + Aceite hasta 5 c.c.</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Consomé de res desgrasado (1 taza)</li>
+      <li>Bistec de ternera a la pimienta:Bistec de ternera 1 ½ piezas (160 g.) + Pimienta al gusto + Aceite hasta 5
+        c.c.</li>
+      <li>Agua de Jamaica y/o limón sin azúcar 6 a 8 vasos.</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Rollos de jamón con huevo: Jamón de pavo 3 rebanadas delgadas + Huevo 1 pieza + Mayonesa 1 cucharada.</li>
+      <li>Agua la necesaria</li>
+    </ul>
+  </div>
+  <hr>
+  <div id="dia3">
+    <p><b>Tercer día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Cecina asada 1 Bistec mediano(50 g)</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Jugo de carne 1 taza</li>
+      <li>Filete a la pimienta: Filete 2 pedazos medianos (160 g.) + Pimienta al gusto +Aceite hasta 5 c.c. para freír
+      </li>
+      <li>Agua de limón o Jamaica 6 a 8 vasos</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Rollos de jamón con pollo: Jamón de pavo dos rebanadas + Pollo ¼ de pechuga deshebrada 50 g.</li>
+      <li>Café o té</li>
+    </ul>
+  </div><br><br>
+  <hr>
+  <div id="dia4">
+    <p><b>>Cuarto día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Hígados de pollo salteados: Hígados de pollo 5 piezas (150 g.) + Sal, pimienta, sal de cebolla, perejil,
+        estragón, consomé de pollo un poco</li>
+      <li>Café o té </li><br>
+    </ul>
+    Comida:
+    <ul>
+      <li>Caldo de res sin verdura 1 taza</li>
+      <li>Ternera a la parmesana: Bistec de ternera 1 pieza grande (160 g.) + Queso parmesano rayado dos cucharadas +
+        Aceite el mínimo necesario</li>
+      <li>Agua de Jamaica y/o limón sin azúcar 6 a 8 vasos</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Pollo enchilado: Pollo ½ pechuga mediana + Aceite el mínimo necesario (Hasta 5 c.c.) + Sazonar con Jengibre,
+        sal de ajo, salsa picante, jugo de limón y salsa de soya.</li>
+      <li>Café o té</li>
+    </ul>
+  </div>
+  <hr>
+  <div id="dia5">
+    <p><b>Quinto día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Pancita de res desgrasada :Pancita 1 plato grande sin verdura</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Cuente mechado con jamón y tocino (160 g.) : Cuete 4 rebanadas medianas + Tocino 1 rebanada + Jamón 1 rebanada
+      </li>
+      *Preparación Se toma el cuete la pieza completa se practica el mechado con el jamón y el tocino, pudiéndose
+      agregar zanahoria y/ ciruela pasa, se cuece en la olla exprés, previamente se fríe en poco aceite, se prepara por
+      otro lado una salsa de ciruela con champiñones y cebollitas de Cambridge en vinagre, antes de servirse se vacía la
+      salsa sobre el cuete y se coce nuevamente por espacio de 5 minutos mas, no deberá usarse harina para espesar en
+      este caso.<li>Agua de limón y/o Jamaica sin azúcar 6 a 8 vasos</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li> Pechuga de pollo a la suiza: Pechuga de pollo ½ pieza chica + Queso Chihuahua 1 rebanada + Margarina 1
+        cucharadita 5c.c.</li>
+      <li>Café o té</li>
+    </ul>
+  </div>
+  <hr>
+  <div id="dia6">
+    <p><b>Sexto día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Omelte de queso : Huevo 1 pieza completa (Yema y clara) + Queso Chihuahua 1 rebanada + Aceite el mínimo
+        necesario (hasta 5 c.c.)</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Consomé de barbacoa desgrasado 1 taza : Barbacoa 225 g. De carne maciza </li>
+      <li> Agua de limón o Jamaica 6 a 8 vasos sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Salchichas a la mostaza : Salchichas de pavo 2 piezas + Mostaza 1 cucharadita 5 c.c.</li>
+      <li>Café o té</li>
+    </ul>
+  </div><br><br>
+  <hr>
+  <div id="dia7">
+    <p><b>Séptimo día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Huevo con jamón :Huevos 2 piezas + Jamón de pavo 2 rebanadas.</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Consomé 1 plato degrasado</li>
+      <li>Alambres de pollo : Pollo 1 pechuga mediana + Tocino 1 rebanada bien dorada + Aceite el mínimo necesario
+        (hasta 5 c.c.)</li>
+      <li> Agua de limón y/o Jamaica sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Ensalada de cangrejo y camarones: Imitación cangrejo 3 barrita + Camarón 6 medianos + Mayonesa 1 cucharada.
+      </li>
+      <li>Café o té.</li>
+    </ul>
+  </div>
+  <hr>
+  <div id="dia8">
+    <p><b>Opcional</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Sincronizadas de jamón y queso : Jamón de pavo 2 rebanadas + Queso Oaxaca 2 tiras</li>
+      *Enrollar el queso con el jamón y calentar (En este caso no lleva tortillas)
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo de camarón natural sin grasa 1 taza</li>
+      <li>Camarón 4 piezas medianas</li>
+      <li>Pescado empapelado :Filete 1 pieza mediana + Especias y margarina</li>
+      <li>Agua de limón o de Jamaica sin azúcar 6 a 8 piezas</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Atún en agua ½ lata</li>
+      <li>Huevo cocido 1 pieza</li>
+      <li>Mayonesa 1 cucharadita</li>
+      <li>Café o té</li>
+    </ul>
+  </div>
+  <p><b>Tips</b></p>
+  Se pueden usar bebidas alcohólicas para cocinar, ya cuando se cocina en calor directo o al horno, el alcohol se
+  evapora, dejando mínima cantidad de calorías, y da el sabor a los alimentos, en caso de desear tomar alguna bebida
+  alcohólica.<br>
+  Se puede consumir hasta dos copas. (Una copa se considera de 360 ml. de cerveza, 120 ml de vino), o 45 ml de bebidas
+  destiladas, a cambio de una ración de pan por medida de cualquiera de estos licores <br>
+  Es importante que al iniciar su plan alimenticio, mida y/o pese los alimentos. Tomando en cuenta que el contenido de
+  una taza puede diferir, ya que hay tazas de muy diferentes tamaños, una medida estándar es de 240 ml. Una vez que
+  usted se familiarice con el tamaño de las raciones ya no será necesario pesar ni medir los alimentos, visualmente
+  usted se aproximará a la porción de alimentos que le indica su plan de comidas.<br>
+  Hay en el mercado muchos alimentos marcados como “dietéticos” o “bajos en calorías”, pero estos pueden tener azúcar
+  en diferentes formas. La sacarosa (o azúcar de mesa) o cualquier otra azúcar como el Almidón de maíz hidrolizado,
+  azúcar invertido, dextrosa, fructosa, jarabe de maíz, lactosa, manitol, sorbito o xilitol. Estos azúcares contienen
+  la misma cantidad de calorías que la sacarosa.<br>
+  Si continua está dieta, por más de diez días, los otros días podría repetir, el menú que más le satisfizo,
+  pudiendo ser sí no se trato del primer día, el del séptimo día, puede revolver los menús de cena comida o desayuno,
+  substituyendo el desayuno del cuarto día, por el del tercero, la comida del segundo por la del cuarto etc.
+  
+  <hr><br>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+      <section>
+    <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprime()">Imprimir documento</button>
+      </a>
+    </div>
+  </section>
+  </footer><br><br>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Formato para introducir medicamentos</title>
+    <link rel="stylesheet" href="Botiquin.css">
+    <script src="farmacia3.js"></script>
+</head>
+<body>
+    <div id="titulo">Formato para introducir medicamentos</div><br>
+    <div id="datos">
+        <section id="cajaformulario">
+            <div id="formulario">
+                <div id="formu1">
+                    <abbr
+                        title="Se refiere al nombre de farmacia, si hay dos productos con mismo nombre comercial, señalar gramage, via de admón o algún dato extra, para diferenciarlo">
+                        <label for="Texto">Datos del farmáco </label><br>
+
+                        <input type="text" name="texto" id="texto" placeholder="Nombre comercial"></abbr>
+                    <label id="lblNombreC"><abbr title="Formulación del producto, o nombre genérico">
+                        <input type="text" name="formula" id="formula" placeholder="Fórmula o genérico"></abbr></label><br>
+                    <abbr title="Unidades de presentación: mcg, mg, ml, g. por pastilla, cápsula, tableta etc.">
+                        <label id="Gramage">Gramage:</label>
+                        <label id="lblPresenta">Presentación</label><br>
+                        <input type="text" name="gramage" id="txtgramage">
+                    </abbr>
+                    <abbr
+                        title="Se refiere a la presentación unitaria, es decir si viene en cápsula, ámpolleta, Fco. ámpula, etc.">
+                        <input type="text" name="presentacion" id="txtpresentacion"></abbr><br>
+                    <abbr
+                        title="Favor de indicar como se administrará el medicamento en general, podria modificarla en la receta, si así fuera necesario ">
+                        <label id="lblposologia">Posología</label><label id="lbltdeuso">Tiempo
+                            de
+                            uso</label><br>
+                        <input type="text" name="posologia" id="txtposologia"></abbr>
+                    <abbr
+                        title="Cuanto tiempo deberá usar el medicamento en general, podria usted modificar los tiempos de acuerdo a sus necesidades">
+                        <input type="text" name="tdeUso" id="txttdeUso"><br></abbr>
+                </div>
+                <div id="formu2">
+                    <abbr
+                        title="Describa el mecánismo farmacológico de acción p.ej. Si lo usa para la hipertensión pero es un betabloqueador, el mecánismo de acción es betabloqueador"><label
+                            for="MecAcc">Mecánismo de acción</label></abbr><br>
+                    <abbr title="Describa el mecánismmo de acción "><input type="textarea" name="mec" id="mecAc" rows="4"
+                            cols="29"></abbr><br>
+                    <abbr
+                        title="favor de introducir el uso más frecuente del medicamento, para ayudar en la busqueda posterior "><label
+                            for="utilidad">Utilidad: </label><br><input type="text" name="util" id="util"></abbr><br>
+                    <abbr title="Señale los riesgos mas frecuentes al prescribir este medicamento "><label
+                            for="Peligros">Riesgos:</label><br><input type="text" id="riesgos" name="intox"></abbr>
+                </div>
+                <form id="controles">
+                    <abbr
+                        title="Los medicamento que tienen control para su venta, requerirán de otros datos que deberá agregar como presentación del embase, número de frascos, a prescribir, el diagnóstico de la indicación, posiblemente los signos vitales y un sello del médico que prescribe">
+                        <label for="Exp">La venta de este producto en las farmacias es:</label><br>
+                        ¿de venta libre?<input type="radio" name="control" id="NoC" value="De venta libre"><br>
+                        ¿o es controlado?<input type="radio" name="control" id="SiC" value="De venta controlada">
+                    </abbr><br>
+                </form>
+                <abbr
+                    title="Para poder guardar la información, se deberá una vez que este seguro y revisada la información oprimir este botón, la actualización se verá al volver a iniciar el programa">
+                    <button type="button" id="grabar">Guardar información</button>
+                </abbr>
+            </div>
+            <label id="lblTermina"><a href="Los Farmacos.html">Finalizar introducción de fármacos</a></label>
+                
+        </section>
+    </div>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fármacos introducidos:
+    <section id="cajadatos">
+        <p>Información no disponible</p>
+    </section>
+
+</body>
+
+</html>

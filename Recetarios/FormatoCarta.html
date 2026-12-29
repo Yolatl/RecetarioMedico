@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta</title>
+  <link rel ="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head> 
+<body onload="iniciar(2)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Carta</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr><hr><hr><br>
+
+        </div>
+      </div>
+    </form><br>
+    
+  </header><br>
+  <div id="DGral">
+    <div id="Grales">
+      <p id="fecha">Fecha</p>
+      <p id="nomp">Nombre</p>
+    </div>
+    <div id="asto">asunto:</div>
+  </div><br> 
+    <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>  
+    <div id="indica"></div>
+    <p ><textarea rows="50" cols="86" id="prescripcion" placeholder="Escriba su texto con la computadora aquí, o si desea escribir manuscritas las indicaciones, simplemente oprima la tecla space, dentro del recuadro" onclick = "agrega()"></textarea></p>
+  </main>
+  <footer>
+    <div id="Final1">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp1">
+        <img src="../Imagenes/EscudoMed.png" width="80" height="80">
+      </div>
+    </div>
+    <section>
+      <div id="SeccImpr">
+        <a name="Imp">
+          <button type="button" onclick="imprimeB()">Imprimir documento</button>
+        </a>
+      </div>
+    </section>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Formato para introducir medicamentos</title>
+    <link rel="stylesheet" href="farmacia.css">
+    <script src="farmacia3.js"></script>
+</head>
+
+<body>
+    <div id="titulo">Formato para introducir medicamentos</div><br>
+    <div id="datos">
+        <section id="cajaformulario">
+            <form name="formulario">
+                <abbr title="Se refiere al nombre de farmacia, si hay dos productos con mismo nombre comercial, señalar gramage, via de admón o algún dato extra, para diferenciarlo">
+                    <label for="Texto">Nombre comercial: </label><br>
+                    <input type="text" name="texto" id="texto"></abbr><br>
+                <abbr title="Formulación del producto, o nombre genérico">
+                    <label for="Formula">Nombre genérico: </label><br>
+                    <input type="text" name="formula" id="formula"></abbr><br>
+                <abbr title="Unidades de presentación: mcg, mg, ml, g. por pastilla, cápsula, tableta etc.">
+                    <label for="Gramage">Gramage: </label><br>
+                    <input type="text" name="gramage" id="gramage"><br></abbr>
+                <abbr
+                    title="Se refiere a la presentación unitaria, es decir si viene en cápsula, ampolleta, Fco. ámpula, etc.">
+                    <label for="presentacion">Presentación: </label><br>
+                    <input type="text" name="presentacion" id="presentacion"></abbr><br>
+                <abbr
+                    title="Favor de indicar como se administrará el medicamento en general, podria modificarla en la receta, si así fuera necesario ">
+                    <label for="Posologia">Posología: </label><br>
+                    <input type="text" name="posologia" id="posologia"></abbr><br>
+                <abbr
+                    title="Cuanto tiempo deberá usar el medicamento en general, podria usted modificar los tiepos de acuerdo a sus necesidades">
+                    <label for="TiempoDeUso">Tiempo de indicación </label><br>
+                    <input type="text" name="tdeUso" id="tdeUso"><br><br></abbr>
+                
+                <abbr title="Describa el mecánismo farmacológico de acción p.e. Si lo usa para la hipertensión pero es un betabloqueador, el mecánismo de acción es betabloqueador"><label for="MecAcc">Mecánismo de acción</label></abbr><br>
+                <abbr title="Describa el mecánicmo de acción "><input type="text" name="mec" id ="mecAc"></abbr><br>
+                <abbr title="favor de introducir el uso más frecuente del medicamento, para ayudar en la busqueda posterior "><label for="utilidad">Utilidad: </label><input type="text" name="util" id="util"></abbr><br>
+                <abbr title="Señale los riesgos mas frecuentes al prescribir este medicamento "><label for="Peligros">Riesgos:</label><input type="text" id="riesgos" name="intox"></abbr>
+            </form>
+            <div id="controles">
+                        <abbr title="Los medicamento que tienen control para su venta, requerirán de otros datos que deberá agregar como presentación del embase, número de frascos, a prescribir, el diagnóstico de la indicación, posiblemente los signos vitales y un sello del médico que prescribe">
+                        <label id="venta">¿Es de venta libre?&nbsp;<input type="radio" value="No controlado" name="control" id="NoC" value="De venta libre"></label>
+                        <label id="venta2">¿o es controlado?<input type="radio" value="Controlado"name="control" id="SiC" value ="De venta controlada"></label>
+                    </abbr></label><br>
+                </div>
+                <abbr title="Para poder guardar la información, se deberá una vez que este seguro y revisada la información oprimir este botón, la actualización se verá al volver a iniciar el programa">
+                    <button type="button" id="grabar">Guardar información </button></abbr>
+        </section>
+    </div>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fármacos introducidos:
+    <section id="cajadatos">
+        <p>Información no disponible</p>
+    </section>
+</body>
+
+</html>

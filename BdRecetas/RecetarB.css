@@ -1,0 +1,81 @@
+* {
+  font-size: 16px;
+}
+body {
+  width: 100%;
+  margin-left: 20px;
+  background-color: cornflowerblue;
+}
+#titulo {
+  text-align: center;
+  font-size: 2em;
+  margin-left: 5%;
+}
+#datos{
+  width: 100%;
+  overflow-x: auto;
+  height: 70%;
+background-color: rgb(133, 171, 240); 
+}
+#cajaDedatos {
+  width: 43%;
+  overflow-x: auto;
+  height:750px;
+  overflow-y: auto;
+  float: left;
+  margin-left: 20px;
+  border: 1px solid #999999;
+  background-color: aliceblue;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  cursor: grab;
+  user-select: none;
+}
+#texto {
+  width: 200px;
+}
+#Inf1{
+  width: 40%;
+  margin-left: 3%;
+  text-align: center;
+  border: 2px solid #999999;
+  background-color: rgb(80, 165, 221);
+  color: rgb(240, 240, 162);
+}
+#cajaDedatos > div {
+  margin-left: 10px;
+  border-bottom: 1px solid #999999;
+}
+#Inf2{
+  width: 91%;
+  margin-left: 5%;
+  text-align: center;
+  border: 2px solid #999999;
+  background-color: rgb(80, 165, 221);
+  color: rgb(240, 240, 162);
+}
+#cajaPresc {
+  width: 47%;
+  height: 30%;
+  overflow-y: auto;
+  float: left;
+  padding: 30px;
+  cursor: grabbing;
+  background-color: #e6f2ff;
+}
+#cajaPresc >button{
+  width: 64%;
+  background-color: black;
+  color: #ccc;
+  margin-left: 25%;
+}
+#Enviar{
+  width: 80%;
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: 12%;
+  margin-left: 16%;
+  border: 2px solid #999999;
+  background-color: rgb(80, 165, 221);
+  color: beige;
+}

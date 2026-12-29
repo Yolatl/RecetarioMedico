@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 1200 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe"><input type="text" id="txtDescribe" value="Dieta de 1200 Kc"></div>
+      <div id="grales">
+        
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Dieta de 1200 Kc")
+    </script>
+  </header><br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+   <div id="SeccImp">
+      <a href="#Imp">*Mandar a impresión</a>
+    </div>
+  <main>
+    <p id="indica">Rx</p>
+  </main>
+  <p id="subt">Sugerencias Dietéticas de 1200 calorías para la reducción de peso</p><br>
+  <div id="dia1">
+    <p><b>Primer día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Melón en cuadros 1 taza</li>
+      <li>Hojuelas de avena ¼ taza</li>
+      <li>Leche descremada 1 taza</li>
+      <li>Quesadillas a la plancha :Tortilla de maíz 1 pieza + Queso Oaxaca 30 g. </li>
+      <li>Té o Café al gusto</li>
+      <li>Ensalada de nopales: Nopales, jitomate, cebolla picados 1 taza + Aceite de maíz o girasol 1 cucharada +
+        Jitomate y ajo finamente picado, agregue los nopales y espere a que estos tomen un color más obscuro para
+        retirarlos del calor. </li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Lomo de cerdo en salsa de ciruelas : Receta para 6 personas Ingredientes: 3 cucharadas de aceite de cartámo +
+        6 filetes de lomo de cerdo desgrasado (de 60 g c/uno)
+        Ingredientes de la salsa de ciruelas: 18 ciruelas medianas + 1 cucharadita de mostaza preparada + 2 cucharadas
+        de jerez seco + 2 cucharaditas de maicena disuelta en taza en 125 c.c. de agua + Sal y pimienta negra recién
+        molida al gusto
+        Preparación : En una sartén gruesa, caliente el aceite y fría los filetes de 5 a 7 minutos de c/lado, o hasta
+        que el cocimiento le agrade, salpimiente al gusto, saque los filetes y consérvelos calientes. Quite el exceso de
+        grasa de la sartén
+        Preparación de la salsa: Ponga a cocer las ciruelas pasas. Deshuéselas y licúelas. En la sartén ponga la pasta
+        de las ciruelas, la mostaza y la fécula disuelta. Hierva hasta que la salsa espese, removiendo durante 1 minuto.
+        Arregle los filetes en platos de servir y viértales la salsa. Sirva inmediatamente.
+        Papa asada con cascara 1 pieza mediana. + Yogurt descremado ½ taza + Menta picada al gusto Incorpore todos los
+        ingredientes</li>
+      <li>Champiñones en rebanadas al gusto</li>
+      <li>Bróculi o chicharros fritos ½ taza</li>
+      <li>Tortilla de maíz 1 pieza</li>
+      <li>Agua de Jamaica sin azúcar al gusto</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Ensalada de manzana :Manzana picada 1 pieza mediana + Zanahoria rallada ½ taza + Nueces picadas 5 mitades +
+        Yoghurt ½ taza. Incorpore los ingredientes y deje enfriar</li>
+      <li>Galletas Marías 4 piezas</li>
+      <li>Café o té al gusto</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia2">
+    <p><b>Segundo Día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Cereal con leche y fruta : Hojuelas de salvado 1/3 de taza + Leche descremada (1 taza 240 ml> + Fresas 10
+        piezas + Endulzaste artificial (Splenda o canderel)</li>
+      <li>Emparedado de pan integral :Pan integral 2 rebanadas. queso cottage ¼ de taza, zanahoria rallada 1/2 taza, y
+        nueces picadas 5 mitades.</li>
+      <li>Refresco dietético</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Sopa de lentejas</li>
+      <li>Carne deshebrada al morron: Ingredientes para 6 personas : 350 g de falda de res, cocida y deshebrada + 1
+        pimiento morón rojo cortado en tiras + 1 cebolla mediana picada + ½ Kg de jitomate guajillo + 2 Dientes de ajo +
+        3 cucharadas de aceite de Cartámo o de olivo + 1 cucharadita de sal (si no hay restricción).
+        Preparación: Fría el aceite la cebolla y las tiras de pimiento. Cuando este acitromnada, añada la carne y cocine
+        durante 5 minutos.
+        Aparte, licúe el jitomate con ajo y sal; cuélelo y agregue a la carne. Deje hervir, a fuego lento, durante 5
+        minutos.
+        Acompañe el platillo con ½ taza de arroz cocido.</li>
+      <li>Ensalada de verduras a las hierbas</li>
+      <li>Agua de pepino al gusto : Licúe el pepino y el limón con cascara, cuélelos y endúlcelos con endulsante
+        artificial (Splenda o canderel). Sírvalo frío.</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Frijoles con queso : Frijoles cocidos y machacados 1/3 de taza + Perejil finamente picado 1 cucharada + Queso
+        Mozzarella en rebanadas 30 gs + Pan integral tostado 1 rebanada. Preparación: Combine los frijoles y el perejil
+        y úntelos sobre el pan. Cubra con queso y póngalo bajo el asador hasta que el queso se derrita</li>
+      <li>Guayabas dos piezas medianas.</li>
+      <li>Agua de limón endulzada con endosantes artificiales</li>
+    </ul><br>
+    <hr><br>
+  </div>
+  <div id="dia3">
+    <p><b>Tercer día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Caldo de frijol con epazote al gusto</li>
+      <li>Omelette de Champiñones : Huevo(2 claras mas 1 yema) + Aceite de cartámo 1 cucharadita + Champiñones enlatados
+        picados ½ taza + Cebolla finamente picada al gusto + Sal y pimienta una pizca</li>
+      <li>Pan integral picado 2 rebanadas</li>
+      <li>Ensalada de pepinos : Pepino en rodajas muy delgadas + Cebolla rebanada + Perejil finamente picado + Sal y
+        jugo de limón (lo necesario)</li>
+      <li>Agua de piña con alfalfa sin colar(3/4 de taza)</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Tortita de verduras:Para cuatro personas: 1 Zanahoria grande rallada + 1 papa, rallada y exprimida para
+        quitarle el exceso de agua + 2 calabacitas, ralladas
+        + 2 huevos ligeramente batidos + 1 cucharada de harina con una pizca de polvo para hornear + 1 cucharada de
+        perejil fresco, finamente picado + 1 cucharada de cebollina fresca finamente picada + ¼ de cucharadita de nuez
+        moscada + Sal y pimienta negra recién molida al gusto + 2 cucharaditas de aceite de cartámo. Preparación: En un
+        tazón mezcle la calabacita, la zanahoria, la papa, los huevos, la harina, el perejil, la nuez moscada, sal y
+        pimienta. En una sartén con teflón, caliente una cucharadita de aceite y vierta cucharadas de la mezcla de
+        verduras. Con una espátula aplane un poco las tortitas y cocine 4 o 5 minutos de cada lado o hasta que se doren.
+        Escurra sobre una toalla absorbente, déjelas aparte y consérvelas calientes. Ponga en la sartén el resto del
+        aceite y fría las demás tortitas.</li>
+      <li>Tortillas de maíz dos piezas</li>
+      <li>Té</li>
+    </ul><br>
+    Refrigerio de media tarde:
+    <ul><br>
+      <li>Esquites 1 taza de 240 g: Granos de elote 240 g. Jugo de limón, chile piquin, y sal al gusto.</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Espinacas en jitomate: Espinacas 1 manojo + Jitomate guajillo 3 medianos + Cebollas en rodajas al gusto +
+        Aceite de cartámo 1 cucharadita</li>
+      <li>Tortillas de maíz 1 pieza</li>
+      <li>Palitos salados sin grasa 2 piezas</li>
+      <li>Café negro al gusto</li>
+      <li>Durazno 1 pieza</li>
+    </ul><br>
+    <hr><br>
+  </div>
+  <div id="dia4">
+    <p><b>Cuarto Día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Cóctel de Frutas con queso Cottage : Cóctel de frutas 1 taza + Queso Cottage ¼ de taza</li>
+      <li>Chocolate con leche : Cocoa sin azúcar 2 cucharaditas + Leche descremada 1 taza + Edulcorante artificial
+        (Canderel o Splena)</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Crema de chicharro y acelgas</li>
+      <li>Carne a la mexicana : (Para una comida sabrosa en unión con la familia el platillo se deberá servir con arroz
+        integral, ensalada fresca, y tortillas de harina integral): 1 cucharada de aceite de cartamo + 2 cebollas
+        picadas + 1 diente de ajo machacado + 350 g. De carne molida de res sin grasa. + ½ cucharadita de chile
+        piquin(opcional) + ½ cucharadita de cominos molidos + 2 cucharadas de perejil fresco, picado + 2 cucharadas de
+        puré de jitomate + 425 g. De jitomates enlatados sin sal, escurridos y molidos. + 1 taza de agua (240 ml.) + 425
+        g. De granos de elote enlatados + al y pimienta negra recién molida, (al gusto, si no hay restricción).*
+        Preparación : En una cacerola con teflón, caliente el aceite y fría la cebolla y el ajo hasta que
+        acitronen.Añada la carne molida y fría por 10 minutos hasta que este dorada, removiendo constantemente para que
+        la carne no se pegue, sino que quede suelta. Mezcle el polvo de chile, los comino, el perejil, el puré de
+        jitomate y el agua. Sazone con sal y pimienta al gusto, Tape la cacerola y cocine a fuego lento durante una
+        hora. Agregue los granos de elote y deje a fuego 5 minutos más.</li>
+      <li>Arroz con verduras</li>
+      <li>Ensalada de lechugas romanitas y rabanitos, sal y jugo de limón al gusto</li>
+      <li>Tortilla de harina integral 1 pieza</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Yoghurt natural descremado ½ taza</li>
+      <li>Fresas picadas 1 ½ taza</li>
+      <li>Edulcorante artificial(Splenda o canderel)</li>
+      <li>Galletas de salvado(Cracker bran) 30 g.</li>
+      <li>Té</li>
+    </ul><br>
+    <hr>
+  </div>
+  <div id="dia5">
+    <p><b>>Quinto día:</b></p Desayuno: <ul>
+    <li>Papaya picada 1 taza</li>
+    <li>Emparedado de huevo y queso : Pan integral 2 rebanadas + Claras de huevo 2 piezas + Queso fresco, rallado 1
+      cucharada + Granos de elote cocido 1 cucharada + Pimiento verde, picado 1 cucharada + Margarina 1 cucharada +
+      Pimienta negra en polvo al gusto + Sal l pizca</li>
+    <li>Prepare un omelete con las claras y los demás ingredientes. Haga su emparedado con la torta de huevo y sírvalo
+      inmediatamente, con rodajas de jitomate</li>
+    <li>Café negro, descafeinado al gusto</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Sopa de verduras : Prepárela con calabacitas italianas y chayotes muy tiernos cortados en cuadros. Utilice el
+        caldo de res previamente desgrasado. Sírvalo con cebolla y cilantro finamente picado y unas gotitas de limón.
+      </li>
+      <li>Chuleta de res a la mostaza con salsa de manzana (Para 4 personas): 4 Chuletas de res desgrasadas de 100 g.
+        C/una, cortadas en mariposa. + 1 cucharada de mostaza francesa + Salsa de manzana + 4 manzanas medianas, peladas
+        sin semillas y en rebanadas. + 1 pizca de canela molida + 1 cucharada de agua. *Preparación : Unte la mitad de
+        la chuleta con la mostaza sobre un lado, póngalas en el asador durante 3 o 4 minutos, deles vuelta y unte el
+        resto con la mostaza, ase 3 a 4 minutos más.* Preparación de la salsa : En una cacerola combine las manzanas, la
+        canela, el agua y deje hervir, removiendo ocasionalmente, hasta que estén cocidas, sirva inmediatamente con las
+        chuletas asadas</li>
+      <li>Arroz rojo medio vaso:(Prepare el arroz con poca cantidad de aceite de cartamo o margarina, procure hacerlo en
+        un recipiente con cubierta de teflón y hágalo con el arroz seco y escurrido y no deje de moverlo para que no se
+        pegue o se queme. Si así lo desea puede agregar zanahoria en cuadritos y/o chicharros).</li>
+      <li>Tortillas de maíz 1 pieza</li>
+      <li>Agua de limón con apio : Licúe el limón con todo y cascara y unos tallos de apio, cuélelos y sirva con cubitos
+        de hielo</li>
+      <li>Gelatina de naranja : Gelatina dietética 1 taza + Naranja 1 pieza + Prepare la gelatina de acuerdo con las
+        instrucciones del paquete, pele la naranja, córtela en gajos pequeños y agréguela a la gelatina hasta que cuaje.
+      </li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Hojuelas de trigo con leche : Hojuelas de trigo integral (Bran Flakes) 2/3 de taza + Leche descremada 1 taza +
+        Pasitas 2 cucharadas</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia6">
+    <p><b>Sexto día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Club Sándwich : Pan integral 2 rebanadas + Jamón de pavo 1 rebanada + Queso manchego Light 30 g + Salsa catsup
+        1 cucharada + Aguacate 1 cucharada + Lechuga escarola, jitomate, cebolla, chiles en vinagre al gusto</li>
+      <li>Agua de naranja con agua mineral</li>
+      <li>Naranja 1 pieza pequeña</li>
+      <li>Puede aprovecharse la fibra de la fruta , consumiendo el bagazo que utilizo para preparar el agua</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Crema de espinacas con acelgas</li>
+      <li>Rollitos de bistec en caldillo (Para 6 personas): 6 bistecs de res de 70 g. Cada uno + 2 Zanahorias ralladas +
+        12 papitas cambray peladas y cortadas en cuadritos + ½ Kg. De jitomate guajillo + ½ cebolla + 2 dientes de ajo +
+        1 chile poblano + 1 cucharada de oregano + 2 cucharadas de aceite para freír + 1 cucharadita de sal + 1
+        cucharadita de pimienta. *Preparación : Mezcle las zanahorias con las papitas, condimente los bistecs con sal y
+        pimienta y póngales una cucharada de la mezcla de zanahoria y papa, enróllelos y préndalos con un palillo para
+        que no se desbaraten. Fríalos en aceite caliente. Aparte, licúe el jitomate, cebolla, ajo, chile poblano, sal,
+        pimienta y orégano; cuélelo y viértalo sobre los rollitos. Cocine a fuego lento bajo, hasta que la carne este
+        bien cocida.</li>
+      <li>Arroz al vapor ½ taza</li>
+      <li>Tortilla de maíz 1 pieza</li>
+      <li>Manzana 1 pieza mediana</li>
+      <li>Refresco dietético</li>
+      <li>Ensalada de pepino, zanahoria y jícama : Ensalada de pepino, zanahoria y jícama, rallados, con limón chile
+        piquín y sal al gusto</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Galletas habaneras integrales 3 piezas</li>
+      <li>Queso panela en trocitos 30 g.</li>
+      <li>Ensalada de jitomate, cebolla, chile serrano, cilantro, limón y sal al gusto.</li>
+      <li>Uvas verdes 20 piezas</li>
+      <li>Leche fría 1 taza</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia7">
+    <p><b>Séptimo día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Molletes con queso: Bolillo sin migajon una pieza + Queso Oaxaca 30 g. + Frijoles refritos 2 cucharadas.</li>
+      <li>Café con leche : Leche descremada ½ taza + Café descafeinado ½ taza</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Crema de zanahorias 1 ración : Leche descremada 1 taza + Zanahoria cocida 4 piezas + Cebolla y perejil
+        finamente picado + Margarina 1 cucharadita + Acitrone la cebolla, aparte licúe la zanahoria con la leche y un
+        chorrito de agua en que se coció. Agregue esta mezcla sonde acitrono la cebolla y déjela hervir, el perejil es
+        para servir la crema + (Esto es para dos raciones)</li>
+      <li>Pescado al gratin (Receta para 4 personas): 4 filetes de pescado de su preferencia de 60 g. C/uno + 4
+        pimientos morrones chicos. + 2 cucharadas de consomé de pollo en polvo + 1 cucharadita de pimienta en polvo. + 1
+        cucharadita de ajo en polvo + 120 g. De queso manchego light rallado + El jugo de un limón + ½ vasos de agua + 1
+        cucharadita de aceite (Puede substituirse por antiadherente)*Preparación: Revuelva el jugo del limón con el agua
+        y remoje los filetes durante 5 minutos, para quitarles el olor. Parta los pimientos a la mitad, a lo largo y
+        retíreles las semillas. Cuézalos al vapor durante 5 a 6 minutos, para que se ablanden. Retire los filetes del
+        agua y escúrralos; espolvoréeles el consomé, el ajo en polvo y la pimienta. Caliente el aceite en una sartén y
+        fría los filetes. Retírelos y córtelos en cuadritos. Rellene los pimientos con los cuadritos de pescado, añada
+        el queso y póngalos en una sartén, a fuego lento; tápelos y cocínelos hasta que se gratine el queso. Adorne con
+        perejil picado y sírvalos sobre una cama de lechuga.En horno de microondas: cocine los chiles durante dos
+        minutos, sin agua y a temperatura alta. Rellénelos con el pescado crudo espolvoree el queso y cocine durante 8
+        minutos a temperatura alta </li>
+      <li>Galletas saladas integrales 4 piezas</li>
+      <li>Puré de papas ½ taza : Prepárelo con leche descremada y muy poca grasa</li>
+      <li>Agua de jamaica al gusto endulzada con canderel </li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Chicharros fritos : Chicharros al vapor ½ taza + Cebollitas Cambray finamente picadas 1 cucharada + Margarina
+        sin colesterol 1 cucharada</li>
+      <li>Pan tostado una rebanada</li>
+      <li>Mermelada dietetica 2 cucharaditas</li>
+      <li>Leche descremada 200 mal</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia8">
+    <p><b>Octavo día:</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Cereal con plátano : Hojuelas de maíz sin azúcar ½ taza + Leche descremada 1 taza + Plátano ½ pieza grande
+      </li>
+      <li>Pan tostado con margarina : Pan tostado 1 rebanada + Margarina 1 cucharada</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo de pescado</li>
+      <li>Albóndigas de pescado con chile chipotle(Para 4 porciones): + 400 g de pescado molido (Como el del ceviche) +
+        2 huevos + 2 jitomates + 1 taza de masa + 2 dientes de ajo + 1 cebolla mediana + 1 cucharadita de consomé en
+        polvo + Chipotle al gusto + 2 cucharadas de aceite + 1 rama de epazote + Sal, pimienta y orégano al gusto.*
+        Preparación: Revuelva el pescado molido con un ajo machacado, una poquita de cebolla finamente picada, unas
+        ramitas de epazote picado, la masa, los huevos, una cucharada de aceite, el orégano, sal y pimienta. Incorpore
+        todo y bata bien, Haga las albóndigas poniendo en el centro un pedazo de chipotle. Ase el jitomate y licúelo con
+        un diente de ajo. Corte la cebolla sobrante en ruedas delgaditas y acitronelas en un poco de aceite. Vacíe el
+        jitomate licuado y sazone. Enseguida vacíe 4 tazas de agua hirviendo con el consomé y un poco se sal. En este
+        caldo coloque las albóndigas y deje cocer a fuego lento por unos 10 minutos rante</li>
+      <li>Arroz blando con verduras al vapor ½ taza (Utilice menos de 1 cucharadita de margarina para freír el arroz que
+        se va consumir)</li>
+      <li>Higos secos 1 ½ taza</li>
+      <li>Agua de limón</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Yoghurt con frutas</li>
+      <li>Té o café descafeinado</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <p><b>Tips</b></p>
+  Se pueden usar bebidas alcohólicas para cocinar, ya cuando se cocina en calor directo o al horno, el alcohol se
+  evapora, dejando mínima cantidad de calorías, y da el sabor a los alimentos, en caso de desear tomar alguna bebida
+  alcohólica.<br>
+  Se puede consumir hasta dos copas. (Una copa se considera de 360 ml. de cerveza, 120 ml de vino), o 45 ml de bebidas
+  destiladas, a cambio de una ración de pan por medida de cualquiera de estos licores <br>
+  Es importante que al iniciar su plan alimenticio, mida y/o pese los alimentos. Tomando en cuenta que el contenido de
+  una taza puede diferir, ya que hay tazas de muy diferentes tamaños, una medida estándar es de 240 ml. Una vez que
+  usted se familiarice con el tamaño de las raciones ya no será necesario pesar ni medir los alimentos, visualmente
+  usted se aproximará a la porción de alimentos que le indica su plan de comidas.<br>
+  Hay en el mercado muchos alimentos marcados como “dietéticos” o “bajos en calorías”, pero estos pueden tener azúcar
+  en diferentes formas. La sacarosa (o azúcar de mesa) o cualquier otra azúcar como el Almidón de maíz hidrolizado,
+  azúcar invertido, dextrosa, fructosa, jarabe de maíz, lactosa, manitol, sorbito o xilitol. Estos azúcares contienen
+  la misma cantidad de calorías que la sacarosa.<br>
+  Si continua está dieta, por más de diez días, los otros días podría repetir, el menú que más le satisfizo,
+  pudiendo ser sí no se trato del primer día, el del séptimo día, puede revolver los menús de cena comida o desayuno,
+  substituyendo el desayuno del cuarto día, por el del tercero, la comida del segundo por la del cuarto etc.
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+    <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+      </a>
+    </div>
+  </footer><br><br>
+
+</body>
+</html>

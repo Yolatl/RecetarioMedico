@@ -1,0 +1,112 @@
+*{ margin:auto;
+Padding:0;
+}
+body{
+    Background:#fff;
+    text-align: center;
+    font-size: 16px;
+}
+header{
+    width: 85%;
+    margin-left:12px;
+    padding:13px;
+    text-align:Center;
+}
+#Describe{
+    width: 100%;
+}
+#Texto{
+    width: 10.125%;
+    float: left;
+    border:2px solid;
+}
+#titulo{
+    width: 75%;
+    margin-left: 8%;
+    float: left;
+    font:bold 25px Verdana sans-serif;  
+    border:2px solid;
+    border-radius:2px;
+    border-radius: 20px;
+}
+#Grales{
+    margin-left: 5%;
+    margin-top: 4%;
+}
+#fechDoc{
+    margin-top: 1%;
+}
+#ficha{
+    font-size: 1.3em;
+}
+.fichaId{
+    font-size: 1em;
+    text-align: center;
+}
+#nomP{
+   margin-left: 2%;
+}
+#antFam{
+    width: 90%;
+    border: 1px solid #000;
+}
+#AntecedentesPP{
+    width: 90%;
+    border: 1px solid #000;
+}
+#AntHig{
+    width: 90%;
+    border: 1px solid#000;
+}
+#Adicciones{
+    width: 100%;
+    font-size: 1.5em;
+}
+#antecedentesH{
+    margin-top: 2%;
+}
+#escolar{
+    width: 95%;
+    border: 1px solid #000;
+    margin-top: 1%;
+}
+#interrogatorio{
+    width: 100%;
+    margin-top: 1%;
+}
+#interroga{
+    font: bold 1.5em;
+}
+#sigVita{
+    width: 100%;   
+}
+#sigVita input{
+    width: 70%;
+}
+#Exploración{
+    width: 100%;
+    margin-top: 1%;
+    font: 1.5em sans-serif;
+}
+#Explora{
+    font: bold 2m;
+}
+#EstudiosDeLab{
+  width: 80%;
+}
+#EstudiosDeLab input{
+width: 60px;
+}
+#docParaImp{
+    width: 100%;
+    margin-top: 4%;
+}
+#btnImpresion{
+    width: 20%;
+    font-size: 1.5em;
+    background-color: red;
+}
+#subt3{
+    font-size: bold 2.5em;
+    margin-bottom: 1%;
+}

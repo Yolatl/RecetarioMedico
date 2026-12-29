@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 1500 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Dieta de 1500 Kc </div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Dieta de 1500 Kc")
+    </script>
+  </header><br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+   <div id="SeccImp">
+      <a href="#Imp">*Mandar a impresión</a>
+    </div>
+  <main>
+    <p id="indica">Rx</p>
+  </main>
+  <p id="indica">Sugerencia alimentaria para pacientes con dieta de restricción de carbohidratos de 1500 Kcal</p>
+  <div id="dia1">
+    <p><b>Primer día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Tortilla española : Huevo 1 pieza + Papa rallada 1 pieza + Pimiento morron verde + Cebolla al gusto + Aceite 1
+        cucharadita + Pimienta y sal </li>
+      <li>Pan Integral 1 pieza</li>
+      <li>Toronja ½ pieza o naranja 1 pieza</li>
+    </ul>
+    Comida:<br>
+    <ul>
+      <li>Espagueti al vapor ½ taza : Salsa de jitomate al gusto + Margarina 1 cucharadita</li>
+      <li>Puchero de pescado 1 ración de 90 gramos, con verduras al gusto : Pescado en trozos(Lubina, Sierra, Lisa o
+        mojarra) 90 gramos + Papa sin pelar 1 pieza + Zanahorias sin pelar 1 taza + Aceitunas 5 piezas + Calabacitas
+        picadas 1 taza + Ejotes 1 taza + Jitomate 1 pieza + Cebolla picada ¼ de taza + Ajo 1 diente + Hierbas de olor al
+        gusto + Aceite para freír 1 cucharada. *preparación : 1. - Pique las papas, las zanahorias, las calabaceas y los
+        ejotes y cuézalos en una olla con 13 tazas de agua. 2.– Licúe el jitomate con el ajo y la cebolla; fría hasta
+        que sazone y viértalos en la olla de las verduras. Agregue las hierbas de olor, la sal y la pimienta + 3.–
+        Cuando las verduras estén casi cocidas agregue el pescado y las aceitunas, hierva unos minutos mas hasta que
+        este cocido, sírvalo acompañado de limones, cebolla y chiles serranos picados.</li>
+      <li>Tortilla de maíz 2 piezas</li>
+      <li>Agua de Jamaica endulzada con sustituto de azúcar al gusto</li>
+    </ul><br>
+    Refrigerio a media tarde:
+    <ul>
+      <li>Yoghurt con fruta y salvado : yoghurt Ligth de sabor 150 gramos + Salvado de trigo natural ¼ de taza + Manzana
+        picada 1 pieza pequeña(Puede ser substituida por melón ó papaya 1 taza)</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Melón y/o papaya picados 1 taza</li>
+      <li>Papa gratinada : Papa al horno sin pelar 1 pieza pequeña + Queso Oaxaca ¼ de taza + Margarina sin sal + Salsa
+        mexicana casera</li>
+      <li>Ramitos de bróculi al vapor</li>
+      <li>Té (frío o caliente) o café</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia2">
+    <p><b>Segundo Día:</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Café al gusto o té</li>
+      <li>Leche l taza de 200 c.c.</li>
+      <li>Quesadillas dos piezas : Tortilla dos piezas + Queso 45 gramos + Aceite 1/2 cucharadita</li>
+      <li>Ensalada de jitomate</li>
+      <li>1 plátano</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo (de res, camarón, pescado o de pollo) con verduras y/o jitomate (sin papa ni zanahoria) al gusto.</li>
+      <li>Filete de pescado 100 gramos, frito en 5 ml de aceite de oliva y/o cartámo</li>
+      <li>Galletas de soda 6 piezas</li>
+      <li>Ensalada de lechuga al gusto aderezada con pimienta, limón, vinagre, con jitomate y apio con 1 taza de
+        aguacate picado </li>
+      <li>Agua de melón ó sandia endulzada con substituto de azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Café o té al gusto sin azúcar</li>
+      <li>1 Taza de leche</li>
+      <li>1 Sándwich de pollo : Dos piezas de pan de caja + 45 gramos de pollo desmenuzado + Margarina ligth en las
+        tapas de pan hasta 1/2 cucharadita + Jitomate al gusto + Chiles serranos en vinagre al gusto + Mostaza al gusto
+        + Aguacate picado ½ taza</li>
+      <li>Dos mandarinas</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia3">
+    <p><b>Tercer Día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Café al gusto o té</li>
+      <li>Leche l taza de 200 c.c.</li>
+      <li>Sincronizadas dos piezas : Tortilla dos piezas + Jamón 25 gramos picado + Queso 20 gramos + Aceite 1/2
+        cucharadita</li>
+      <li>Ensalada de jitomate</li>
+      <li>2 Naranjas</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo (de res, camarón, pescado o de pollo) con verduras y/o jitomate (sin papa ni zanahoria) al gusto.</li>
+      <li>Filete de res 100 gramos, frito en 5 ml de aceite de oliva y/o cartamo, con cebolla ¼ de taza, chiles serranos
+      </li>
+      <li>Tortilla dos piezas</li>
+      <li>Ensalada de lechuga al gusto aderezada con pimienta, limón, vinagre, con jitomate y apio con 1 taza de
+        Zanahoria picada.</li>
+      <li>Agua de tamarindo, endulzada con substituto de azúcar</li>
+      <li>1 rebanada de melón</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Café o té al gusto sin azúcar</li>
+      <li>1 Taza de leche</li>
+      <li>Dos entomatadas : Dos piezas de tortilla + 0 gramos de pollo desmenuzado + 20 gramos de queso blanco rallado +
+        Aceite de cartamo 1/2 cucharadita, para freir las tortillas + Puré e jitomate al gusto + Chiles serranos en
+        vinagre al gusto + Cebolla picada ½ taza</li>
+      <li>Dos mandarinas</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia4">
+    <p><b>Cuarto Día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Café al gusto o té</li>
+      <li>Leche l taza de 200 c.c.</li>
+      <li>1 torta de jamón : 1 Bolillo sin nada de migajón + Jamón 25 gramos picado + Queso 20 gramos blanco + Margarina
+        Ligth 1/2 cucharadita + Mostaza al gusto + Jitomate al gusto + Chiles serranos en vinagre al gusto</li>
+      <li>jugo de jitomate con limón al gusto </li>
+      <li>1 manzana</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo (de res, camarón, pescado o de pollo) con verduras y/o jitomate (sin papa ni zanahoria) al gusto.</li>
+      <li>Pollo despellejado, sin hueso 100 gramos, cocido y posteriormente frito en 5 ml de aceite de oliva y/o
+        cartamo, con cebolla ¼ de taza, chiles serranos</li>
+      <li>Tortilla dos piezas</li>
+      <li>Ensalada de lechuga al gusto aderezada con pimienta, limón, vinagre, con jitomate y apio con 1 taza de
+        Zanahoria picada.</li>
+      <li>Agua de limón, endulzada con substituto de azúcar</li>
+      <li>1 pera (75 gramos)</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Café o té al gusto sin azúcar</li>
+      <li>1 Taza de leche</li>
+      <li>Dos tacos de biftec :Dos piezas de tortilla + 45 gramos de Biftec desmenuzado + Aceite de cartamo 1/2
+        cucharadita, para freír la carne y empapar las tortillas, en el sobrante + Salsa mexicana + Jitomate al gusto +
+        Chiles serranos al gusto + Aguacate picado ¼ de taza + Cebolla picada ¼ de taza + Perejil al gusto </li>
+      <li>Piña una rebanada</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia5">
+    <p><b>Quinto Día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Café al gusto o té</li>
+      <li>Leche l taza de 200 c.c.</li>
+      <li>1 Huevo frito a la mexicana : 1 huevo + Aceite de cartamo1/2 cucharadita + Salsa mexicana al gusto + Lechuga y
+        rábanos</li>
+      <li>Dos tortillas</li>
+      <li>Jugo de jitomate con limón al gusto </li>
+      <li>18 Uvas</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo (de res, camarón, pescado o de pollo) con verduras y/o jitomate (sin papa ni zanahoria) al gusto.</li>
+      <li>1 chuleta de puerco o de res de 100 gramos, frita en 5 ml de aceite de oliva y/o cartamo, con cebolla ¼ de
+        taza, chiles serranos</li>
+      <li>Tortilla dos piezas</li>
+      <li>Ensalada de lechuga al gusto aderezada con pimienta, limón, vinagre, con jitomate y apio con 1 taza de
+        Aguacate picado.</li>
+      <li>Agua de papaya, endulzada con substituto de azúcar</li>
+      <li>1 pera (75 gramos)</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Café o té al gusto sin azúcar</li>
+      <li>1 Taza de leche</li>
+      <li>Dos tacos de pollo + Dos piezas de tortilla + 45 gramos de pollo desmenuzado + Aceite de cartamo 1/2
+        cucharadita, para freír el pollo y empapar las tortillas, en el sobrante + Salsa mexicana + Jitomate al gusto +
+        Chiles serranos al gusto + Aguacate picado ¼ de taza + Cebolla picada ¼ de taza + Perejil al gusto</li>
+      <li>Papaya una rebanada (140 g)</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia6">
+    <p><b>Sexto Día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Café al gusto o té</li>
+      <li>Leche l taza de 200 c.c.</li>
+      <li>1 Hot Dog : 1 Salchicha frita en Aceite de cartamo1/4 cucharadita + 1 Pan para Hot dog (o medias noches) + ¼
+        de Cucharadita de mayonesa Ligth + Jitomate natural ( No salsa de jitomate embotellada) + Mostaza al gusto +
+        Chiles serranos en vinagre + Pepinos en vinagre Salsa mexicana al gusto</li>
+      <li>Jugo de jitomate con limón al gusto</li>
+      <li>1 Durazno</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Caldo (de res, camarón, pescado o de pollo) con verduras y/o jitomate (sin papa ni zanahoria) al gusto.</li>
+      <li>1 Bistec de res de 100 gramos, frito en 5 ml de aceite de oliva y/o cartamo, con cebolla ¼ de taza, chiles
+        serranos</li>
+      <li>Tortilla dos piezas</li>
+      <li>Ensalada de lechuga al gusto aderezada con pimienta, limón, vinagre, con jitomate y apio con 1 taza de
+        Aguacate picado.</li>
+      <li>Agua de naranja, endulzada con substituto de azúcar</li>
+      <li>1 Guayaba (75 gramos)</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Café o té al gusto sin azúcar</li>
+      <li>1 Taza de leche</li>
+      <li>1 Sándwich de Atún : Dos piezas de pan de caja tostado + 45 gramos de atún en agua desmenuzado + Mayonesa
+        Ligth 1/2 cucharadita, para untar en las tapas de pan + Salsa mexicana + Jitomate al gusto + Chiles serranos al
+        gusto + Aguacate picado ¼ de taza + Cebolla picada ¼ de taza + Perejil al gusto</li>
+      <li>Fresas 18 piezas (200 g)</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia7">
+    <p><b>Septimo día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Torta de Jamón :Bolillo sin migajón + Jamón de pierna 1 rebanada de 30 cortada en tiritas. + Pimiento verde y
+        jitomate cortados en rodajas. + Perejil picado + Chiles en vinagre y mostaza + Salsa Catsup</li>
+      <li>Toronja o plátano ½ pieza</li>
+      <li>Café al gusto o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Chicharos con jamón : Chicharros sin vaina ½ taza + Jamón de pierna picado finamente 1 rebanada + Consomé 300
+        c.c.:Perejil 1 ramita + Aceite para freír 5 c.c.+ Sal y pimienta + Cebolla picada, 1 trozo pequeño + Zanahorias
+        cortadas en cuadritos 1 pieza *Preparación : +– En una olla con el aceite, fría la cebolla hasta que esté
+        transparente. Agregue las zanahorias, el jamón y los chícharos. Fría unos 10 minutos más. Añada la pimienta y la
+        sal.– Vierta el consomé y el perejil; baje la llama y tape la olla. Cueza hasta que los chícharos estén tiernos.
+      </li>
+      <li>Guisado de calabacitas con elote : Calabacitas grandes 5 porciones +Granos de elote ¾ de taza + Jitomate2
+        piezas + Queso fresco(o Oaxaca) rallado 3/4 de taza o 90 gramos + Cebolla ½ taza + Ajo 1 ½ dientes + Perejil
+        picado 3 cucharadas + Aceite para freír 7.5 c.c. 1 ½ cucharadaitas *Preparación :– Pique en cuadritos las
+        calabacitas – Licúe el jitomate, con el ajo y la cebolla. Vierta en una sartén y fría en el aceite hasta que
+        sazone. Añada una taza de agua con una pizca de sal.– Ponga en la sartén las calabacitas y los granos de elote.
+        Hierva hasta que se suavicen – Retire del fuego y añada el queso y el perejil</li>
+      <li>Arroz blanco al vapor ½ taza </li>
+      <li>Tortilla de maíz 1 pieza</li>
+      <li>Gelatina dietética con fruta : Mandarina en gajos ½ pieza + Pasitas 1 cucharadita + Gelatina sin azúcar
+        preparada con agua + </li>
+      <li>Agua de limón sin azúcar (Edulcorantes)</li>
+    </ul><br>
+    Refrigerio de media tarde:
+    <ul>
+      <li>Esquites : Granos de elote hervidos ½ taza + Queso fresco o panela rallado 3 cucharadas + Salsa picante y jugo
+        de limón + Jicama rallada + Naranja 1 pieza + Salsa picante</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Tortilla estilo ranchero : Zanahoria, apio, calabacita, cebolla, espinaca, lechuga y pimiento verde picados
+        finamente + Queso Oaxaca o fresco deshebrada o rallado ¼ de taza + Tortilla de harina integral 2 piezas +
+        Aderezo reducido en calorías 1 cucharada.* Preparación :1. - Incorpore las verduras picadas con él aderezó y
+        colóquelas sobre una de las tortillas. 2. - Ponga encima el queso y cubra con la otra tortilla. – Caliente en el
+        horno unos minutos hasta que dore. </li>
+      <li>é sabor a frutas o café</li>
+      <li>Rajas de canela</li>
+      <li>Endulzante bajo en calorías</li>
+    </ul>
+  </div>
+  <br>
+  <hr><br>
+  <div id="dia8">
+    <p><b>Octavo día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Ensalada de macarrón : Macarrón cocido ¾ taza + Queso Cotagge ¼ taza o queso mozzarella rallado 30 g +
+        Pimiento verde, zanahoria, y cebolla picados al gusto.Incorpore todos los ingredientes, enfríen poco y sirva con
+        6 cuadritos de galletas salada integrales al gusto.</li>
+      <li>Yoghurt light de sabor 150 g.</li>
+      <li>Endulzante artificial (Canderel o Splenda)</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Sopa de flor de calabaza 1 ración (Ingredientes para 3 porciones): Flor de calabaza 1 manojo + Chiles poblanos
+        3 piezas + Elotes 3 piezas + Caldo de pollo desgrasado 5 tazas + Cebolla picada ½ pieza + Ajo picado 3 dientes +
+        Epazote 1 rama + Aceite para freír 1 cucharada + Sal al gusto *Preparación: 1. - Desgrane los elotes y cuézalos
+        en una taza de agua con sal. 2. - Tueste, sude, limpie y desvene los chiles, pártalos en rajas. 3. - Limpie,
+        lave y pique las flores, fríalas con ajo y cebolla unos 5 minutos 4. - Machaque ligeramente las flores 5. - Fría
+        las rajitas, agregue las flores, el epazote, los granos de elote, el agua en que los coció y las 5 tazas de
+        caldo de pollo, deje hervir unos 5 minutos mas y sírvala </li>
+      <li>Pollo “Tepic” 1 muslo pequeño(Ingredientes para 3 porciones): Muslos de pollo sin piel 3 piezas + Papas en
+        cuadritos sin pelar 2 tazas + Calabaceas 6 piezas + Jitomates 3 piezas + Cebolla picada 1 taza + Aceite para
+        freír 2 cucharadas + Vinagre 3 cucharadas + Lechuga finamente picada 3 tazas + Chile piquin en polvo ½ cucharada
+        + Orégano seco y molido ½ cucharada + Sal y pimienta *Preparación: 1. - Cueza las calabacitas (Pueden cocerse
+        junto con el pollo) 2. - Rebane la papa y fríalas. 3. - Cueza el pollo con una cebolla, sal y pimienta,
+        escúrralo y dórelo ligeramente en el aceite .Coloque el pollo en un platón y ponga alrededor las papas, las
+        calabacitas rebanadas y la lechuga picada. 4. - Licúe el jitomate con la otra cebolla y agréguelo sobre el
+        pollo, espolvoree orégano chile piquín, sal y pimienta, rocíelo con vinagre.</li>
+      <li>Verduras al gusto</li>
+      <li>Arroz blanco al vapor ½ taza</li>
+      <li>Polvo para preparar bebida light de toronja 2 vasos.</li>
+    </ul><br>
+    Refrigerio de media tarde:
+    <ul>
+      <li>Yoghurt con fruta : Melón o papaya picados una taza + Yoghurt natural descremado 50 g.</li>
+      <li>Pan con mermelada 1 pieza : Pan tostado 1 pieza + Mermelada de dieta 2 cucharaditas.</li>
+      <li>Bebida light (Opcional) Sabor toronja</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Ensalada de atún : Atún en agua ½ lata + Lechuga picada al gusto + Cebolla y cilantro picado al gusto +
+        Aderezo bajo en calorías 1 cucharadita</li>
+      <li>Toronja o plátano ½ pieza</li>
+      <li>Galletas saladas integrales 16 cuadritos</li>
+      <li>Té frío sabor fruta endulzante de bajas calorías</li>
+    </ul>
+  </div>
+  <br>
+  <hr><br>
+  <div id="dia9">
+    <p><b>Noveno día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Frijoles con queso : Frijoles machacados 1/3 taza + Aceite de cartámo 1 cucharadita + Perejil picado y cebolla
+        finamente picada al gusto + Queso mozzarella 1 rebanada de 30 g.(Se podría substituir por Oaxaca) + Machaque los
+        frijoles y combínelos con el perejil y la cebolla. Untelos al pan. Cubra con queso y hornee hasta que el queso
+        se derrita. + Salsa mexicana + Jitomate molido, chile verde (serrano), cilantro y cebolla picados al gusto.</li>
+      <li>Pan integral 1 rebanada</li>
+      <li>Naranja en gajos 1 pieza o puré de manzana(1 pieza chica) con canela en polvo.</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Consomé de res desgrasado con verduras</li>
+      <li>Tiritas de pollo a la mostaza 1 ración(Ingredientes para dos raciones) :Pechugas de pollo sin piel aplanadas
+        de 250 g + Salvia seca en polvo ¼ cucharadita + Tomillo seco en polvo ¼ cucharadita + Harina 4 cucharaditas +
+        Pimienta negra1/8 cucharadita + Margarina sin sal 1 cucharadita + Cebollin finamente picado 1 pieza
+        + Vino blanco ¼ taza
+        + Caldo de pollo sin sal 1/3 de taza
+        + Yoghurt natural descremado ¼ taza
+        + Mostaza 1 cucharadita
+        + Perejil picado fresco c cucharada
+        * Preparación:
+        Unte ambos lados de la pechuga con la salvia y el tomillo; córtela luego en tiras de 4 cm.
+        Mezcle tres cucharaditas de la harina con la pimienta en un plato. Presione las tiritas de pollo con esta mezcla
+        para cubrirlas bien y sacuda el exceso.
+        En una sartén gruesa antiadherente de 25 cm. Derrita la margarina. Agregue el pollo hasta dorarlo. Páselo a un
+        platón caliente. Ponga el cebollino en el sartén y fríalo revolviendo 30 segundos. Añada el vino y hierva sin
+        tapar por un minuto, Incorpore el caldo y deje hervir un minuto
+        En tazón pequeño mezcle, revolviendo el Yoghurt, la harina restante y la mostaza, incorpore la mezcla a los
+        jugos que están en la sartén.
+        Deje la salsa 1 a 2 minutos en el fuego moderado, sin dejar de revolver, hasta que espese; evite que hierva por
+        que se hacen grumos.
+        Ponga el pollo en el sartén y cocínelo destapado de 1 a 2 minutos o hasta que se caliente bien. Espolvoree el
+        perejil </li>
+      <li>Tortillas de maíz 1 pieza</li>
+      <li>Ensalada de elote : Lechuga picada al gusto + Granos de elote hervidos ½ taza + Aderezo mostaza o jugo de
+        limón + Sal</li>
+      li>Polvo light para preparar refresco sabor toronja 1 o 2 vasos</li>
+    </ul>
+    Refrigerio de media tarde:
+    <ul>
+      <li>Gelatina con fruta : Gelatina de dieta sabor naranja, preparada con ½ taza de agua + Mandarina en gajos ½
+        pieza + Pasitos 1 cucharada</li>
+      <li>Pan con mantequilla y canela : Pan integral 1 rebanada + Margarina suave para untar 1 cucharadita + Canela en
+        polvo al gusto + Dore el pan de un lado, voltéelo y úntele la margarina para terminar de dorar el pan,
+        espolvoree con la canela.</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Mandarina 1 pieza</li>
+      <li>Hamburguesa de pollo: Ensalada de col 2 cucharadas + Bolillo integral, partido y tostado + 1 pieza + Pollo
+        deshebrado 30 g + Jitomate 1 pieza + Catsup 2 cucharadas + Mostaza, pepinillos encurtidos y/o chiles en vinagre
+        al gusto. Ponga la col rallada finamente en la mitad inferior del bollo, cubra con el pollo, las rebanadas de
+        jitomate, sal y pimienta. Tape con la otra tapa del bollo.</li>
+    </ul>
+  </div>
+  <br>
+  <hr><br>
+  <div id="dia10">
+    <p><b>Decimo día</b></p><br>
+    Desayuno:
+    <ul>
+      <li>Torta de jamón : Bolillo sin migajón 1 pieza + Jamón de pierna, cortado en tiritas 1 rebanada 30 g. + Pimiento
+        verde y jitomate en rodajas ½ taza + Perejil picado al gusto + Chiles en vinagre y mostaza al gusto + Salsa
+        Catsup 2 cucharadas.</li>
+      <li>Toronja o platano ½ pieza</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Chicharos con jamón 1 taza: Chicharos sin vaina 2 tazas + Jamón de pierna finamente picado 4 rebanadas +
+        Cebolla picada un trozo. + Zanahoria cortadaen cuadritos 5 piezas + Consomé 1 ½ taza + Perejil 1 rama + Aceite
+        para freir 1 cucharada + Sal y pimienta * Preparación : En una olla con el aceite fría la cebolla hasta que este
+        transparente, agregue las zanahorias, el jamón, y los chicharos. Fria unos 10 minutos mas. Añada la sal y la
+        pimienta. Vierta el consomé y el perejil, baje la flama y tape la olla. Cueza hasta que los chicharos esten
+        tiernos. </li>
+      <li>Guisado de calabacitas con elote 1 porción </li>
+      <li>Arroz blanco al vapor ½ taza</li>
+      <li>Tortilla de maíz 1 pieza</li>
+      <li>Gelatina de dieta con fruta : Mandarina en gajos ½ pieza + Pasitas 1 cucharadita + Gelatina preparada con agua
+        ½ taza</li>
+      <li>Agua de limón sin azucar al gusto.</li>
+    </ul><br>
+    Refrigerio a media tarde:
+    <ul>
+      <li>Esquites : Granos de elotes 1 taza + Queso fresco o panela rallada 3 cucharadas + Salsa picante y jugo de
+        limón al gusto</li>
+      <li>Jicama rallada al gusto</li>
+      <li>Naranja 1 pieza</li>
+      <li>Salsa picante al gusto</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Tortilla estilo ranchero : Zanahoria, apio, calabacita, cebolla, espinaca, lechuga y pimientos verdes picados
+        finamente.
+        + Queso Oaxaca deshebrado o fresco ¼ de taza
+        + Tortilla de harina integral 2 piezas
+        + Aderezo reducido en calorias 2 cucharaditas
+        + Incorpore las verduras picadas con el aderezo y coloquelas sobre la tortilla.
+        + Ponga el queso encima y cubra con la otra tortilla.
+        + Caliente en el horno hasta que se dore.</li>
+    </ul>
+  </div>
+  <br>
+  <hr><br>
+  <p><b>Tips</b></p>
+  Se pueden usar bebidas alcohólicas para cocinar, ya cuando se cocina en calor directo o al horno, el alcohol se
+  evapora, dejando mínima cantidad de calorías, y da el sabor a los alimentos, en caso de desear tomar alguna bebida
+  alcohólica.<br>
+  Se puede consumir hasta dos copas. (Una copa se considera de 360 ml. de cerveza, 120 ml de vino), o 45 ml de bebidas
+  destiladas, a cambio de una ración de pan por medida de cualquiera de estos licores <br>
+  Es importante que al iniciar su plan alimenticio, mida y/o pese los alimentos. Tomando en cuenta que el contenido de
+  una taza puede diferir, ya que hay tazas de muy diferentes tamaños, una medida estándar es de 240 ml. Una vez que
+  usted se familiarice con el tamaño de las raciones ya no será necesario pesar ni medir los alimentos, visualmente
+  usted se aproximará a la porción de alimentos que le indica su plan de comidas.<br>
+  Hay en el mercado muchos alimentos marcados como “dietéticos” o “bajos en calorías”, pero estos pueden tener azúcar
+  en diferentes formas. La sacarosa (o azúcar de mesa) o cualquier otra azúcar como el Almidón de maíz hidrolizado,
+  azúcar invertido, dextrosa, fructosa, jarabe de maíz, lactosa, manitol, sorbito o xilitol. Estos azúcares contienen
+  la misma cantidad de calorías que la sacarosa.<br>
+  Si continua está dieta, por más de diez días, los otros días podría repetir, el menú que más le satisfizo,
+  pudiendo ser sí no se trato del primer día, el del séptimo día, puede revolver los menús de cena comida o desayuno,
+  substituyendo el desayuno del cuarto día, por el del tercero, la comida del segundo por la del cuarto etc.
+  <br>
+  <hr><br>
+  <main>
+    <footer>
+      <div id="Final">
+        <div id="localizacion">
+          <hr>
+          <p id="domicilio1"></p><br>
+          <p id="telefonoD"></p><br>
+        </div>
+        <div id="Hosp">
+          <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+        </div>
+      </div>
+      <div id="SeccImpr">
+        <a name="Imp">
+          <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+        </a>
+      </div>
+    </footer><br><br>
+  </main>
+</body>
+
+</html>

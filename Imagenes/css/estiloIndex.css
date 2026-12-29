@@ -1,0 +1,157 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  width: 100%;
+  margin-top: 1.5%;
+  font-size: 16px;
+  background-color: rgb(199, 230, 214);
+  text-align: center;
+  background:  -webkit-linear-gradient(bottom, #FFFFFF, #2194ce); 
+}
+#titulo{
+  margin-top:15%;
+  font-size:3.5em;
+  color: #dcdceb;
+  margin-left: 1%;
+}
+ #encabezado{
+  margin-left: 35%;
+ }
+#escudo{
+  margin-top: 1.5%;
+  float: left;
+  margin-bottom: 1.5%;
+}
+#calculos{
+  width: 60%;
+  margin-left: 7%;
+  background-color: #dcdceb;
+  border: 1px solid #8f8888;
+  font-size: 1.5em;
+  text-align: center;
+  display: inline-block;
+  border-radius: 20px;
+  box-shadow: (150,150,150)5px 5px 20px inset;
+  background: -webkit-linear-gradient(top, #FFFFFF, #2194ce); 
+  background: -moz-linear-gradient(top, #FFFFFF 50%, #006699); 
+}
+#calculos:hover{
+  -moz-transform: rotate(5deg); 
+ -webkit-transform: rotate(5deg);                   
+}
+#IMC{
+  font-size: 2.11em;
+}
+#funciones{
+  width: 100%;
+  margin-top: 2%;
+  font-size: 1.2em;
+  list-style: none;
+  clear: right;
+  display: inline-block;
+}
+#recetarios{
+  width: 91%;
+  border: solid 1px #000;
+  margin-left: 4%;
+  list-style: none;
+  background: #cec2c2;
+  clear: right;
+  display: inline-block;
+}
+
+#formatos{
+  width: 91%;
+  border: solid 1px #000;
+  margin-left: 4%;
+  list-style: none;
+  background: #b4abab;
+  clear:right; 
+  display: inline-block;
+}
+#Ejercicios{
+  width: 91%;
+  border: solid 1px #000;
+  margin-left: 4%;
+  list-style: none;
+  background: #b4abab;
+  clear:right; 
+  display: inline-block;
+}
+#Menues{
+  width: 96%;
+  height: auto;
+  margin-left: 3%;
+}
+#dietas{
+  width: 48%;
+  float: left;
+  list-style: none;
+  background: #cec2c2;
+}
+#dietas2{
+  width: 48%;
+  float: left;
+  list-style: none;
+  background: #cec2c2;
+  margin-bottom: 3%;
+}
+#Recomendaciones{
+  width: 35%;
+  display: block;
+  border: solid 1px #000;
+  margin-left: 6.3%;
+  list-style: none;
+  background: #b4abab;
+  clear: right;
+}
+main{
+  -webkit-box-sizing:border-box ;
+}
+footer{
+  width: 100%;
+  margin-top: 1%;
+  border: solid 1px #000;
+}
+#autor{
+  width: 100%;
+  float: left;
+  text-align: center;
+  
+  background-color: #FFFFFF;
+}
+@media (max-widt:1920px){
+	#titulo{
+		font-size: 1.7em;
+  }
+	#encabezado{
+	  margin-left:30%;
+	}
+  #ImEs{
+    width: 400px;
+    height: 290px;
+  }
+}
+@media (max-width:1367px){
+  #titulo{
+    font-size: 1.5em;
+  }
+  #encabezado{
+    margin-left:23%;
+  }
+  #calculos{
+    margin-left: .5%;
+    margin-top: 1%;
+  }
+}
+@media (max-width:1152px) {
+  body{
+    width: 1000px;
+  }
+  #calculos{
+    font-size: 2em;
+  }
+}
+

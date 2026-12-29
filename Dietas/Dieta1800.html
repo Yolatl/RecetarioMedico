@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 1000 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Dieta de 1800 Kc </div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Dieta de 1800 Kc")
+    </script>
+  </header>
+   <div id="SeccImp">
+      <a href="#Imp">*Mandar a impresión</a>
+    </div>
+  <main>
+  <main><br>
+    <p id="fecha">Fecha de prescripción</p><br>
+    <p id="nomp">Nombre</p>
+    <p id="indica">Rx</p>
+  </main>
+  <main>
+    <div id="dia1">
+      Primer día<br>
+      <b>Desayuno:</b><br>
+      <ul>
+        <li>Jugo de naranja</li>
+        <li>Huevos a la mexicana : Huevo 1 pieza + Aceite 1 cucharadita + Jitomate y cebolla picada 3 cucharadas soperas
+          + Pimienta y sal</li>
+        <li>Tortilla de maíz 2 piezas </li>
+        <li>Leche con café : Leche descremada 1 vaso de 250 c.c. + café</li>
+        <li>pan de dulce(biscocho) 1 pieza</li>
+      </ul><br>
+      <b>Colación de media mañana:</b>
+      <ul>
+        <li>Una manzana mediana</li>
+      </ul><br>
+      Comida:
+      <ul>
+        <li>Sopa de lentejas 1 tazon chico</li>
+        <li>Ensalada de atún : Atún en agua ½ lata + Mayonesa ½ cucharada + Lechuga al gusto + Jitomate y cebolla
+          picados 3 cucharadas (30 c.c.) + Zanahoria y chicharo cocidos 5 cucharadas soperas(de los dos) + Salsa de
+          jitomate al gusto</li>
+        <li>Galletas saladas 6 piezas</li>
+        <li>Agua de limón</li>
+        <li>Limón libre</li>
+        <li>Azucar 2 cucharaditas (10c.c.)</li>
+      </ul><br>
+      <b>Cena:</b>
+      <ul>
+        <li>Melón y/o papaya picados 1 taza.</li>
+        <li>Pasitas 2 cucharadas soperas</li>
+        <li>Leche descremada 1 vaso de 250 c.c.</li>
+        <li>All Bran 1 plato mediano</li>
+        <li>Miel 2 cucharaditas</li>
+      </ul>
+    </div>
+    <br>
+    <hr><br>
+    <div id="dia2">
+      Segundo día<br>
+      <b>Desayuno:</b>
+      <ul>
+        <li>Mandarina en gajos 2 piezas mediana</li>
+        <li>Jugo de zanahoria 1 vaso de 250 c.c.</li>
+        <li>Enfrijoladas : Tortillas de maíz 2 pieszas medianas + Frijoles molidos sin grasa 1 tazon chico + Queso
+          panela 4 rebanadas medianas + Pollo deshebrado sin grasa 1 puño + Crema de vaca una cucharadita</li>
+        <li>Café con azucar 2 cucharaditas</li>
+      </ul><br>
+      <b>Colación de media mañana:</b>
+      <ul>
+        <li>Papaya 1 plato grande</li>
+        <li>Galletas de salvado 1 paquete individual</li>
+      </ul><br>
+      <b>Comida:</b>
+      <ul>
+        <li>Manzana una pieza mediana</li>
+        <li>Arroz rojo 1 plato chico</li>
+        <li>Carne de res asada : Filete de res magro 1 filete mediano(100 g) + Aceite (1/2 cucharadita)</li>
+        <li>Ensalada de lechuga con limón 1 plato mediano</li>
+        <li>Agua de melón</li>
+        <li>Melón 1 rebanada delgada</li>
+        <li>Azúcar 4 cucharaditas</li>
+      </ul><br>
+      <b>Cena:</b>
+      <ul>
+        <li>Yogurt con frutas 1 vaso</li>
+        <li>Corn Flakes 1 plato mediano + Plátano 1 pieza grande</li>
+        <li>Té con azúcar 2 cucharaditas</li>
+      </ul>
+    </div>
+    <br>
+    <hr><br>
+    <div id="dia3">
+      Tercer día<br>
+      <b>Desayuno:</b>
+      <ul>
+        <li>Jugo de mandarina 1 vaso 250 c.c.</li>
+        <li>Sincronizadas : Tortillas de maíz 2 piezas + Jamón de pavo magro 2 rebanadas + Queso Oaxaca 1 tira mediana +
+          Jitomate tres rodajas</li>
+      </ul>
+      Colación de media mañana:
+      <ul>
+        <li>Pera 1 pieza mediana</li>
+        <li>Yakult 1 botecito</li>
+      </ul><br>
+      <b>Comida:</b>
+      <ul>
+        <li>Naranja en gajos 1 pieza mediana</li>
+        <li>Sopa de fideo con frijoles molidos</li>
+        <li>Pasta para sopa 1 plato chico</li>
+        <li>Frijoles molidos sin grasa 1 tazon chico</li>
+        <li>Puré de jitomate 2 cucharadas soperas</li>
+        <li>Pechuga de pollo asada: ¼ de pechuga mediana + Aceite ½ cucharadita</li>
+        <li>Tortilla de maíz 1 pieza mediana</li>
+        <li>Chayote al vapor 1 pieza grande</li>
+        <li>Helado de vainilla 1 bola grande</li>
+      </ul><br>
+      <b>Cena:</b>
+      <ul>
+        <li>Fresa picada 1 palto mediano</li>
+        <li>Leche 1 vaso de 250 c.c.</li>
+        <li>Bran Flackes 1 plato mediano</li>
+        <li>Azúcar 2 cucharaditas</li>
+      </ul>
+    </div>
+    <br>
+    <hr><br>
+    <div id="dia4">
+      Cuarto día:<br>
+      <b>Desayuno:</b>
+      <ul>
+        <li>Leche 1 vaso de 250 c.c.</li>
+        <li>Hot Cakes</li>
+        <li>Hot Cakes 3 piezas delgadas</li>
+        <li>Margarina 2 cucharaditas</li>
+        <li>Cajeta 2 cucharaditas</li>
+      </ul><br>
+      <b>Colación matutina:</b>
+      <ul>
+        <li>Pera una pera mediana</li>
+      </ul><br>
+      <b>Comida:</b>
+      <ul>
+        <li>Sopa de verduras 1 tazon chico</li>
+        <li>Arroz blanco al vapor 1 plato mediano</li>
+        <li>Tinga de pollo : Pechuga desmenuzada ¼ de pechuga mediana + Cebolla en rodajas ½ pieza chica + Puré de
+          jitomate 3 cucharadas soperas + Aceite ½ cucharadita</li>
+        <li>Tortilla de maíz 1 pieza mediana</li>
+        <li>Frijoles de la olla sin grasa 1 tazón chico</li>
+      </ul><br>
+      <b>Cena:</b>
+      <ul>
+        <li>Plátano 1 pieza grande</li>
+        <li>Uvas 10 piezas</li>
+        <li>Naranja en gajos 1 pieza</li>
+        <li>Leche 1 vaso de 250 c.c.</li>
+        <li>Salvado de trigo 3 cucharadas soperas</li>
+      </ul>
+    </div>
+    <br>
+    <hr><br>
+    <p><b>Tips</b></p><br>
+    <p>Se pueden usar bebidas alcohólicas para cocinar, ya cuando se cocina en calor directo o al horno, el alcohol se
+      evapora, dejando mínima cantidad de calorías, y da el sabor a los alimentos, en caso de desear tomar alguna bebida
+      alcohólica, puede consumir hasta dos raciones.</p><br>
+    <p> Una copa se considera de 360 ml. De cerveza,</p>
+    <p> 120 ml de vino,</p>
+    <p>o 45 ml de bebidas destiladas</p>
+    <p>a cambio de una ración de pan por copa de vino </p><br>
+    <p>Es importante que al iniciar su plan alimenticio mida y/o pese los alimentos. Tomando en cuenta que el contenido
+      de una taza puede diferir ya que hay tazas de muy diferentes tamaños, una medida estándar es de 240 ml. Una vez
+      que usted se familiarice con el tamaño de las raciones ya no será necesario pesar ni medir los alimentos,
+      visualmente usted se aproximara a la porción de alimentos que le indica su plan de comidas.</p>
+    <p>Hay en el mercado muchos alimentos marcados como “dietéticos” o “bajos en calorías”, pero estos pueden tener
+      azúcar en diferentes formas. La sacarosa (o azúcar de mesa) o cualquier otro azúcar como el Almidón de maíz
+      hidrolizado, azúcar invertido, dextrosa, fructosa, jarabe de maíz, lactosa, manitol, sorbito o xilitol. Estos
+      azúcares contienen la misma cantidad de calorías que la sacarosa.</p>
+    <P>Los otros día podría repetir el menú mas le satisfizo, pudiendo si no se trato del primer día, o el séptimo día,
+      puede revolver los menús de cena comida o desayuno substituyendo el desayuno del cuarto día por el del tercero, la
+      comida del segundo por la del cuarto etc.</P>
+    <P>Las verduras son ricas en fibra y son una fuente excelente de vitaminas y oligoelementos. Al cocinarlas sazónelas
+      con hierbas de olor, especias, limón o vinagre, para evitar agregarles calorías extras como el aceite o los
+      aderezos prefabricados. Si utiliza grasa para sazonarlas, tiene que contar la cantidad de calorías para
+      descontarlas de las de la dieta </P>
+    <P>Los jugos de las frutas son ricos en azucares (principalmente fructosa) y prácticamente no contienen fibra, por
+      lo que es más recomendable consumir las frutas integras, en lugar de sus jugos y siempre que sea posible comerlas
+      con cáscara y/o semillas</P>
+    <P>Las grasas son alimento con una alta densidad energética, por lo que al consumirlas se sube de peso con
+      facilidad, si nos excedemos en su ingestión, el incremento ponderal será mayor. Las grasas de tipo saturado se
+      encuentran principalmente en carnes, lácteos no descremados, mantequillas, crema y manteca vegetal.</P>
+    <P>Prefiera el consumo de grasas monoinsaturadas como la del aguacate, aceite de oliva, cacahuates y nueces o las
+      grasas poliinsaturadas como la presente en aceites vegetales y los pescados. Si debe reducir el consumo de grasa
+      de su dieta, es aconsejable preferir los lácteos descremados y las carnes sin grasa visible, el añadir aderezos a
+      sus ensaladas y evitar los alimentos fritos o grasosos.</P>
+  </main>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+    <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()"  id="btnImpresion">Imprimir documento</button>
+      </a>
+    </div>
+  </footer><br><br>

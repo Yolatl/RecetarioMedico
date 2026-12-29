@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 800 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Dieta de 1800 Kc p/cirrotico</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Dieta de 1800 Kc p/cirrotico")
+    </script>
+  </header><br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+  <div id="SeccImp">
+      <a href="#Imp">*Mandar a impresión</a>
+    </div>
+  <main>
+    <p id="indica">Rx</p>
+  </main>
+  <div id="desayuno">
+    <p><b>Dieta de 1800 cal, fija en 50 g. de proteínas vegetales con 50 mEq de Sodio:</b></p><br>
+    <P><b>Desayuno</b></P><br>
+    <ul>
+      <li>Atole sin leche 200 mls = l vaso</li>
+      <li>Leguminosas guisadas 6 cucharadas soperas.</li>
+      <li>Fruta Fresca 1 ración</li>
+      <li>Tortilla 2 Piezas</li>
+      <li>Grasa 3 cucharaditas</li>
+      <li>Mermelada ate o frutas en almíbar 30 g. = 1 ración</li>
+      <li>Mas l cápsula de sal de 514 mg* o ¾ de una jeringa de insulina (75UI)</li>
+    </ul><br>
+  </div>
+  <div id="Comida">
+    <p><b>Comida</b></p><br>
+    <ul>
+      <li>Sopa de arroz 5 Cucharadas soperas</li>
+      <li>Verduras 1 Plato</li>
+      <li>Protoleg (Proteína de soya) 120 gs en cocidos</li>
+      <li>Tortillas 1 pieza</li>
+      <li>Grasa 1 Cucharada</li>
+      <li>Agua de sabor con cítricos 200 mls</li>
+      <li>Ate o mermelada 30 gs = l ración</li>
+      <li>Mas l cápsula de sal 514 mg*, o ¾ de una jeringa de insulina (75UI)</li>
+    </ul><br>
+  </div>
+  <div id="Cena">
+    <p><b>Cena</b></p><br>
+    <ul>
+      <li>Atole sin leche 200 mls</li>
+      <li>Leguminosas guisadas 6 Cucharadas soperas</li>
+      <li>Fruta fresca 1 ración</li>
+      <li>Tortilla 1 pieza</li>
+      <li>Grasa 3 Cucharaditas</li>
+    </ul>
+  </div>
+  <br>
+  <p><b>Observaciones:</b></p><br>
+  **30 gs = 1 ración<br>
+  **Más una cápsula de sal de 514 mg*, o ¾ de una jeringa de insulina (75UI)<br>
+  **Las leguminosas son: Frijol, Lentejas, Garbanzo, Habas, Alubias, Chicharos.<br>
+  **Las cápsulas de sal se mandan hacer en la farmacia. Si no consigue las cápsulas de sal, la sal puede ser medida con
+  una jeringa de insulina de 1 ml, llena hasta el 0.75.<br><br>
+  <p><b>Limitaciones:</b></p><br>
+  <p>Los alimentos de origen animal, deben limitarse a .7 gramos por Kg de peso y este se mezcla con proteína vegetal al
+    gusto.</p>
+  <p>Son prohibidos los quesos, los embutidos, las conservas, los alimentos enlatados</p>
+  <p>El protoleg(Soya texturizada o cualquier proteína de origen vegetal) se puede mezclar con una tercera parte de
+    productos animales para darle sabor y ser mas aceptable por el enfermo</p>
+  <p>Es recomendable el uso de productos con alto contenido de potasio como el jitomate, el plátano, los cítricos, las
+    fresas etc.</p>
+  <p>Debe evitarse al máximo los alimentos duros como las tostadas, ya que pueden dañar la mucosa del esófago y producir
+    un sangrado de tubo digestivo</p>
+  <p><b>Medicamentos:</b></p>
+  Los indicados por su médico con apego estricto<br>
+  Vigilancia periódica del médico y laboratorio<br>
+  Se recomienda el enriquesimiento de la dieta con L-Ornitina y L-Aspartato<br><br>
+  <b>Esta dieta es una sugerencia temporal, ya que es recomendable consultar con un nutriologo, para hacer un programa
+    más adecuado, ya que el uso prolongado de este tipo de dieta puede provocar desnutrición,</b>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+     <div id="SeccImpr">
+        <a name="Imp">
+        <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+        </a>
+    </div>
+  </footer><br><br>
+</body>
+
+</html>

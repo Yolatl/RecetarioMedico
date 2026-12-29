@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Formato para prescribir medicamentos</title>
+  <link rel="stylesheet" href="RecetarB.css">
+
+</head>
+<body on load="iniciar">
+  <div id="titulo">Formato para prescribir medicamentos</div><br>
+
+  <div id="datos"> </div>
+  <p id="Inf1"> Fármacos disponibles: (Con su ratón seleccioneel medicamento a prescribir y paselo al recuadro de la derecha)</p>
+    <section id="cajaDedatos" class="caja">
+      <p>Información no disponible</p>
+      <div class="item-db" draggable="true"></div>
+    </section>
+
+    <p id="Inf2">Despues de introducir los medicamentos a prescribir, ordene la forma como serán escritos en su receta y una vez terminadas sus precripciones, oprima el botón inferior para generar su receta</p>
+    <section id="cajaPresc" class="caja">
+      <p><textarea id ="areaDeReceta" rows="22" cols="80"
+          placeholder="Seleccione los medicamentos a prescribir, deposite cada uno de ellos en este recuadro, copie el conjunto y posteriormente pase a la receta, la información seleccionada"></textarea>
+      </p>
+      <button id="btnMandar" onclick="enviaRec()">Botón para mandar prescripción al recetario</button>
+    </section>
+    <script src="RecetarB.js"></script>
+</body>
+
+</html>

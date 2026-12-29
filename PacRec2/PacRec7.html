@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Respaldo de pacientes</title>
+  <link rel="stylesheet" href="PacRec7.css">
+</head>
+<body onload="iniciar()">
+  <div id="titulo">Formato para introducir datos de pacientes</div>
+  <br>
+  <div id="datos">
+    <div id="cajaformulario">
+     <div id="EscMed"><img src="../Imagenes/SistemasYSalud.png" width="300pxx" height="300px"> </div>
+      <div id="formulario">
+        <label for="Nombre">Nombre </label>
+        <input type="text" name="texto" id="texto" placeholder="Nombre de pila">
+        <input type="text" name="texto2" id="texto2" placeholder="Apellidos"><br><br>
+        <label id="lblBusca"><button type="Button" id="btnBusca" onclick="buscarobjeto()">Busca paciente por apellido</button></label><br>
+        <textarea id="txtNotas" rows="8" cols="83" placeholder="Información de paciente solicitado"></textarea><br>
+        <label id="lblSex">
+          <div id="dvSexos">
+            Sexo: Masculino &nbsp;<input type ="radio" id="rdMasc"name="Sexo">&nbsp;
+            Femenino&nbsp;<input type="radio" id="rdFem" name="Sexo">
+          </div>
+        </label>
+        <label for="Gramage" id="lblfechNac">Fecha de nacimiento 
+        <input type="date" name="fechNac" id="fechNac"></label>
+        <label for="Tel" id="lblLocaliza">Teléfono(s)
+        <input type="text" name="Loc" id="Localiza" placeholder="Para posible localización en el futuro"></label><br>
+        <label for="presentacion" id="lblDx1">Diagnósticos: <input type="text" name="Dx1" id="Dx1"
+          placeholder="Escriba los diagnósticos probable, para recordar en próxima consulta">
+        </label><br><br>
+        <div id="dvContinua">
+        <label id="lblContinua"><button type="button" id="continua" onclick="Comprueba()">Continuar indicaciones</button>
+          &nbsp;&nbsp;</label>
+        </div>
+        <div id="Termina"><a href="../index.html">Regresar a índice de pacientes</a></div>
+
+      </div>
+      <div id="decisiones">
+        <div id="OtroTrat">Decisiones:
+          <p id="RecetaMed1"><button type="button" id="btnIndica1" name="recetas" onclick="meteMed()">Prescribir
+              medicamentos controlados y no controlados, estudios de laboratorio y gabinete ó cartas de envio</button></p><br>
+          <p id="RecetaMed2"><button type="button" id="btnIndica2" name="recetas" onclick="meteMed3()">Prescribir
+              medicamentos desde una base de datos</button></p><br>
+          <p id="RecetaMed8"><button type="button" id="btnIndica8" name="recetas" onclick="meteMed2()">Prescribir
+              medicamentos de venta controlada</button></p><br>
+          <p id="RecetaMed3"><button type="button" id="btnIndica3" name="recetas" onclick="meteCalc()">Calcular estado
+              nutricional</button></p><br>
+          <p id="RecetaMed4"><button type="button" id="btnIndica4" name="recetas" onclick="meteDieta()">Ofrecer
+              dietas</button></p><br>
+          <p id="RecetaMed5"><button type="button" id="btnIndica5" name="recetas" onclick="meteEjF()">Ofrecer programa
+              de ejercicios físicos</button></p><br>
+          <p id="RecetaMed6"><button type="button" id="btnIndica6" name="recetas" onclick="meteHosp()">Ofrecer rutinas
+              para hospital</button></p><br>
+          <p id="RecetaMed7"><button type="button" id="btnIndica7" name="recetas" onclick="meteComp()">Ofrecer
+              recomendaciones complementarias</button></p><br>
+          <p id="Respaldos"><button type="button" id="btnRespaldo" name="Recetas" onclick="agregarobjeto()">Respaldar
+              información recabada</button></p>
+          <br>
+        </div>
+        <div id="Resultados">
+          <label id="TratFarm"></label>
+          <label id="TratNut"></label>
+          <label id="TratFis"></label>
+          <label id="Consejo"></label>
+          <label id="TratHos"></label>
+        </div>
+      </div>
+    </div>
+    <section id="cajadatos">
+      <p>Información no disponible</p>
+    </section>
+    <script src="PacRec7.js"></script>
+</body>
+
+</html>

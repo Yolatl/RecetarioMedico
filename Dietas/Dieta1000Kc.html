@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 1000 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Dieta de 1000 Kc </div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+    <script>
+      localStorage.setItem("Dieta","Dieta de 1000 Kc")
+    </script>
+  </header>
+  <main><br>
+    <p id="fecha">Fecha de prescripción</p><br>
+    <p id="nomp">Nombre</p>
+    <div id="SeccImp">
+      <a href="#Imp"><div id="SIm">*Mandar a impresión</div></a>
+    </div>
+    <p id="indica">Rx</p>
+  </main>
+  <p id ="subt" alig="center">Dieta de 1000 Kilocalorías, con alto residuo, menú para 7 días y dos opciones más</p><br>
+  <hr>
+  <div id="dia1">
+    Primer día<br>
+    Desayuno:
+    <ul>
+      <li>Jugo de naranja 1 vaso chico de 125 ml.</li>
+      <li>Jamón con Champiñones :Jamón 1 ½ rebanadas + Champiñones ½ taza + Margarina light5 c.c. + Cebolla picada 1
+        cucharada</li>
+      <li>Pan integral 1 rebanada</li>
+      <li>Jitomate al gusto en rebanadas</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Crema de espárragos 1 taza</li>
+      <li>Bistec entomatado : Bistec 1 pieza de 60 g. + Caldillo de jitomate ½ taza </li>
+      <li>Chayote y zanahoria cocida 1 taza sazonada con sal y pimienta</li>
+      <li>Limón y margarina light</li>
+      <li>Ensalada de pepino con limón</li>
+      <li>Agua de jamaica o limón de 6 a 8 vasos</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Cóctel de frutas : Guayaba 2 piezas + Pera 1 pieza + Piña una taza.</li>
+      <li>Café o té </li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <br>
+  <div id="dia2">
+    Segundo día<br>
+    Desayuno:
+    <ul>
+      <li>Naranjada:Jugo de 1 naranja y un vaso de agua.</li>
+      <li>Sándwich de pavo : Pechuga de pavo 2 rebanadas. + Jitomate 1 pieza chica + Mayonesa light 1 cucharada</li>
+      <li>Papaya ½ taza con 2 cucharadas de salvado</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Consomé de pollo con verdura 1 taza</li>
+      <li>Pollo en salsa verde con rajas de chile poblano</li>
+      <li>Pollo media pechuga</li>
+      <li>Salsa verde guisada normal ½ taza</li>
+      <li>Papa cocida ½ taza</li>
+      <li>Nopales ½ taza</li>
+      <li>Rajas de chile poblano ½ taza</li>
+      <li>Agua de jamaica o limón de 6 a 8 vasos sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Ensalada de pera: Pera 1 pieza + Zanahoria 1 taza + Pepino 1 pieza + Lechuga 1 taza + Vinagre 2 cucharadas.
+      </li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <br>
+  <div id="dia3">
+    Tercer día<br>
+    Desayuno:
+    <ul>
+      <li>Jugo de naranja 1 vaso chico</li>
+      <li>Cereal de fibra 1 taza</li>
+      <li>Leche descremada ½ taza</li>
+      <li>Nectarina 1 pieza</li>
+      <li>Café o Té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Crema de espárragos 1 taza</li>
+      <li>Chayotes a la italiana :Chayotes 1 pieza mediana + Jamón 2 rebanadas + Queso Oaxaca en tiras de 2 cm + Salsa
+        de jitomate, laurel, orégano, sal y pimienta y un poco de margarina dietética + Zanahoria cocida ½ taza</li>
+      <li>Agua de jamaica o limón de 6 a 8 vasos sin azúcar.</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Yogurt c/frutas : Yogurt light 1/3 de taza + Piña una taza + Plátano ½ pieza + Fresas 1 taza</li>
+      <li>Café o té</li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <br>
+  <div id="dia4">
+    Cuarto día<br>
+    Desayuno:
+    <ul>
+      <li>Yogurt c/frutas : Yogurt light ½ taza + Piña 1 taza + Durazno 1 pieza</li>
+      <li>Pan con margarina o mntequilla light 1 rebanada</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Consomé de res con verduras 1 taza</li>
+      <li>Tortas de huevo con nopales : Huevo 1 pieza + Nopales 2 piezas medianas + Caldillo de jitomate sazonado normal
+        ½ taza</li>
+      <li>Arroz cocido ½ taza</li>
+      <li>Agua de jamaica y/o limón sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Verduras mixtas : Chícharo ½ taza + Tomate 1 pieza + Coliflor ½ taza + Zanahorias ½ taza + Espinaca ½ taza +
+        Aderezo comercial bajo en calorías 2 cucharadas (Italiano)</li>
+      <li>Pan integral 1 rebanada</li>
+      <li>Café y/o té</li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <br>
+  <div id="dia5">
+    Quinto día<br>
+    Desayuno:
+    <ul>
+      <li>Licuado de naranja y papaya : Papaya 1 rebanada + Jugo de naranja 1 vaso</li>
+      <li>Omelet de espinaca :Huevo 1 pieza + Espinacas guisadas ½ taza</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Ensalada de lechuga y pepino y limón</li>
+      <li>Berenjenas a la italiana : Berenjenas ½ pieza chica + Champiñones ½ taza + Queso Oaxaca 1 tira gruesa + Salsa
+        de jitomate al gusto guisada con ajo cebolla y margarina</li>
+      <li>Agua de jamaica y/o limón 6 a 8 vasos sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Peras asadas con margarina : Peras dos piezas + Margarina light ½ cucharada + Requesón 1 ½ cucharadas soperas
+        + Salvado 2 cucharadas</li>
+      <li>Café o té</li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <br>
+  <div id="dia6">
+    Sexto día<br>
+    Desayuno:
+    <ul>
+      <li>Jugo de toronja 1 vaso chico</li>
+      <li>Jamón a la plancha : Jamón 1 rebanada gruesa de 45 g.</li>
+      <li>Pan integral 1 rebanada</li>
+      <li>Melón en cuadritos 1 taza</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Sopa de verduras 1 taza</li>
+      <li>Carne molida entomatada : Carne molida 60 g. ½ taza + Calabazas ½ taza + Caldillo de jitomate sazonado ½ taza
+        + Chilacayote (Chilacas) 2 piezas + Cebolla picada 2 cucharadas + Granos de elote 1/3 de taza + Aceite hasta 5
+        c.c.</li>
+      <li>Tortilla 1 pieza</li>
+      <li>Agua de jamaica y/o limón 6 a 8 vasos sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Ensalada de Yogurt con frutas : Yogurt light 1/3 de porción + Nectarina 2 piezas + Guayabas 2 piezas + Salvado
+        2 cucharadas</li>
+      <li>Café o té</li>
+    </ul>
+  </div><br>
+  <hr><br>
+  <div id="dia7">
+    Séptimo día<br>
+    Desayuno:
+    <ul>
+      <li>Licuado de mandarina y papaya : Mandarina 1 pieza + Papaya ½ taza</li>
+      <li>Champiñones con jitomate : + Queso ½ taza + Cebolla, margarina salsa de jitomate y queso Oaxaca en tiras (2
+        tiras de 5 cm).</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Sopa de verduras 1 taza</li>
+      <li>Salchichas entomatadas :Salchicha de pavo 1 ½ piezas + salsa de tomate sazonada normal ½ taza + Acelgas 1 taza
+        + Papa ½ taza + Calabaza ½ taza</li>
+      <li>Agua de jamaica y/o limón 6 a 8 vasos sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Yogurt c/frutas tropicales :Melón picado l taza + Kiwi 2 piezas + Toronja ½ pieza + Cereal de arroz Cris pis
+        1/3 de taza + Yogurt light 1/3 de taza</li>
+      *Se parten las frutas en cuadritos y se mezcla todo agregando el Yogurt como saborizante
+      <li>Café o té</li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <br>
+  <div id="dia8">
+    Opcionales<br>
+    Desayuno:
+    <ul>
+      <li>Jugo de naranja sin colar 1 vaso</li>
+      <li>Yogurt bajo en calorías</li>
+      <li>Ciruela pasa sin hueso 5 piezas</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Sopa de verdura 1 taza</li>
+      <li>Carne de res en salsa verde : Carne 1 bistec chico de 60 g. + Salsa verde sazonada normal + Quelites ¾ de taza
+        al vapor + Papa cocida con cáscara 1 pieza</li>
+      <li>Agua de jamaica y/o limón 6 a8 vasos sin azúcar</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Ensalada de espinacas : Espinaca cruda 2 tazas + Pimiento y cebolla en rodajas ½ taza + Aguacate 1/8 de pieza
+        (una rebanada chica) + Vinagre 2 cucharadas + Palmitos Pan 2 o 3 piezas</li>
+      <li>Café o té </li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <div id="dia9">
+    Otro Día<br>
+    <hr><br>
+    Desayuno:
+    <ul>
+      <li>Mandarina en gajos 1 pieza</li>
+      <li>Mollete : Bolillo ½ pieza sin migajón + Frijoles 1/3 de taza + Queso Oaxaca1 tira de 6 cm. + Salsa mexicana al
+        gusto</li>
+      <li>Café o té</li>
+    </ul><br>
+    Comida:
+    <ul>
+      <li>Jugo de tomate 1 vaso</li>
+      <li>Pollo c/ Champiñones : Chícharos, y champiñones cocidos ½ taza de c/uno + Pollo ¼ de pechuga encebollada con
+        chipotle. + Aceite hasta 5 c.c.</li>
+      <li>Ensalada de lechuga y jitomate cherry con sal y limón</li>
+      <li>Agua de jamaica y/o limón 6 a 8 vasos sin azúcar.</li>
+    </ul><br>
+    Cena:
+    <ul>
+      <li>Yogurt c/frutas : Nectarinas 1 pieza + Yogurt light 2 cucharadas + Ciruelas 5 piezas</li>
+      <li>Café o té </li>
+    </ul>
+  </div>
+  <br>
+  <hr>
+  <p><b>Tips</b></p>
+  Se pueden usar bebidas alcohólicas para cocinar, ya cuando se cocina en calor directo o al horno, el alcohol se
+  evapora, dejando mínima cantidad de calorías, y da el sabor a los alimentos, en caso de desear tomar alguna bebida
+  alcohólica.<br>
+  Se puede consumir hasta dos copas. (Una copa se considera de 360 ml. de cerveza, 120 ml de vino), o 45 ml de bebidas
+  destiladas, a cambio de una ración de pan por medida de cualquiera de estos licores <br>
+  Es importante que al iniciar su plan alimenticio, mida y/o pese los alimentos. Tomando en cuenta que el contenido de
+  una taza puede diferir, ya que hay tazas de muy diferentes tamaños, una medida estándar es de 240 ml. Una vez que
+  usted se familiarice con el tamaño de las raciones ya no será necesario pesar ni medir los alimentos, visualmente
+  usted se aproximará a la porción de alimentos que le indica su plan de comidas.<br>
+  Hay en el mercado muchos alimentos marcados como “dietéticos” o “bajos en calorías”, pero estos pueden tener azúcar
+  en diferentes formas. La sacarosa (o azúcar de mesa) o cualquier otra azúcar como el Almidón de maíz hidrolizado,
+  azúcar invertido, dextrosa, fructosa, jarabe de maíz, lactosa, manitol, sorbito o xilitol. Estos azúcares contienen
+  la misma cantidad de calorías que la sacarosa.<br>
+  Si continua está dieta, por más de diez días, los otros días podría repetir, el menú que más le satisfizo,
+  pudiendo ser sí no se trato del primer día, el del séptimo día, puede revolver los menús de cena comida o desayuno,
+  substituyendo el desayuno del cuarto día, por el del tercero, la comida del segundo por la del cuarto etc.
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div><div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()"  id="btnImpresion">Imprimir documento</button>
+      </a>
+    </div>
+  </section>
+  </footer><br><br>

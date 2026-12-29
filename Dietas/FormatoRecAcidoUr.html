@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+  <html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dieta de bajo contenido en uratos 1800Kcal</title>
+    <link rel="stylesheet" href="../css/estiloRecetaB.css">
+    <script src="../JS/Funciones.js"></script>
+  </head>
+
+  <body onload="iniciar(1)">
+    <header>
+      <form action="datosmedico">
+        <div id="Describe">Dieta de restricción de uratos</div>
+        <div id="grales">
+          <div id="titulo">
+            <section id="cajacanvas">
+              <canvas id="canvas" width="160" height="160"></canvas>
+            </section>
+          </div>
+          <div id="Texto">
+            <p id="nomMed"></p>
+            <p id="datosMed"></p>
+            <p id="especialidad"></p>
+            <p id="escuela"></p>
+            <hr>
+            <hr>
+            <hr>
+          </div>
+        </div>
+      </form>
+       <script>
+      localStorage.setItem("Dieta","Dieta con disminución de uratos, para gotosos")
+    </script>
+    </header>
+    <div id="SeccImp">
+      <a href="#Imp">*Mandar a impresión</a>
+    </div>
+    <main><br>
+      <p id="fecha">Fecha de prescripción</p><br>
+      <p id="nomp">Nombre</p>
+      <p id="indica">Rx</p>
+    </main>
+    <h2><b>
+        <div id="subtitulo">Recomendaciones dietéticas para el control de hiperuricemia</div>
+      </b></h2>
+    <br><br><br><br>
+    <ul>
+      <li>1.­ Evitar la obesidad</li>
+      <li>2.­ Evitar dietas muy bajas en calorías y/o periodos prolongados de ayuno...En caso de seguirse...bajo
+        estricto control medico.</li>
+      <li>3.­ No consumir bebidas alcohólicas.</li>
+      <li>4.­ Beber abundantes líquidos.</li>
+      <li>5.­ No consumir grasas en exceso, especialmente si existe obesidad.</li>
+      <li>6.­ No se debe comer en exceso alimentos proteicos (carnes, huevos, pescado, mariscos).</li>
+      <li>7.­ Se deberá evitar los alimentos con alto contenido en purinas.</li>
+      <li>8.­ Es útil alcalinizar la orina, por ejemplo tomando aguas bicarbonatadas</li>
+    </ul>
+    <br><br>
+    Alimentos con alto contenido en Purinas (10° ­ 10,00° mgs %)<br><br>
+    <ul>
+      <li>a.- Vísceras, Mollejas, hígados, riñón, corazón, panza etc.</li>
+      <li>b.- Pavo o ganso</li>
+      <li>c.- Anchoas, sardinas, mejillones.</li>
+      <li>d.- Extractos de carne o consomé.</li>
+    </ul>
+    <br><br>
+    Alimentos con contenidos medios en purinas (5 ­ 10 mg. %)<br><br>
+    <ul>
+      <li>a.- Carne de pollo</li>
+      <li>b.- Pescados y moluscos</li>
+      <li>c.- Guisados, habas, lentejas, espárragos, coliflor, espinacas, setas y judías blancas.</li>
+    </ul>
+    <br><br>
+    Alimentos con bajo contenido en purinas (menos de5 mg. %)<br><br>
+    <ul>
+      <li>a. Vegetales en gral. salvo los contenidos en el grupo B</li>
+      <li>b.- Frutas.</li>
+      <li>c. Leche, queso, nata.</li>
+      <li>d.- Huevo.</li>
+      <li>e.- Cereales no integrales</li>
+      <li>f.- Grasas de todo tipo</li>
+      <li>g- Azúcar y dulce.</li>
+    </ul>
+
+    </p><br>
+    <footer>
+      <div id="Final">
+        <div id="localizacion">
+          <hr>
+          <p id="domicilio1"></p><br>
+          <p id="telefonoD"></p><br>
+        </div>
+        <div id="Hosp">
+          <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+        </div>
+      </div>
+       <div id="SeccImpr">
+        <a name="Imp">
+        <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+        </a>
+    </div>
+    </footer><br><br>
+  </body>
+
+  </html>

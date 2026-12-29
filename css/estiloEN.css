@@ -1,0 +1,145 @@
+
+* {
+	margin:0px;
+	padding:0px;
+}
+body{
+	width: 100%;
+	height: 100%;
+	font: 16px;
+    background-color: rgb(127, 190, 192);
+}
+header{
+	text-align: center;
+	width:96%;
+	height:1%;
+	padding:1% .2%;
+}
+header h1{
+	font:bold 1.8em Arial,sans-serif;
+	color:rgb(40,24,304,204);
+	box-shadow: rgb(150,150,150,150)5px 5px 5px 5px;
+}
+#Gral{
+    width: 25%;
+    background-color: #9fbbd8;
+    display: flex;
+    margin-left: 26%;
+}
+#SeccImp{
+    margin-left: 80%;
+    font-size: .8em;
+}
+#Gral >input{
+    width:50px
+}
+#varios{
+    visibility:hidden;
+    width: 58%;;
+    display: flex;
+    margin-left: 9%;
+}
+#actividad{
+    width:60%;
+    flex: 55%;
+    background-color: rgb(190,236,159);
+    border: solid 1px #000;
+    padding-left: 1%;
+    margin-left: 5px;
+    align-items: center;
+}
+#opciones{
+    width: 90%;
+    margin-left: 5%;
+}
+#opciones input{
+    width: 18%;
+    padding: auto;
+    text-align:left;
+}
+#Imagen2{
+    visibility:hidden;
+}
+#Plicomet{
+    width: 100%;
+    margin-left: 10%;
+}
+#Pliegues{
+    width: 25%;
+    visibility:hidden;
+    margin-top: 5%;
+    border: 2px solid #999999;
+    background-color: #9fbbd8;
+    text-align: center;
+    float: left;
+}
+#Pliegues input{
+    width: 50px;
+}
+#Pliegues button{
+    width: 32%;
+    margin-left: 3%;
+    background-color: rgb(177, 83, 83);
+    font-size: 1.5em;
+}
+#cajacanvas {
+  width: 13%;
+  height: 14%;
+  margin-top: 0px;
+  float: left;
+}
+#Imagen2{
+    width: 70%;
+    float: left;
+}
+#IMC{
+    width: 210px;
+    height: 30px;
+    background-color: #8880bf;
+    padding: 20px;
+    color: beige;
+}
+#dC{
+    width: 210px;
+    height: 30px;
+    background-color: #8880bf;
+    padding: 20px;
+    color: beige;
+}
+#calcuCal{
+    width: 210px;
+    height: 30px;
+    background-color: #8880bf;
+    padding: 20px;
+    color: beige;
+    align-content: center;
+}
+#calcSC{
+    width: 210px;
+    height: 30px;
+    background-color: #8880bf;
+    padding: 20px;
+    color: beige;
+    align-content: center;
+}
+#txtComp{
+    width: 80%;
+    margin-left: 53px;
+    background-color: aquamarine;
+    font-size: 1.2em;
+    margin-top: .5%;
+}
+#TabladeNormales{
+    width: 80%;
+    margin-left: 80px;
+}
+#SeccImpr {
+    width: 12%;
+    margin-left: 36%;
+    background-color: rgb(153, 103, 103);
+    text-align: center;
+}
+#SeccImpr button {
+    font-size: 1.5em;
+    background-color: rgb(180, 82, 82);
+}

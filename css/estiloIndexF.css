@@ -1,0 +1,92 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  width: 100%;
+  margin-top: 1.5%;
+  font-size: 16px;
+  background-color: rgb(199, 230, 214);
+  background:  -webkit-linear-gradient(bottom, #FFFFFF, #2194ce); 
+}
+#titulo{
+  width: 100%;
+  margin-top:2%;
+  font-size: 2.8em;
+  color: #e0e775;
+  margin-left: 15%;
+  text-align: center;
+}
+#Texto{
+  width: 100%;
+  display: inline-block;
+  margin-top: 6%;
+  border: 1px solid #000;
+}
+figure{
+  width:35%; 
+  float:left;
+  margin-left: 1%;
+  align-items: normal;
+  font-size: 4em;
+}
+#recetarios{
+  width: 51%;
+  float:left;
+  font-size: 2em;
+  border: solid 1px #000;
+  margin-top: 6%;
+ list-style: none;
+  background: #cec2c2;
+  text-align: center;
+}
+#SeccImp{
+  margin-top: 16%;
+  margin-left: 30%;
+}
+footer{
+  width: 100%;
+  margin-top: 10%;
+  border: solid 1px #000;
+  text-align: center;
+}
+#autor{
+  width: 100%;
+  float: left;
+  text-align: center;
+  
+  background-color: #FFFFFF;
+}
+@media (max-widt:1920px){
+	#titulo{
+		font-size: 1.7em;
+  }
+	#encabezado{
+	  margin-left:30%;
+	}
+  #ImEs{
+    width: 400px;
+    height: 290px;
+  }
+}
+@media (max-width:1367px){
+  #titulo{
+    font-size: 1.5em;
+  }
+  #encabezado{
+    margin-left:23%;
+  }
+  #calculos{
+    margin-left: .5%;
+    margin-top: 1%;
+  }
+}
+@media (max-width:1152px) {
+  body{
+    width: 1000px;
+  }
+  #calculos{
+    font-size: 2em;
+  }
+}
+

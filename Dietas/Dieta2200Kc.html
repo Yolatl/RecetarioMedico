@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receta médica</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Dieta de 2200 Kc </div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+  </header>
+   <script>
+      localStorage.setItem("Dieta","Dieta de 2200 Kc")
+    </script>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>
+  <main><br>
+    <p id="fecha">Fecha de prescripción</p><br>
+    <p id="nomp">Nombre</p>
+    <p id="indica">Rx</p>
+  </main>
+  <p><b>Dieta de 2000 KCal:</b></p>
+    <p>Forma de uso: El texto está clasificado en tres grandes grupos de alimentos: Desayuno, comida y cena, y cada
+      grupo tiene subgrupos señalados como pan, carne, frutas etc. Usted deberá tomar uno de cada subgrupo para el
+      desayuno, la comida y la cena respetando las raciones señala- das en la columna derecha del alimento preferido
+      P.Ej :Jamón..........1 rebanada..........30 gramos, en el caso de las carnes, significa que si está seleccionando
+      su desayuno está sera la ración de carne pero en la misma forma deberá seleccionar la ración de pan, aceites etc.
+    </p><br>
+    <div id="desayuno">
+      <p>
+      <h2><b>-----Desayuno:-----</b></h2>
+      </p><br>
+      <p><b>Harinas y Panes para el desayuno:</b></p><br>
+      <ul>
+        <li>Allbran - 2.32 Taza o 62.04 gramos</li>
+        <li>Alubias - 1.55 Tazas o 93.06 gramos</li>
+        <li>Alverjón - 1.55 Tazas o 93.06 gramos</li>
+        <li>Amaranto tostado - 2.33 Taza o 55.84 gramos</li>
+        <li>Arroz - 0.78 vasos o 155.10 gramos</li>
+        <li>Avena - 0.78 vasos o 155.10 gramos</li>
+        <li>Bolillo chico(60 g) - 0.93 pieza o 62.04 Piezas o 77.55 gramos</li>
+        <li>Cebada - 0.78 vasos o 155.10 gramos</li>
+        <li>Chicharo - 0.78 vasos o 155.10 gramos</li>
+        <li>Corn Flakes - 18.61 cucharadas o 46.53 gramos</li>
+        <li>Crema de trigo - 0.78 vasos o 155.10 gramos</li>
+        <li>Elotes - 0.78 vasos o 155.10 gramos</li>
+        <li>Frijol - 0.78 vasos o 155.10 gramos</li>
+        <li>Galletas de animalitos - 31.02 Piezas o 62.04 gramos</li>
+        <li>Galletas habaneras - 12.41 Piezas o 62.04 gramos</li>
+        <li>Galletas Maria - 12.41 piezas o 62.04 gramos</li>
+        <li>Galletas para sopa - 62.04 piezas o 62.04 gramos</li>
+        <li>Galletas soda - 9.31 piezas o 62.04 gramos</li>
+        <li>Garbanzo - 0.78 vasos o 155.10 gramos</li>
+        <li>Hot cakes - 1.55 Pieza o 217.14 gramos</li>
+        <li>Lentejas - 0.78 vasos o 155.10 gramos</li>
+        <li>Maiz palomero - 9.31 Tazas o 65.14 gramos</li>
+        <li>Masa de Nixtamal - 3.10 Bola chica o 124.08 gramos</li>
+        <li>Palitos salados - 15.51 Piezas o 62.04gramos</li>
+        <li>Pan de caja - 3.10 rebanada o 62.04 gramos</li>
+        <li>Pan de caja integral - 3.10 rebanada o 77.55 gramos</li>
+        <li>Pan de trigo entero - 3.10 rebanada o 62.04 gramos</li>
+        <li>Pan Negro - 3.10 rebanada o 62.04 gramos</li>
+        <li>Pan P(HotDog) - 1.55 Piezas o 77.55gramos</li>
+        <li>Pan Tostado(de caja) - 3.10 rebanada o 65.14 gramos</li>
+        <li>Papa(patata) - 3.10 mediana o 155.10 gramos</li>
+        <li>Pastas para sopa - 0.78 vasos o 155.10 gramos</li>
+        <li>Puré de papa - 0.78 vasos o 155.10 gramos</li>
+        <li>Rice Krispies - 18.61 cucharadas o 46.53 gramos</li>
+        <li>Tapioca - 0.78 vasos o 155.10 gramos</li>
+        <li>Tortilla de Harina - 3.10 piezas o 93.06 gramos</li>
+        <li>Tortillade maiz - 3.10 pieza o 62.04 gramos</li>
+      </ul><br>
+      <p><b>Carnes y proteinas del desayuno:</b></p><br>
+      <ul>
+        <li>Almejas - 4.14 almejas o 62.04 gramos</li>
+        <li>Bacalao seco o similar - 2.07 rebanada o 31.02 gramos</li>
+        <li>Calamar - 0.62 Filete o 62.04 gramos</li>
+        <li>Camarón - 4.14 camarones o 62.04 gramos</li>
+        <li>Carne magra - 0.62 bisteces o 62.04 gramos</li>
+        <li>Carnero - 0.62 bisteces o 62.04 gramos</li>
+        <li>Clara de huevo - 4.14 piezas o 124.08 gramos</li>
+        <li>Conejo - 0.62 bisteces o 62.04 gramos</li>
+        <li>Gallina - 0.62 bisteces o 62.04 gramos</li>
+        <li>Ganso - 0.62 bisteces o 62.04 gramos</li>
+        <li>Hígado - 0.62 bisteces o 62.04 gramos</li>
+        <li>Huachinango - 0.62 filete o 62.04 gramos</li>
+        <li>Huevo - 2.07 pieza o 62.04 gramos</li>
+        <li>Jaiba - 4.14 jaibas o 62.04 gramos</li>
+        <li>Jamón - 2.07 rebanada o 62.04 gramos</li>
+        <li>Liebre - 0.62 bisteces o 62.04 gramos</li>
+        <li>Ostión - 10.34 ostiones o 62.04 gramos</li>
+        <li>Pato - 0.62 bisteces o 62.04 gramos</li>
+        <li>Pavo - 0.62 bisteces o 62.04 gramos</li>
+        <li>Pollo - 2.07 Pieza o 62.04 gramos</li>
+        <li>Puerco - 0.62 bisteces o 62.04 gramos</li>
+        <li>Pulpo - 0.62 Filete o 62.04 gramos</li>
+        <li>Queso amarillo - 5.17 rebanadas o 62.04 gramos</li>
+        <li>Quesos en general - 2.07 rebanada o 62.04 gramos</li>
+        <li>Rana - 1.034 piezas o 62.04 gramos</li>
+        <li>Requesón - 8.27 cucharadas o 124.08m gramos</li>
+        <li>Res - 0.62 bisteces o 62.04 gramos</li>
+        <li>Salchicha - 2.07 pieza o 93.06 gramos</li>
+        <li>Sardinas - 0.62 bisteces o 62.04 gramos</li>
+        <li>Ternera - 0.62 bisteces o 62.04 gramos</li>
+        <li>Visceras - 0.62 bisteces o 62.04 gramos</li>
+      </ul><br>
+      <p><b>Fruta del desayuno:</b></p><br>
+      <ul>
+        <li>Capulín - 25.85 piezas o 36.19 gramos</li>
+        <li>Chico Zapote - 0.52 pieza pequeña o 25.85 gramos</li>
+        <li>Ciruela pasa - 1.03 piezas medianas o 12.93 gramos</li>
+        <li>Ciruelas - 1.03 piezas medianas o 25.85 gramos</li>
+        <li>Durazno - 0.52 pieza mediana o 25.85 gramos</li>
+        <li>Fresas - 9.31 piezas o 103.40 gramos</li>
+        <li>Granada china - 1.03 piezas o 51.70 gramos</li>
+        <li>Granada de Castilla - 2.59 cucharadas o 51.70 gramos</li>
+        <li>Guayaba - 0.51 pieza mediana o 38.78 gramos</li>
+        <li>Higo fresco - 1.03 piezas grandes o 25.85 gramos</li>
+        <li>Higo seco - 0.52 pieza pequeña o 7.76 gramos</li>
+        <li>Jícama - 0.26 pieza mediana o 64.63 gramos</li>
+        <li>Lima - 0.52 pieza grande o 103.40 gramos</li>
+        <li>Limón real - 0.52 pieza grande o 103.40 gramos</li>
+        <li>Mandarina - 0.52 pieza grande o 51.70 gramos</li>
+        <li>Mango - 0.26 pieza o 41.36 gramos</li>
+        <li>Manzana - 0.26 pieza o 31.02 gramos</li>
+        <li>Naranja - 0.52 pieza pequeña o 51.70 gramos</li>
+        <li>Naranja en jugo - 0.156 vasos o 38.78 gramos</li>
+        <li>Papaya - 0.52 Rebanada(4 cm) o 77.55 gramos</li>
+        <li>Pasas - 1.03 cucharaditas o 7.76 gramos</li>
+        <li>Pera - 0.512 pieza pequeña o 38.78 gramos</li>
+        <li>Perón - 0.52 pieza pequeña o 38.78 gramos</li>
+        <li>Piña - 0.512 rebanada o 64.623 gramos</li>
+        <li>Piña Jugo - 0.16 vasos o 38.78 gramos</li>
+        <li>Pitaya - 0.26 vasos o 51.70 gramos</li>
+        <li>Plátano - 0.26 piezas chicas o 31.02 gramos</li>
+        <li>Sandía - 0.52 rebanada (8x4) o 129.25 gramos</li>
+        <li>Toronja - 0.26 pieza pequeña o 64.63 gramos</li>
+        <li>Toronja en jugo - 0.26 vasos o 51.70 gramos</li>
+        <li>Tunas - 1.03 piezas grandes o 77.55 gramos</li>
+        <li>Uvas - 9.31 piezas o 38.78 gramos</li>
+        <li>Uvas en jugo - 0.16 vasos o 31.02 gramos</li>
+        <li>Zapote negro - 0.16vasos o 36.19 gramos</li>
+        <li>Zarzamora - 0.26 vasos o 51.70 gramos</li>
+      </ul><br>
+      <p><b>Aceites y grasas para preparar los alimento del desayuno</b></p><br>
+      <ul>
+        <li>Aceite de cártamo - 1.03 cucharadita o 5.17 c.c.</li>
+        <li>Aceite de girasol - 1.03cucharadita o 5.17 c.c.</li>
+        <li>Aceite de maíz - 1.03 cucharadita o 5.17 c.c.</li>
+        <li>Aceite de oliva - 1.03cucharadita o 5.17 gramos</li>
+        <li>Aceitunas grandes - 7.23 piezas o 5.17 gramos</li>
+        <li>Cachuates grandes - 11.37 piezas o 5.17 gramos</li>
+        <li>Otros aceites vegetales - 1.03 cucharadita o 5.17 c.c.</li>
+      </ul><br>
+      <p><b>Leches y otros lacteos del desayuno: </b></p><br>
+      <ul>
+        <li>Jocoque o Yoghourt - 1.03 vaso o 206.80 c.c.</li>
+        <li>Leche acidificada - 1.03 vaso o 206.80 c.c.</li>
+        <li>Leche en polvo - 3.10 Cucharadas o 51.70 gramos.</li>
+        <li>Leche evaporada - 0.51 vaso o 103.40 c.c.</li>
+        <li>Leche fresca - 1.03 vaso o 206.80 c.c.</li>
+      </ul><br>
+      <i>Aunque las verduras no se acostumbran en el desyuno, se puede tomar las del grupo 1</i><br>
+    </div>
+    <div id="Comida">
+      <p>
+      <h2><b>------Comida del mediodía------</b></h2>
+      </p><br>
+      <p><b>Pan y harinas del mediodía</b></p><br>
+      <ul>
+        <li>Allbran - 2.33 Tzas o 62.04 gramos</li>
+        <li>Alubias - 1.55 Tazas o 93.06 gramos</li>
+        <li>Alverjón - 1.55 Tazas o 93.06 gramos</li>
+        <li>Amaranto tostado - 2.37Taza o 55.84 gramos</li>
+        <li>Arroz - 0.78 vasos o 155.10 gramos</li>
+        <li>Avena - 0.78 vasos o 155.10 gramos</li>
+        <li>Bolillo chico(60 g) - 0.93 pieza o 62.0 gramos</li>
+        <li>Bollo para hamburguesa - 1.55 Piezas o 77.55 gramos</li>
+        <li>Cebada - 0.78 vasos o 155.10 gramos</li>
+        <li>Chicharo - 0.78 vasos o 155.10 gramos</li>
+        <li>Corn Flakes - 18.61 cucharadas o 46.53 gramos</li>
+        <li>Crema de trigo - 0.78 vasos o 155.10 gramos</li>
+        <li>Elotes - 0.78 vasos o 155.10 gramos</li>
+        <li>Frijol - 0.78 vasos o 155.10 gramos</li>
+        <li>Galletas de animalitos - 31.02 Piezas o 62.04 gramos</li>
+        <li>Galletas habaneras - 12.41 Piezas o 62.04 gramos</li>
+        <li>Galletas Maria - 12.41 piezas o 62.04 gramos</li>
+        <li>Galletas para sopa - 62.04 piezas o 62.04 gramos</li>
+        <li>Galletas soda - 9.31 piezas o 62.04 gramos</li>
+        <li>Garbanzo - 0.78 vasos o 155.10 gramos</li>
+        <li>Hot cakes - 1.55 Pieza o 217.14 gramos</li>
+        <li>Lentejas - 0.78 vasos o 155.10 gramos</li>
+        <li>Maiz palomero - 9.31 Tazas o 65.14 gramos</li>
+        <li>Masa de Nixtamal - 3.10 Bola chica o 124.08 gramos</li>
+        <li>Palitos salados - 15.51 Piezas o 62.04 gramos</li>
+        <li>Pan de caja - 3.10 rebanada o 62.04 gramos</li>
+        <li>Pan de caja integral - 3.10 rebanada o 77.55 gramos</li>
+        <li>Pan de trigo entero - 3.10 rebanada o 62.04 gramos</li>
+        <li>Pan Negro - 3.10 rebanada o 62.04 gramos</li>
+        <li>Pan P(HotDog) - 1.55 Piezas o 77.55 gramos</li>
+        <li>Pan Tostado(de caja) - 3.10 rebanada o 65.14 gramos</li>
+        <li>Papa(patata) - 3.10 mediana o 155.10 gramo</li>
+        <li>Pastas para sopa - 0.78 vasos o 155.10 gramos</li>
+        <li>Puré de papa - 0.78 vasos o 155.10 gramos</li>
+        <li>Rice Krispies - 18.61 cucharadas o 46.53 gramos</li>
+        <li>Tapioca - 0.78 vasos o 155.10 gramos</li>
+        <li>Tortilla de Harina - 3.10 piezas o 93.06 gramos</li>
+        <li>Tortilla de maiz - 3.10 pieza o 62.04 gramos</li>
+      </ul><br>
+      <p><b>Carnes y proteinas del mediodía :</b></p><br>
+      <ul>
+        <li>Almejas - 14.48 almejas o 217.14 gramos</li>
+        <li>Bacalao seco o similar - 7.24 rebanada o 108.57 gramos</li>
+        <li>Calamar - 2.17 Filete o 217.14 gramos</li>
+        <li>Camarón - 14.48 camarones o 217.14 gramos</li>
+        <li>Carne magra - 2.17 bisteces o 217.14 gramos</li>
+        <li>Carnero - 2.17 bisteces o 217.14 gramos</li>
+        <li>Clara de huevo - 14.48 piezas o 434.28 gramos</li>
+        <li>Conejo - 2.17 bisteces o 217.14 gramos</li>
+        <li>Gallina - 2.17 bisteces o 217.14 gramos</li>
+        <li>Ganso - 2.17 bisteces o 217.14 gramos</li>
+        <li>Hígado - 2.17 bisteces o 217.14 gramos</li>
+        <li>Huachinango - 2.17 filete o 217.14 gramos</li>
+        <li>Huevo - 7.24 pieza o 217.14 gramos</li>
+        <li>Jaiba - 14.48 jaibas o 217.14 gramos</li>
+        <li>Jamón - 7.24 rebanada o 217.14 gramos</li>
+        <li>Liebre - 2.17 bisteces o 217.14 gramos</li>
+        <li>Ostión - 36.19 ostiones o 217.14 gramos</li>
+        <li>Pato - 2.17 bisteces o 217.14 gramos</li>
+        <li>Pavo - 2.17 bisteces o 217.14 gramos</li>
+        <li>Pollo - 7.24 Pieza o 217.14 gramos</li>
+        <li>Puerco - 2.17 bisteces o 217.14 gramos</li>
+        <li>Pulpo - 2.17 Filete o 217.14 gramos</li>
+        <li>Queso amarillo - 18.10 rebanadas o 217.14 gramos</li>
+        <li>Quesos en general - 7.23 rebanada o 217.14 gramos</li>
+        <li>Rana - 3.62 piezas o 217.14 gramos</li>
+        <li>Requesón - 28.95 cucharadas o 434.28 gramos</li>
+        <li>Res - 2.17 bisteces o 217.14 gramos</li>
+        <li>Salchicha - 7.24 pieza o 325.71 gramos</li>
+        <li>Sardinas - 2.17 bisteces o 217.14 gramos</li>
+        <li>Ternera - 2.17 bisteces o 217.14 gramos</li>
+        <li>Visceras - 2.17 bisteces o 217.14 gramos</li>
+      </ul><br>
+      <p><b>Frutas del mediodía:</b></p><br>
+      <ul>
+        <li>Capulín - 51.70 piezas o 72.38 gramos</li>
+        <li>Cerezas - 10.34 piezas o 103.40 gramos</li>
+        <li>Chavacano - 3.10 piezas medianas o 93.06 gramos</li>
+        <li>Chico Zapote - 1.03 pieza pequeña o 51.70 gramos</li>
+        <li>Ciruela pasa - 2.07 piezas medianas o 25.85 gramos</li>
+        <li>Ciruelas - 2.07 piezas medianas o 51.70 gramos</li>
+        <li>Durazno - 1.03 pieza mediana o 51.70 gramos</li>
+        <li>Fresas - 18.61 piezas o 206.80 gramos</li>
+        <li>Granada china(mandarina) - 2.06 piezas o 103.40 gramos</li>
+        <li>Granada de Castilla - 5.17 cucharadas o 103.40 gramos</li>
+        <li>Guayaba - 1.03 pieza mediana o 77.55 gramos</li>
+        <li>Higo fresco - 2.07 piezas grandes o 51.70 gramos</li>
+        <li>_Higo seco - 1.03 pieza pequeña o 15.51 gramos</li>
+        <li>Jícama - 0.52 pieza mediana o 129.25 gramos</li>
+        <li>Lima - 1.03 pieza grande o 206.80 gramos</li>
+        <li>Limón real - 1.03 pieza grande o 206.80 gramos</li>
+        <li>Mandarina - 1.03 pieza grande o 103.40 gramos</li>
+        <li>Mango - 0.52 pieza o 82.72 gramos</li>
+        <li>Manzana - 0.52 pieza o 62.04 gramos</li>
+        <li>Melón - 1.03 rebanada o 155.10 gramos</li>
+        <li>Naranja - 1.03 pieza pequeña o 103.40 gramos</li>
+        <li>Naranja en jugo - 0.31 vasos o 77.55 gramos</li>
+        <li>Papaya - 1.03 Rebanada(4 cm) o 155.10 gramos</li>
+        <li>Pasas - 2.07 cucharaditas o 15.51 gramos</li>
+        <li>Pera - 1.03 pieza pequeña o 77.55 gramos</li>
+        <li>Perón - 1.03 pieza pequeña o 77.55 gramos</li>
+        <li>Piña - 1.03 rebanada o 129.25 gramos</li>
+        <li>Piña Jugo - 0.31 vasos o 77.55 gramos</li>
+        <li>Pitaya - 0.52 vasos o 103.40 gramos</li>
+        <li>Plátano - 0.52 piezas chicas o 62.04 gramos</li>
+        <li>Sandía - 1.03 rebanada (8x4) o 258.50 gramos</li>
+        <li>Toronja - 0.52 pieza pequeña o 129.25 gramos</li>
+        <li>Toronja en jugo - 0.52 vasos o 103.40 gramos</li>
+        <li>Tunas - 2.07 piezas grandes o 155.10 gramos</li>
+        <li>Uvas - 18.61 piezas o 77.55 gramos</li>
+        <li>Uvas en jugo - 0.31 vasos o 62.04 gramos</li>
+        <li>Zapote negro - 0.31 vasos o 72.38 gramos</li>
+        <li>_Zarzamora - 0.51 vasos o 103.40 gramos</li>
+      </ul><br>
+      <p><b>Aceites y grasas para preparar los alimentos del mediodía:</b></p><br>
+      <ul>
+        <li>Aceite de cártamo - 2.07 cucharadita o 10.34 gramos</li>
+        <li>Aceite de girasol - 2.07 cucharadita o 10.34 gramos</li>
+        <li>Aceite de maíz - 2.07 cucharadita o 10.34 gramos</li>
+        <li>Aceite de oliva - 2.07 cucharadita o 10.340 gramos</li>
+        <li>Aceitunas grandes - 14.48 piezas o 10.34 gramos</li>
+        <li>Cachuates grandes - 22.78 piezas o 10.34 gramos</li>
+        <li>Otros aceites vegetales - 2.07cucharadita o 10.34 gramos</li>
+      </ul><br>
+      <i>No se acostumbran los lacteos a mediodía</i>
+      <p><b>Verduras del grupo 2 para acompañar a las del grupo 1 del mediodía:</b></p><br>
+      <ul>
+        <li>Aguacate - 0.52 vasos o 103.40 gramos</li>
+        <li>Betabel - 0.52 vasos o 103.40 gramos</li>
+        <li>Calabacitas de Brucelas - 0.52 vasos o 103.40 gramos</li>
+        <li>Calabaza de Castilla - 0.52 vasos o 103.40 gramos</li>
+        <li>Cebollas - 0.52 vasos o 103.40 gramos</li>
+        <li>Chayote - 0.52 vasos o 103.40 gramos</li>
+        <li>Chile poblano - 0.52 vasos o 103.40 gramos</li>
+        <li>Colinabos - 0.52 vasos o 103.40 gramos</li>
+        <li>Ejotes - 0.52 vasos o 103.40 gramos</li>
+        <li>Guaje - 0.52 vasos o 103.40 gramos</li>
+        <li>Habas verdes - 0.52 vasos o 103.40 gramos</li>
+        <li>Huauzontles - 0.52 vasos o 103.40 gramos</li>
+        <li>Pagua - 0.52 vasos o 103.40 gramos</li>
+        <li>Poro - 0.52 vasos o 103.40 gramos</li>
+        <li>Quelites - 0.52 vasos o 103.40 gramos</li>
+        <li>Zanhorias - 0.52 vasos o 103.40 gramos</li>
+      </ul><br>
+    </div>
+    <div id="Cena"></div>
+    <p>
+    <h2><b>------Cena------</b></h2>
+    </p>
+    <p><b>Pan y harinas de la cena :</b></p><br>
+    <ul>
+      <li>Allbran - 1.55 Taza o 41.36 gramos</li>
+      <li>Alubias - 1.03 Tazas o 62.04 gramos</li>
+      <li>Alverjón - 1.03 Tazas o 62.04 gramos</li>
+      <li>Amaranto tostado - 1.55 Taza o 37.22 gramos</li>
+      <li>Arroz - 0.52 vasos o 103.40 gramos</li>
+      <li>Avena - 0.52 vasos o 103.40 gramos</li>
+      <li>Bolillo chico(60 g) - 0.62 pieza o 41.36 gramos</li>
+      <li>Bollo para hamburguesa - 1.03 Piezas o 51.70 gramos</li>
+      <li>Cebada - 0.52 vasos o 103.40 gramos</li>
+      <li>Chicharo - 0.52 vasos o 103.40 gramos</li>
+      <li>Corn Flakes - 12.41 cucharadas o 31.02 gramos</li>
+      <li>Crema de trigo - 0.52 vasos o 103.40 gramos</li>
+      <li>Elotes - 0.52 vasos o 103.40 gramos</li>
+      <li>Frijol - 0.52 vasos o 103.40 gramos</li>
+      <li>Galletas de animalitos - 20.68 Piezas o gramos</li>
+      <li>Galletas habaneras - 8.27 Piezas o 41.36 gramos</li>
+      <li>Galletas Maria - 8.27 piezas o 41.36 gramos</li>
+      <li>Galletas para sopa - 41.36 piezas o 41.36 gramos</li>
+      <li>Galletas soda - 6.20 piezas o 41.36 gramos</li>
+      <li>Garbanzo - 0.58 vasos o 103.40 gramos</li>
+      liHot cakes - 1.03 Pieza o 144.76 gramos
+    </ul>
+    <li>Lentejas - 0.52 vasos o 103.40 gramos</li>
+    <li>Maiz palomero - 6.20 Tazas o 43.43 gramos</li>
+    <li>Masa de Nixtamal - 2.07 Bola chica o 82.72 gramos</li>
+    <li>Palitos salados - 10.34 Piezas o 41.36 gramos</li>
+    <li>Pan de caja - 2.07 rebanada o 41.36 gramos</li>
+    <li>pan de caja integral - 2.07 rebanada o 51.70 gramos</li>
+    <li>Pan de trigo entero - 2.07 rebanada o 41.36 gramos</li>
+    <li>Pan Negro - 2.07 rebanada o 41.36 gramos</li>
+    <li>Pan P(HotDog) - 1.03 Piezas o 51.70 gramos</li>
+    <li>Pan Tostado(de caja) - 2.07 rebanada o 43.43 gramos</li>
+    <li>Papa(patata) - 2.07 mediana o 103.40 gramos</li>
+    <li>Pastas para sopa - 0.52 vasos o 103.40 gramos</li>
+    <li>Puré de papa - 0.52 vasos o 103.40 gramos</li>
+    <li>Rice Krispies - 12.41 cucharadas o 31.02 gramos</li>
+    <li>Tapioca - 0.52 vasos o 103.40 gramos</li>
+    <li>Tortilla de Harina - 2.07 piezas o 62.04 gramos</li>
+    <li>Tortilla de maiz - 2.07 pieza o 41.36 gramos</li>
+    </ul><br>
+    <p><b>Carnes y proteinas de la cena</b></p><br>
+    <ul>
+      <li>Almejas - 8.27 almejas o 124.08 gramos</li>
+      <li>Bacalao seco o similar - 4.14 rebanada o 62.04 gramos</li>
+      <li>Calamar - 1.24 Filete o 124.08 gramos</li>
+      <li>Camarón - 8.27 camarones o 124.08 gramos</li>
+      <li>Carne magra - 1.24 bisteces o 124.08 gramos</li>
+      <li>Carnero - 1.24 bisteces o 124.08 gramos</li>
+      <li>Clara de huevo - 8.27 piezas o 248.16 gramos</li>
+      <li>Conejo - 1.24 bisteces o 124.08 gramos</li>
+      <li>Gallina - 1.24 bisteces o 124.08 gramos</li>
+      <li>Ganso - 1.24 bisteces o 124.08 gramos</li>
+      <li>Hígado - 1.24 bisteces o 124.08 gramos</li>
+      <li>Huachinango - 1.24 filete o 124.08 gramos</li>
+      <li>Huevo - 4.14 pieza o 124.08 gramos</li>
+      <li>Jaiba - 8.27 jaibas o 124.08 gramos</li>
+      <li>Jamón - 4.14 rebanada o 124.08 gramos</li>
+      <li>Liebre - 1.24 bisteces o 124.08 gramos</li>
+      <li>Ostión - 20.68 ostiones o 124.08 gramos</li>
+      <li>Pato - 1.24 bisteces o 124.08 gramos</li>
+      <li>Pavo - 1.24 bisteces o 124.08 gramos</li>
+      <li>Pollo - 4.13 Pieza o 124.08b gramos</li>
+      <li>Puerco - 1.24 bisteces o 124.08 gramo</li>
+      <li>Pulpo - 1.24 Filete o 124.08 gramos</li>
+      <li>Queso amarillo - 10.34 rebanadas o 124.08 gramos</li>
+      <li>Quesos en general - 4.13 rebanada o 124.08 gramos</li>
+      <li>Rana - 2.07 piezas o 124.08 gramos</li>
+      <li>Requesón - 16.54 cucharadas o 248.16 gramos</li>
+      <li>Res - 1.24 bisteces o 124.08 gramos</li>
+      <li>Salchicha - 4.14pieza o 186.12 gramos</li>
+      <li>Sardinas - 1.24 bisteces o 124.08 gramos</li>
+      <li>Ternera - 1.24 bisteces o 124.08 gramos</li>
+      <li>Visceras - 1.24 bisteces o 124.08 gramos</li>
+    </ul><br>
+    <p><b>Aceites y grasas para preparar los alimento de la cena</b></p><br>
+    <ul>
+      <li>Aceite de cártamo - 1.03 cucharadita o 5.17 c.c.</li>
+      <li>Aceite de girasol - 1.03cucharadita o 5.17 c.c.</li>
+      <li>Aceite de maíz - 1.03 cucharadita o 5.17 c.c.</li>
+      <li>Aceite de oliva - 1.03cucharadita o 5.17 gramos</li>
+      <li>Aceitunas grandes - 7.23 piezas o 5.17 gramos</li>
+      <li>Cachuates grandes - 11.37 piezas o 5.17 gramos</li>
+      <li>Otros aceites vegetales - 1.03 cucharadita o 5.17 c.c.</li>
+    </ul><br>
+    <p><b>Leches y otros lacteos de la cena</b></p><br>
+    <ul>
+      <li>Jocoque o Yoghourt - 1.03 vaso o 206.80 c.c.</li>
+      <li>Leche acidificada - 1.03 vaso o 206.80 c.c.</li>
+      <li>Leche en polvo - 3.10 Cucharadas o 51.70 gramos.</li>
+      <li>Leche evaporada - 0.51 vaso o 103.40 c.c.</li>
+      <li>Leche fresca - 1.03 vaso o 206.80 c.c.</li>
+    </ul><br>
+    </div><br>
+    <hr>
+    <div id="Generalidades">
+      <P>Otras recomendaciones Se puede tomar libremente: Agua, Agua mineral, infusiones de café o té, caldos de
+        verduras ó de carne (pero sin grasa ni carne), chile, gelatina sin azúcar, limón, saborisantes de
+        vainilla,cánela etc. Sal, pimienta, clavo y condimentos en general, salsas, tabletas de cuajar, vinagre,
+        verduras del grupo 1,(verduras 1), sacarina ó edulcorantes libres de calorias. En caso de no tomar sus raciones
+        de leche éstas se pueden substituir por café ó té, más una ración extra de carne(30g) y otra de pan(30g) ó fruta
+        por cada ración de leche(200 c.c. 1 vaso) suprimida
+        __________________________________________________________________________________________________________________________
+      </P>
+      <P>Las mantecas podrían substituir a los aceites en las mismas cantidades aunque no se recomiendan, por su alto
+        contenido en colesterol y grasas polinsaturadas, estas son: La manteca de cerdo, el cebo de vacuno, la
+        mantequilla, el tocino, la crema de vaca, los quesos crema y la mayonesa </P>
+      <p>Para una mejor reducción de peso</p>
+      <p>Los azúcares, mieles, dulces chocolates, panes de dulce, pasteles etc. deben considerarse antes de su
+        ingestión. No se puede tomar días de descanso, la ruptura de la dieta significa riesgos para el objetivo buscado
+        Los jugos y bebidas endulzados como es el caso de los refrescos, bebidas de chocolate ó los mismos chocolates
+        deben ser eliminados de la dieta.sidades calorícas calculadas; por lo tanto, al final de la dieta, no festeje
+        comiendo ... ¡haga valer el esfuerzo realizado!, ¡cuidese para el futuro!, la reducción de peso signifuca cambio
+        de habitos alimenticios e higienicos.</p>
+      <p>Por sus limitaciones en la ingestión de carbohidratos(Azucares)</p>
+      <p>Recuerde realizar determinaciones frecuentes de su glucosa en ayunas y eventualmente en horas vespertinas o
+        nocturnas, tenga en cuenta que el objetivo del control dietético es para evitar secuelas tardías, por lo mismo
+        la visita al médico deberá ser por lo menos cada 6 meses, así como la realización de algunos estudios de
+        laboratorio que el médico le deberá indicar,así mismo deberá valorar los cambios terapéuticos en
+        hipoglucemiantes, insulinas dietas etc. que más convenga. El tratamiento de su enfermedad debe ser dinámico de
+        acuerdo a la evolución de la misma, por lo que deberá estar pendiente de esos cambios </p>
+      <p>Por sus limitaciones en la ingestión de grasas </p>
+      <p>Las carnes se deberán manejar en la siguiente forma: </p>
+      <p>No usar Carnes de cerdo con grasa, debe ser carne magra, embutidos de cualquier tipo, como el salami, la
+        salchicha, el queso de puerco el pastel de pollo, el chorizo, la mortadela etc. las hamburguesas comerciales,
+        por la forma de elaborarse en tinas de aceite hirviendo, absorben demasiada grasa, las carnes de aves deben ser
+        lo menos grasosas posible, limitandose el uso de carne de pato y ganso. El pollo deberá ser despellejado desde
+        su compra. Las víceras de cualquier animal,como el riñón, el corazón, las tripitas, el hígado etc. no deben
+        usarse. El pescado que se usará de preferencia será fresco, aunque si es enlatado, que no sea en aceite. Los
+        pescados preferibles de consumir son los blancos o azules, pudiendose optar tambien por el calamar o el pulpo,
+        el consumo del camarón, la jaiba,la langosta, el caracol y la almeja no se recomiendan.</p>
+      <p>El huevo entero deberá ser eliminado de su dieta, pudiendose en su lugar usar claras de huevo hasta en tres
+        ocasiones a la semana, tambien elimine todos los alimentos que en su elaboración se use el huevo, como los
+        pasteles, los biscochos etc </p>
+      <p>Es preferible limitar el uso de alimentos con alto contenido de almidones, como la papa(patata), el camote,
+        algunas leguminosas como el frijol, la alubia, el garbanzo, el chícharo, la lenteja, las cuales en caso de ser
+        consumidas, deberán substituir a una ración de pan o cereal a razón de 5 cucharadas, por cada ración de pan.
+        Algunos vegetales grasosos aunque contienen grasa vegetal,sin estar prohibidos deberá limitarse su uso a la
+        cantidad especificada en la dieta a mediodía, estos son: el aguacate, la pagua, el chile poblano, el coco, la
+        zanahoria, el guaje Los lácteos deberán usarse de preferencia descremados, no se usarán productos lácteos con
+        alto contenido de grasa, como la crema de vaca, el queso crema, los quesos amarillos de cualquier tipo, los
+        helados y paletas a base de leche, budines, mantequillas ni aderezos comerciales</p>
+      <p>Los jugos y bebidas endulzados como es el caso de los refrescos, bebidas de chocolate ó los mismos chocolates
+        deben ser eliminados de la dieta. </p>
+      <p>Las bebidas alcoholicas podrían ser usadas, substituyendo a una ración de pan en la siguiente forma:</p>
+      <p>Los licores como el ron, el whisky, el tequila etc. a 30 mlilitros tres cucharadas o un caballito</p>
+      <p>La cerveza a 150 ml (3/4 de botella) o tres cuartas partes de un vaso</p>
+      <p>Los vinos generosos como el tinto, o el vino blanco a 75 mls o un tercio de vaso</p>
+      <p></p>Nunca deberá tomarse más de dos raciones de cualquier bebida alcoholica, aunque se sacrifique todo el pan o
+      cereal de la dieta</p>
+      <p>Mientras se esté bajo tratamiento para reducción de colesterol o trigliceridos, debe reducirse el consumo de
+        Carbohidratos, por lo tanto no se deberá comer dulces ni chocolates en barra </p>
+      <p>Las mantecas o grasas de origen animal, cualquiera que sea su tipo quedan prohibidas totalmente, la ingestión
+        de carnes debe ser limitada a la dieta, no se recomienda cambios por dietas cetogénicas, aunque estas bajen el
+        peso más rapidamente, por significar riesgos para su salud importantes </p>
+      <p>Recuerde enriquecer su dieta con el consumo de alimentos con alto contenido de fibra como son las verduras del
+        grupo 1, las frutas y los cereales integrales, recuerde consumir agua simple, por lo menos 8 vasos al día y
+        finalmente hacer su dieta variada con el consumo total de sus alimentos y con un espaciamiento entre uno y otro
+        de como mínimo c/8 horas(tres alimentos al día), puede alterar el orden haciendo la comida más fuerte a hora
+        diferente, de acuerdo a sus necesidades laborales o a comodidad para llevar la dieta</p>
+    </div>
+    <main>
+      <footer>
+        <div id="Final">
+          <div id="localizacion">
+            <hr>
+            <p id="domicilio1"></p><br>
+            <p id="telefonoD"></p><br>
+          </div>
+          <div id="Hosp">
+            <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+          </div>
+        </div>
+        <div id="SeccImpr">
+          <a name="Imp">
+            <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+          </a>
+        </div>
+      </footer><br><br>  
+    </main>
+</body>
+
+</html>

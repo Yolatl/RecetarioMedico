@@ -1,0 +1,152 @@
+*{
+  margin:0%;
+  font-size: 16px;
+}
+body{
+  width:100%;
+}
+#grales{
+  width: 100%;
+  border-top: 5px;
+  display:block;
+}
+#escudo{
+  width: 10%;
+  margin-left: 1px;
+  float: left;
+}
+#titulo{
+  width: 85%; 
+  font-size: 2em;
+  text-align: center;
+  background-color: aqua;
+  float: right;
+}
+#instruccion{
+  font-size: .8em;
+  margin-left: 1%;
+}
+#texto{
+  width: 80%;
+  float: left;
+}
+#nomMed{
+  font: bold 2em Edwardian Script ITC,Brutalism,Helvetica;
+  text-align: center
+}
+#datosMed{
+  font: bold 1em ArialNarrow,Franklin Gothic Book;
+  text-align: center;
+}
+#especialidad{
+  font: bold 1em ArialNarrow,Franklin Gothic Book;
+  text-align: center;
+}
+#escuela{
+  font: bold 1em ArialNarrow,Franklin Gothic Book;
+  text-align: center;
+}
+#nomp{
+  margin-left: 20px;
+}
+#fecha{
+  font: bold 1em ArialNarrow,Franklin Gothic Book;
+  margin-left: 50%;
+}
+#indica{
+  font: bold 1.2em Edwardian Script ITC,Brutalism,Helvetica;
+  margin-left: 35px;
+  margin-top: 20px;
+}
+#hospital{
+  font-size: 1.2em;
+}
+#Enfermeria{
+  width: 100%;
+  text-align: center;
+  font: bold 1em Lucida Handwriting Script ITC,Brutalism,Helvetica;
+  margin-left: 60px;
+  background-color: rgb(188, 231, 209);
+  border: solid 1px #000;
+}
+#ven{
+  background-color: rgb(66, 56, 148);
+  color: antiquewhite;
+  margin-left: 12px;
+}
+#venocli{
+  font-size: .8em;
+}
+#O2{
+  background-color: rgb(66, 56, 148);
+  color: antiquewhite;
+  margin-left: 12px;
+}
+#GCa{
+  background-color: rgb(66, 56, 148);
+  color: antiquewhite;
+}
+#GlCa{
+  font-size: .8em;
+}
+#mon{
+  background-color: rgb(66, 56, 148);
+  color: antiquewhite;
+  margin-left: 6px;
+}
+#Monito{
+  font-size: .8;
+}
+#son{
+  background-color: rgb(66, 56, 148);
+  color: antiquewhite;
+  margin-left: 7px;
+}
+#vent{
+  background-color: rgb(66, 56, 148);
+  color: antiquewhite;
+  margin-left: 2px;
+}
+#ventiladores{
+  font-size: .8em;
+}
+#Medicina{
+  font: bold 1em Lucida Handwriting Script ITC,Brutalism,Helvetica;
+  margin-left: 60px;
+  text-align: center;
+  background-color: rgb(143, 204, 172);
+  border: solid 1px #000;
+}
+#btnPrescrip{
+  background-color: rgb(114, 56, 148);
+  color: antiquewhite;
+  margin-left: 12px;
+}
+#SigVit{
+  width: 100%;
+  text-align: center;
+  font-size: .7em;
+}
+#SigVit table{
+  text-align: center;
+}
+footer{
+  width: 100%;
+  background-color: rgb(217, 245, 245);
+  height: 25%;
+}
+#localizacion{
+  width: 95%;
+  margin-top: 10px;
+  background-color: rgb(217, 245, 245);
+}
+#domicilio1{
+  font: bold .75em Franklin Gothic Book;
+}
+#telefonoD{
+  font: bold .75em Franklin Gothic Book;
+}
+#otros{
+  font: bold 1.2em Lucida Handwriting Script ITC,Brutalism,Helvetica;
+  margin-left: 20px;
+}

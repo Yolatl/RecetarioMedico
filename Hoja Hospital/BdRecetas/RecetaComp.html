@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <title>Formato para prescribir medicamentos</title>
+  <link rel="stylesheet" href="farmacia4.css">
+  <script src="RecetaComp.js"></script>
+</head>
+
+<body on load="iniciar">
+  <div id="titulo">Formato para prescribir medicamentos</div><br>
+          
+  <div id="datos">
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fármacos disponibles:
+  </div>
+  <section id="cajadatos">
+    <p>Información no disponible</p>
+  </section>
+  <section id="cajaPresc">
+    <p><textarea rows="22" cols="65" id="txtTexto"
+        placeholder="Seleccione los medicamentos a prescribir, deposite cada uno de ellos en este recuadro, copie el conjunto y posteriormente pase a la receta, la información seleccionada"></textarea>
+      </p> 
+    <button type="button" id="btnEnviaR" onclick="EnviaReceta()">Envia Receta a formato</button>
+  </section>
+</body>
+
+</html>

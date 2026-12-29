@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 800 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/haceDatosB5.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div Type="Text" id="Describe" value="Dieta de 800 Kc">Dieta de 800 Kc</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+       </div> 
+    </form>
+    <script>
+      localStorage.setItem("Dieta","Complementos")
+    </script>
+  </header><br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>  
+  <main>
+    <p id="indica">Rx</p>
+  </main>
+  
+    <div id="Generalidades">
+      <P>Otras recomendaciones Se puede tomar libremente: Agua, Agua mineral, infusiones de café o té, caldos de
+        verduras ó de carne (pero sin grasa ni carne), chile, gelatina sin azúcar, limón, saborisantes de
+        vainilla,cánela etc. Sal, pimienta, clavo y condimentos en general, salsas, tabletas de cuajar, vinagre,
+        verduras del grupo 1,(verduras 1), sacarina ó edulcorantes libres de calorias. En caso de no tomar sus raciones
+        de leche éstas se pueden substituir por café ó té, más una ración extra de carne(30g) y otra de pan(30g) ó fruta
+        por cada ración de leche(200 c.c. 1 vaso) suprimida
+        __________________________________________________________________________________________________________________________
+      </P>
+      <P>Las mantecas podrían substituir a los aceites en las mismas cantidades aunque no se recomiendan, por su alto
+        contenido en colesterol y grasas polinsaturadas, estas son: La manteca de cerdo, el cebo de vacuno, la
+        mantequilla, el tocino, la crema de vaca, los quesos crema y la mayonesa </P>
+      <p>Para una mejor reducción de peso</p>
+      <p>Los azúcares, mieles, dulces chocolates, panes de dulce, pasteles etc. deben considerarse antes de su
+        ingestión. No se puede tomar días de descanso, la ruptura de la dieta significa riesgos para el objetivo buscado
+        Los jugos y bebidas endulzados como es el caso de los refrescos, bebidas de chocolate ó los mismos chocolates
+        deben ser eliminados de la dieta.sidades calorícas calculadas; por lo tanto, al final de la dieta, no festeje
+        comiendo ... ¡haga valer el esfuerzo realizado!, ¡cuidese para el futuro!, la reducción de peso signifuca cambio
+        de habitos alimenticios e higienicos.</p>
+      <p>Por sus limitaciones en la ingestión de carbohidratos(Azucares)</p>
+      <p>Recuerde realizar determinaciones frecuentes de su glucosa en ayunas y eventualmente en horas vespertinas o
+        nocturnas, tenga en cuenta que el objetivo del control dietético es para evitar secuelas tardías, por lo mismo
+        la visita al médico deberá ser por lo menos cada 6 meses, así como la realización de algunos estudios de
+        laboratorio que el médico le deberá indicar,así mismo deberá valorar los cambios terapéuticos en
+        hipoglucemiantes, insulinas dietas etc. que más convenga. El tratamiento de su enfermedad debe ser dinámico de
+        acuerdo a la evolución de la misma, por lo que deberá estar pendiente de esos cambios </p>
+      <p>Por sus limitaciones en la ingestión de grasas </p>
+      <p>Las carnes se deberán manejar en la siguiente forma: </p>
+      <p>No usar Carnes de cerdo con grasa, debe ser carne magra, embutidos de cualquier tipo, como el salami, la
+        salchicha, el queso de puerco el pastel de pollo, el chorizo, la mortadela etc. las hamburguesas comerciales,
+        por la forma de elaborarse en tinas de aceite hirviendo, absorben demasiada grasa, las carnes de aves deben ser
+        lo menos grasosas posible, limitandose el uso de carne de pato y ganso. El pollo deberá ser despellejado desde
+        su compra. Las víceras de cualquier animal,como el riñón, el corazón, las tripitas, el hígado etc. no deben
+        usarse. El pescado que se usará de preferencia será fresco, aunque si es enlatado, que no sea en aceite. Los
+        pescados preferibles de consumir son los blancos o azules, pudiendose optar tambien por el calamar o el pulpo,
+        el consumo del camarón, la jaiba,la langosta, el caracol y la almeja no se recomiendan.</p>
+      <p>El huevo entero deberá ser eliminado de su dieta, pudiendose en su lugar usar claras de huevo hasta en tres
+        ocasiones a la semana, tambien elimine todos los alimentos que en su elaboración se use el huevo, como los
+        pasteles, los biscochos etc </p>
+      <p>Es preferible limitar el uso de alimentos con alto contenido de almidones, como la papa(patata), el camote,
+        algunas leguminosas como el frijol, la alubia, el garbanzo, el chícharo, la lenteja, las cuales en caso de ser
+        consumidas, deberán substituir a una ración de pan o cereal a razón de 5 cucharadas, por cada ración de pan.
+        Algunos vegetales grasosos aunque contienen grasa vegetal,sin estar prohibidos deberá limitarse su uso a la
+        cantidad especificada en la dieta a mediodía, estos son: el aguacate, la pagua, el chile poblano, el coco, la
+        zanahoria, el guaje Los lácteos deberán usarse de preferencia descremados, no se usarán productos lácteos con
+        alto contenido de grasa, como la crema de vaca, el queso crema, los quesos amarillos de cualquier tipo, los
+        helados y paletas a base de leche, budines, mantequillas ni aderezos comerciales</p>
+      <p>Los jugos y bebidas endulzados como es el caso de los refrescos, bebidas de chocolate ó los mismos chocolates
+        deben ser eliminados de la dieta. </p>
+      <p>Las bebidas alcoholicas podrían ser usadas, substituyendo a una ración de pan en la siguiente forma:</p>
+      <p>Los licores como el ron, el whisky, el tequila etc. a 30 mlilitros tres cucharadas o un caballito</p>
+      <p>La cerveza a 150 ml (3/4 de botella) o tres cuartas partes de un vaso</p>
+      <p>Los vinos generosos como el tinto, o el vino blanco a 75 mls o un tercio de vaso</p>
+      <p></p>Nunca deberá tomarse más de dos raciones de cualquier bebida alcoholica, aunque se sacrifique todo el pan o
+      cereal de la dieta</p>
+      <p>Mientras se esté bajo tratamiento para reducción de colesterol o trigliceridos, debe reducirse el consumo de
+        Carbohidratos, por lo tanto no se deberá comer dulces ni chocolates en barra </p>
+      <p>Las mantecas o grasas de origen animal, cualquiera que sea su tipo quedan prohibidas totalmente, la ingestión
+        de carnes debe ser limitada a la dieta, no se recomienda cambios por dietas cetogénicas, aunque estas bajen el
+        peso más rapidamente, por significar riesgos para su salud importantes </p>
+      <p>Recuerde enriquecer su dieta con el consumo de alimentos con alto contenido de fibra como son las verduras del
+        grupo 1, las frutas y los cereales integrales, recuerde consumir agua simple, por lo menos 8 vasos al día y
+        finalmente hacer su dieta variada con el consumo total de sus alimentos y con un espaciamiento entre uno y otro
+        de como mínimo c/8 horas(tres alimentos al día), puede alterar el orden haciendo la comida más fuerte a hora
+        diferente, de acuerdo a sus necesidades laborales o a comodidad para llevar la dieta</p>
+    </div>
+  
+  <hr><br>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+      <section>
+    <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()">Imprimir documento</button>
+      </a>
+    </div>
+  </section>
+  </footer><br><br>
+</body>
+
+</html>

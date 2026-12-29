@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indice de formatos con encabezado para el consultorio</title>
+  <meta name="keywords" content="HTML5, cc3, y javaScript">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/estiloIndex.css">
+</head>
+<body>
+  <header>
+    <span id="titulo">Programa de papelería para la elaboración de recetas, recetarios, y/o documentos personalizados</span><br><br>
+  </header>
+  <nav>
+     <div id="Textos">
+       <figure>
+          <div id="escudo"><img src="Imagenes/Cirujanos.jpg" width="561" height="408" id="ImEs"></div>
+       </figure>
+        <main>
+          <div id="recetarios">
+            Recetarios:
+            <ul>
+              <li><a href="Recetarios/RecetarioS2.html">1.-Dos recetas a media hoja de carta c/u, para escribir indicaciones e
+                imprimir, desde la computadora</a></li>
+              <li><a href="Recetarios/Recetario5B.html">2.-Una receta de media hoja de carta con auxilio para el llenado,(Es decir recuerda el formato general, sugerido por Cofepris de una receta normal, con la posibilidad de agregar indicaciones extras,
+              libre en la mitad inferior)</a></li>
+              <li><a href="Recetarios/Recetario6B.html">3.-Una receta para productos controlados (Se incluye apoyo para el llenado de Dx, Signos vitáles, fecha de nacimiento edad, nombre comercial del producto, fórmula,tiempo de uso, presentación, vía de administración, etc.) y complementarios en la parte inferior</a></li>
+              <li><a href="Recetarios/FormatoCarta.html">4.-Un formato para ser llenado en una hoja tamaño carta completo(Solo apoya con la fecha actual y el recordatorio del nombre del paciente, ideal para informes médicos o para reportes diversos)
+              </li>
+              <li><a href="ReporteCheckUp/InformeCO2.html">5.- Hacer un reporte de salud, con informe de situación nutricional(Requiere Plicometria)</a></li> <li><a href="Recetarios/formatoParaLaboratorioLibre.html">7.-Un formato para solicitud de estudios de
+                laboratorio y gabinete(Solo apoya con fecha actual y nombre del paciente)</a></li>
+              <li><a href="Recetarios/IndicacionesEnvioHospital.html">6.-Indicaciones de hospitalización(Formato de indicaciones para hospitalización del enfermo)</a></li>
+            </ul>
+          </div><br>
+          <hr><br><br><br><br>
+        </main>
+     </div>
+    </nav>
+    <div id="Regresador"><button type="button" id="btRegresador" onclick="Devuelve()">Cerrar índice de recetarios</button></div>
+    <script>
+      function Devuelve(){
+        FunAc=localStorage.getItem("Indicacion");
+        OtraFun=prompt("Se va a agregar otra indicación a "+ FunAc);
+        document.getElementById("RecetaMed1").innerHTML=FunAc;
+        alert("Recuerde respaldar la información generada, oprimiendo -Respaldar informmación recabada-")
+        close();
+      }
+    </script>
+  <footer>
+    <p>Autor Miguel Angel Valadez Mendoza &nbsp;&nbsp;Teléfonos 5554513395 y 5594894236&nbsp;&nbsp;Correo electrónico
+      miguelangelvaladez46@gmail.com</p>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,207 @@
+*{ 
+    margin:auto;
+    Padding:0;
+}
+body{
+  width: 1100px;
+    margin: 0;
+    padding: 0;
+}
+#grales{
+  width: 100%;
+  background-color: rgb(217, 245, 245);
+  display:inline;
+}
+#titulo{
+  width: 7%;
+  float: left;
+}
+#Texto{
+  margin-top: 3%;
+  width:92%;
+  float: left;
+}
+#nomMed{
+  font: bold 2em Edwardian Script ITC,Brutalism,Helvetica;
+  text-align: center;;
+}
+#datosMed{
+  font: bold .8em ArialNarrow,Franklin Gothic Book;
+ text-align: center;
+}
+#especialidad{
+  font: bold .8em ArialNarrow,Franklin Gothic Book;
+  text-align: center;
+}
+#escuela{
+  font: bold .8em ArialNarrow,Franklin Gothic Book;
+  text-align: center;
+}
+#fecha{
+  font: bold .8em ArialNarrow,Franklin Gothic Book;
+  margin-left: 65%;
+}
+#nomP{
+  margin-left: 15%;
+}
+#ritmicidad{
+    width: 100%;
+    display: inline;
+}
+#ECGnormal{
+    width: 29%;
+    margin-top: 2%;
+    margin-left: 1%;
+    float: left;
+}
+#ECGnormal img{
+    height: 38%;
+    padding: 25px;
+    float: left;
+}
+#Ritmos{
+    width: 60%;
+    display: inline-block;
+    margin-top: 8%;
+    padding: 12px;    
+    text-align: center;
+}
+#EstimuloAu{
+    width: 100%;
+    margin-top: 6%;
+    border: solid 1px #000;
+    text-align: center;
+}
+#frec{
+  width: 50px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#dP{
+  width: 50px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#iP{
+  width: 50px;
+  background-color: midnightblue;
+  color: aliceblue; padding: 10px;
+}
+#dPR{
+  width: 50px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#ejeP{
+  width: 50px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#EstimuloVen{
+    width: 100%;
+}
+#Triangulo{
+    float: left;
+    width: 25%;
+    margin-top: 2.1%;
+    margin-left: 9%;
+    border: 1px solid #000000;
+} 
+#Triangulo img{
+    width: 95%;
+    height: 20%;
+    padding: 5px;
+}
+#ventriculos{
+    float: left;
+    width: 45%;
+    padding: 10px;
+    margin-left: 10%;
+    margin-top: 1.7%;
+    border: solid 2px #000;
+    text-align: center;
+}
+#ondaQRS{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#ejeQRS{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#ondaRavl{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#ondaRavr{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#ondaSv1{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#ondaSv2{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#DefID{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#DefII{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#isoDif{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#QT{
+  width: 40px;
+  background-color: midnightblue;
+  color: aliceblue;
+}
+#Repolarizacion{
+  width: 100%;
+  border: solid 2px #000;
+  text-align: center;
+}
+#altT{
+  margin-left: 10%;
+}
+#Resumen{
+  margin-left: 10%;
+}
+footer{
+  width: 100%;
+  background-color: rgb(217, 245, 245);
+  height: 25%;
+}
+#localizacion{
+  width: 95%;
+  margin-top: 10px;
+  background-color: rgb(217, 245, 245);
+  margin-left: 7%;
+}
+#domicilio1{
+  font: bold .75em Franklin Gothic Book;
+  text-align: center;
+}
+#telefonoD{
+  font: bold .75em Franklin Gothic Book;
+  text-align: center;
+}
+#otros{
+  font: bold 1.2em Lucida Handwriting Script ITC,Brutalism,Helvetica;
+  margin-left: 20px;
+}

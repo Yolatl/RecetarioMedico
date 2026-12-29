@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Nota de indicaciones hospitalarias</title>
+  <link rel="stylesheet" href="../css/estiloHosp2.css">
+  <script src="../JS/Canalizar.js"></script>
+</head>
+<body onload="iniciar(4)">
+  <header>
+    <div id="datosDelmedico">
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+              <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <div id="nomMed"></div>
+          <div id="Complementario">
+            <p id="datosMed"></p>
+            <p id="especialidad"></p>
+            <p id="escuela"></p>
+          </div>
+          <hr><hr>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div id="dpac">
+    <div id="nomp"></div>
+    <div id="fecha"></div>
+  </div>
+  <main>
+    <div id="indica">
+      <p id="hospital"> <label id="Hosp" name="Hos"></label>
+      &emsp;Diagnóstico: <label id="Dx" name="Hos"></label></p>
+    </div>
+    <div id="Enfermeria">
+        <h3>Indicaciones:</h3>
+        Reposo:&emsp;Absoluto&nbsp;<input type="radio" value="Absoluto" name="Reposo" id="absoluto" onclick="tipoRep()">
+        &emsp;Relativo&nbsp;<input type="radio" value="Relativo" name="Reposo" id="Relativo" onclick="tipoRep()"><br>
+        <label id="rep"></label>
+        <div id="Comer"></div>
+          &emsp;&emsp;<b>Dieta:</b>&emsp;&emsp;
+          Ayuno:&nbsp;<input type="radio" id="Ayuno" name="dieta" value="Ayuno" onclick="indDia()">
+          &emsp;Papilla&nbsp;<input type="radio" id="Papilla" name="dieta" value="Papilla" onclick="indDia()">
+          &emsp;Blanda&nbsp;<input type="radio" id="Blanda" name="dieta" value="blanda" onclick="indDia()">
+          &emsp;Especial&nbsp;<input type="radio" id="Especial" name="dieta" value="Especial" onclick="indDia()">
+          &emsp;Normal&nbsp;<input type="radio" id="Normal" name="dieta" value="Normal" onclick="indDia()"><br>
+        </div>
+        <p align="center"><label name="Comida" id="dieta" cols="95" rows="2"></label></p>
+        Control de líquidos:&nbsp;&emsp;
+        por turno&emsp;<input type="radio" name="CLiquidos" value="Por turno" onclick="indLiq()">
+        por hora &emsp;<input type="radio" name="CLiquidos" value="Por hora" onclick="indLiq()">
+        <div id="Enfermeria">
+          <div id="SV">
+            Control de Signos vitales:&nbsp;&emsp;
+            por turno&nbsp;<input type="radio" name="CSV" value="Por turno" onclick="indCSV()">
+            por hora &nbsp;<input type="radio" name="CSV" value="cada hora" onclick="indCSV()">
+            cada 2 horas&nbsp;<input type="radio" name="CSV" value="cada 2 horas" onclick="indCSV()">
+            cada 4 horas&nbsp;<input type="radio" name="CSV" value="cada 4 horas" onclick="indCSV()">
+            <br>
+          </div>
+          <hr>
+          Otros cuidados:<br>
+          &nbsp;&emsp;Venoclisis: <input type="checkbox" name="otroC" value="Venoclisis" id="venoclisis" onclick="inVeno()"><label name="otrosC" id="vena"></label> <br>
+          <div id="oxigenacion">
+            &nbsp;&emsp;&nbsp;&emsp;Oxigeno: &nbsp;Sí&nbsp;<input type="checkbox" id="O2Si" name="otrosC" value="Si" onclick="inOx()"><label name="otrosC2" id="Ox2"></label><br>
+          </div>
+          <div id="Glucosas">
+            &nbsp;&emsp;&nbsp;&emsp;Glicemia cápilar: &nbsp;Sí&nbsp;<input type="checkbox" id="gCaSi" name="otrosC2" value="Si" onclick="ingC()"><label name="otrosC3" id="GlCa"></label><br>
+          </div>
+          <div id="monos">
+            &nbsp;&emsp;&nbsp;&emsp;Monitores: <input type="checkbox" id="monSi" name="otrosC3" value="Monitores" onclick="inMon()"><label name="otrosC4" id="Monito"></label><br>
+          </div>
+          <div id="Sond">
+            &nbsp;&emsp;&nbsp;&emsp;Sondas: &nbsp;Sí&nbsp; <input type="checkbox" id="sonSi" name="otrosC4" value="Sondas" onclick="inSonda()"><label name="otrosC5" id="Sondas"></label><br>
+          </div>
+          <div id="respira">
+            &nbsp;&emsp;&nbsp;&emsp;Ventiladores: &nbsp;<input type="checkbox" id="ventSi" name="otrosC5" value="Si" onclick="inVent()"><label name="otrosC6" id="ventiladores"></label><br>
+          </div>
+        </div>
+        <hr>
+        <div id="Medicina">
+          <button  type="button "btnPrescrip" name="Receta" value="Medicamentos" onclick="prescribeMed()">Medicamentos</button><br><label name="prescrip" id="prescripcion"></label>
+        </div>
+        <div id="estudio">
+          Estudios:<input type="checkbox"  name="lab" id="labSi" onclick="inLab()"><label name="Laborat" id="Laborat"></label><br>
+        </div>
+        <div id="Procedimiento">
+          Cirugia o prodedimientos a programar<input type="checkbox" mame="Cirug" id="cirSi" onclick="inCir()"><label name="Cirugia" id="Cirugia"></label>
+        </div>
+        <div id="interc">
+          Interconsultantes:<input type="checkbox" name="OtroM" id="OtroM" onclick="intInt()"><label name="OtroMed" id="OtroMed"></label>
+        </div>
+      </main>
+      <footer>
+        <div id="localizacion">
+          <hr>
+          <p id="domicilio1"></p><br>
+          <p id="telefonoD"></p>
+        </div>
+        <div id="SeccImpr">
+          <button id="btnImprime" onclick="imprimeD()">Imprimir documento</button>
+        </div>
+      </footer>
+  </body>
+</html>

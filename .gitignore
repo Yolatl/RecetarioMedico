@@ -1,0 +1,24 @@
+# Datos clinicos y respaldos locales
+*.json
+*backup*
+*respaldo*
+*Backup*
+*Respaldos*
+
+# Ejecutables e instaladores locales
+*.exe
+*.msi
+autorun.inf
+
+# Archivos temporales y de editor
+.vscode/
+.vs/
+Thumbs.db
+Desktop.ini
+*.lnk
+*.tmp
+*.bak
+*.log
+
+# Directorios derivados o repetidos
+boot/

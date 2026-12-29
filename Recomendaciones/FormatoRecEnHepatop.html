@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Normas de manejo para pacientes con hiperlipidemia</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Recomendaciones de manejo de paciente con insuficiencia hepática</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Recomendaciones de manejo de paciente con insuficiencia hepática")
+    </script>
+  </header><br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>  
+  <div id="Texto2"><br><br>
+    <p>El control de la enfermedad denominada Insuficiencia Hepática
+      (Cirrosis), debe ser ESTRICTO, ya que el problema principal en este caso
+      es la falla en el funcionamiento del órgano (Hígado) en todas sus
+      funciones que son entre otras: la eliminación de elementos amoniacales y
+      cetonas a través de facilitar su paso a urea y creatinina, la generación
+      de las proteínas de la sangre, el metabolismo de la vitamina K para la
+      formación de protrombina, la eliminación y conjugación de la
+      bilirrubina, múltiples procesos metabólicos para la generación de
+      energía y la formación de elementos de la sangre.</p><br>
+    <p>Una gran parte del problema deriva del defecto de la formación de
+      proteínas y protrombina así como de la facilitación de la eliminación de
+      pigmentos y elementos amoniacales por la via renal, los cuales se pueden
+      agrupar en dos elementos cuantificables que son: Ion amonio y
+      bilirrubinas. Aunque también existen defectos para la eliminación de
+      agua y electrolitos por la alteración proteica en la sangre,
+      ocasionándonos problemas de estasis que se manifiesta por la retención
+      líquida en forma de edemas y líquido de ascitis con la consecuente
+      alteración de las concentraciones de potasio, calcio, fósforo, magnesio
+      y el sodio.</p><br>
+    <p>El otro gran defecto de la enfermedad se debe a la falla de producción
+      de albúmina, la cual es una proteína que sirve para mantener los
+      líquidos dentro de las venas y arterias, no pudiéndose controlar por lo
+      mismo la fuga de líquidos a zonas donde no son aprovechables, pero que
+      su salida por medio de punciones o inclusive el uso de diuréticos, tiene
+      un elevado costo en la perdida de proteínas y de electrolitos, que
+      precipitan a descompensaciones severas, como la encefálopatia
+      hepática</p>
+    <p>Las causas por las cuales se puede llegar a esta insuficiencia son
+      múltiples, una de las causas mas frecuentes en nuestro país es la
+      ingestión etílica, aunque tambien el haber padecido una hepatitis viral
+      de curso crónico es frecuente, pero no son las únicas razones, pero para
+      abreviar no vamos a mencionar las restantes.</p>
+    <p>La enfermedad es controlable con varias medidas, entre ellas la menos
+      agresiva es el tratamiento médico conservador el cual consiste en:</p>
+    <p>DIETA Para evitar la ingestión de alimentos que propician la formación
+      de los desechos señalados amoniacales, así como evitar el ingreso de
+      agua en exceso y de sodio, se usan dietas con gran cantidad de harinas y
+      productos vegetales, limitandose el uso de productos animales en general
+      y con la más mínima cantidad de sal</p>
+    <p>Se usan también laxantes osmóticos combinados con antibióticos de
+      acción limitada al tubo digestivo, para disminuir la absorción de
+      productos del metabolismo bacteriano como son los amoniacales, que
+      podrían precipitar la encefalopatía</p>
+    <p>Control de líquidos consiste en limitar al máximo la ingesta de agua y
+      derivados por lo cual se recomienda que el paciente no tome más de 1,500
+      mililitros para posponer lo mas posible la aparición de edemas
+      (hinchazón) y ascitis.</p>
+    <p>Diuréticos estos medicamentos son los que forzan al riñón a eliminar el
+      exceso de agua del organismo. El más común en este caso es la
+      epironolactona aunque con mucha frecuencia se asocia con el Furosemide
+      que se usa siempre combinado y con mucha vigilancia.</p>
+    <p>Lamentablemente este tratamiento es de utilidad limitada y llega un
+      momento en que la insuficiencia hepática no responde y frecuentemente se
+      combina con una falla renal en la cual el riñón tampoco responde.</p>
+    <p>Esto limita la acción medica alópata, por lo cual limitamos la
+      sobrevida de estos pacientes a menos de 5 años, después de diagnosticado
+      el enfermo, las alternativas médicas(alópatas) como podemos ver son
+      pocas y quedaría únicamente por valorar la posibilidad de un transplante
+      hepático, el cual aparte de costoso, no es realizable en todos los
+      casos, pero se podría acudir al INN, para valorar está posibilidad</p>
+  </div>
+  <br>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+     <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+      </a>
+    </div>
+  </footer><br><br>
+</body>
+
+</html>

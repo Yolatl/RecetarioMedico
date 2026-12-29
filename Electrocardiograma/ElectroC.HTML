@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" sg>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receta médica de productos controlados</title>
+  <link rel="stylesheet" href="ElectroC.css">
+  <script src="ElectroC.js"></script>
+</head>
+
+<body onload="iniciarECG()">
+<div id="principio">
+    <a name="principio"></a>
+</div>
+  <header>
+    <p id="fecha">Fecha de prescripción</p>
+    <p id="nomp">Nombre</p>
+  </header>  
+  <div  id="dvDefinicionIn">
+    <div id="dvimagen1">
+      <section id="imagenes1">
+        <canvas id="canvas1" width="596" height="554"></canvas>
+      </section>
+    </div>
+    <div id="DefineECG">
+      <h4>&nbsp;&nbsp;&nbsp;&nbsp;<h3><font color="#ff6311">¿El trazo electrocardiográfico es ritmico?</font></h3>
+        <form id="frSel">
+           Si&nbsp;<input type="radio" id="rdRitmico" name="respuesta" value="si" onclick="continuacion()">
+            &nbsp;&nbsp;No&nbsp;<input type="radio" id="rdArritmico" name="respuesta" value="no" onclick="continuacion()">
+        </form>
+      </h4>
+      <button type="button" id="btnVerificar" onclick=" SelRit()">Oprima, para continuar</button>  
+    </div>
+  </div>
+  <div id="IniEst">  
+    <a href="#estAu" id="enlace1">_____________________________________________________</a>
+    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+  <div id="ritmicidad">
+    <div id="dvimagen2">
+      <section id="imagenes2">
+        <canvas id="canvas2" width="517" height="440"></canvas>
+      </section>
+    </div>
+    <div id="EstimulaAu">
+      <a name="estAu" id="destino1"></a>
+    </div>
+    <div id="txtritmicidad">
+      <div id="Arrit1">
+        ¿Todos los complejos QRS son precedidos por la onda P?<br>
+        <form id="tipoAr">
+          &emsp;&emsp;Si&emsp;<input type="radio" id="rdPSsi" class="rdPSsi" name="rdPS" value="sinusal" onmouseenter="arritmiaR()">
+          &emsp;No&emsp;<input type="radio" id="button" class="rdPSno" name="rdPS" id="rdPSno" value="no sinusal" onmouseenter="ArritmiasSinP()">
+        </form>
+      </div><br><br>
+      <div id="Rit1">Distancia entre un pico de la R y otro más próximo: &nbsp;<input type="number" id="numFrecuencia" onmouseenter="frecCarECG()"> &nbsp;mm.</div>
+      <div id="Arrit2">Marque el número de picos de onda R, en 10 segundos(50 cuadros grandes) &nbsp;<input type="number" id="numFC" onmouseenter="frecCarECG()"><br></div>
+      <div id="Rit2">¿Marque el eje eléctrico de la onda P?: &nbsp; <input type="number" id="numEjeElP" onmouseenter="ejeEDeP()">&nbsp;grados</div><br>
+      <div id="Rit3">
+        Por su morfología la onda P se considera ?:<br>
+        <form id="frMorf">
+          &nbsp;&nbsp;&nbsp;Normal<input type="radio" id="rdPNml" name="morfDeP" value="normal"  onmouseenter="altDeP()">
+          &nbsp;&nbsp;Acuminada<input type="radio" id="rdPAcum" name="morfDeP" value="acuminada"  onmouseenter="altDeP()">
+          &nbsp;&nbsp;Bimodal<input type="radio" id="rdPBim" name="morfDeP" value="bimodal" onmouseenter="altDeP()"><br>
+        </form>
+      </div>   
+      <div id="Rit5">Señale la altura máxima de P: &nbsp;<input type="number" id="numAP" onmouseenter="altDeP()"> &nbsp;mm.<br></div>
+      <div id="Rit6">Señale la anchura máxima de P: &nbsp;<input type="number" id="numDP" onmouseenter="altDeP()"> &nbsp;mm.</div><br>
+      <div id="Arrit4">
+        ¿El intervalo P-R o P-Q es constante?<br>
+        &nbsp;&nbsp;&nbsp;¡Si!&nbsp;<input type="radio" id="rdPCon" name="rdPQ" class="rdPCon" value="PR constante" onclick="BloqueoAV22()">
+        &nbsp;&nbsp;&nbsp;¡No!&nbsp;<input type="radio" id="rdPInc" name="rdPQ" class="rdPCon" value="PR inconstante" onclick="BloqueoAV21()">
+      </div>
+      <div id="Rit4">Señale el tamaño del intervalo PR: &nbsp;<input type="number" id="numPR" onclick="tamPR()"> &nbsp;mm</div><br>
+      <div id="Arrit5">
+        ¿Se puede identificar entre un complejo QRS y otro, ondas "f"?<br>
+        &nbsp;&nbsp;&nbsp;¡Si!&nbsp;<input type="radio" id="rdOnfs" class="rdOnfs" name="rdOnf" value="hay ondas f" onclick="fibAu()">
+        &nbsp;&nbsp;&nbsp;¡No!&nbsp;<input type="radio" id="rdOnfn" class="rdOnf" name="rdOnf" value="no hay ondas f" onclick="fibAu()">
+      </div>
+      <div id="Arrit6">
+          ¿Se puede identificar entre un complejo QRS y otro, ondas "F"?(Como dientes de sierra)<br>
+          &nbsp;&nbsp;&nbsp;¡Si!&nbsp;<input type="radio" id="rdOnFls" class="rdOnFl" name="rdOnFl" value="hay ondas F" onclick="fluAu()">
+          &nbsp;&nbsp;&nbsp;¡No!&nbsp;<input type="radio" id="rdOnFln" class="rdOnFl" name="rdOnFl" value=" no hay ondas F" onclick="fluAu()">
+      </div><br>
+      <div id="dvBottonR"><button type="button" id="btnRitmic" onclick="actAuricular()">Resumir actividad auricular</button></div><br>
+      <textarea id="txtConcP" rows="3" cols="89"></textarea><br>
+    </div><br>
+    <div id="SeccEstV">
+      <a href="#estVent">*Mandar puntero a estimulación ventricular</a>
+    </div>
+  </div>
+  <div id="elQRS"></div>
+    <div id="EstimulacionV">
+      <a name="estVent"></a>
+    </div>
+     <div id="dvImagen3">
+        <section id="imagenes3">
+          <canvas id="canvas3" width="517" height="500"></canvas>
+        </section>
+      </div>
+      <div id="TxtEstimulacionV">
+        Defina cual es el tipo de ritmo de base, presentado:<br>
+        Sinusal&nbsp;<input type="radio" id="rdTRS" class="tipoR" name="rdTRS" value="Sinusal" onmouseenter="Ritmos()">&nbsp;&nbsp;
+        &nbsp;Bradicardia sinusal &nbsp;<input type="radio" id="rdTRBS" class="tipoR" name="rdTRS" value="Bradicardia Sinusal" onmouseenter="Ritmos()" >&nbsp;&nbsp;
+        &nbsp;Taquicardia Sinusal&nbsp;<input type="radio" id="rdTTS" name="tipoR" class="tipoR" value="Taquicardia sinusal" onmouseenter="Ritmos()"><br>
+        &nbsp;Fibrilación ventricular&nbsp;<input type="radio" id="rdFV" name="tipoR" class="tipoR" value="Fibrilación ventriculat" onmouseenter="Ritmos()">&nbsp;
+        &nbsp;Taquicardia ventricular&nbsp;<input type="radio" id="rdTTV" name="tipoR" class="tipoR" value="Taquicardia ventricular" onmouseenter="Ritmos()">&nbsp;
+        &nbsp;Flutter auricular&nbsp;<input type="radio" id="rdTFlA" name="tipoR" class="tipoR" value="Flutter auricular" onmouseenter="Ritmos()"><br>
+        &nbsp;Fibrilación auricular&nbsp;<input type="radio" id="rdTfaA" name="tipoR" class="tipoR" value="Fibrilación auricular" onmouseenter="Ritmos()">&nbsp;
+        &nbsp;Torsade De Pointes&nbsp;<input type="radio" id="rdTTDP" name="tipoR" class="tipoR" value="Torsades de Pointes" onmouseenter="Ritmos()">&nbsp;
+        &nbsp;Asistolia&nbsp;<input type="radio" id="rdTAs" name="tipoR" class="tipoR" value="Asistolia" onmouseenter="Ritmos()"><br>
+        &nbsp;Nodal o de la unión&nbsp;<input type="radio" id="rdTRN" name="tipoR" class="tipoR" value="Ritmo nodal" onmouseenter="RitmoNod()">
+        &nbsp;Idioventricular&nbsp;<input type="radio" id="rdTRI" name="tipoR" class="tipoR" value="Ritmo idioventricular" onmouseenter="RitmoId()"><br><br<br><br>
+        <div id="SobreEstVent">
+          Señale la duración del QRS&nbsp;<input type="number" id="numQRS" class="txtQRS" onmouseenter="estimQRS()"> &nbsp;mm<br>
+          Defina el eje eléctrico del complejo QRS&nbsp;<input type="number" id="ejElQRS" class="txtQRS" onmouseenter="ejeDeQRS()"> &nbsp;grados<br><br>
+          Defina la deflexión intrinsecoide del complejo QRS <br>
+          en v1&nbsp;<input type="number" class="txtQRS" id="defIntv1" onmouseenter="deflexionI()"> &nbsp;mm.&nbsp;
+          y en v6<input type="number" id="defIntv6" class="txtQRS" onmouseenter="deflexionI()"> &nbsp;mm<br><br>
+          Defina la altura de R <br>en derivaciones D1,<input type="number" id="RenD1" class="txtQRS"onmouseenter="CritHVI()"> &nbsp;mm &nbsp;
+          en v1,<input type="number" id="RenV1" class="txtQRS" onmouseenter="CritHVI()"> &nbsp;mm &nbsp;
+          v2,<input type="number" id="RenV2" class="txtQRS"onmouseenter="CritHVI()"> &nbsp;mm. 
+          &nbsp;y v5,<input type="number" id="Renv6" class="txtQRS"onmouseenter="estimQRS()"> &nbsp;mm,&nbsp;.<br><br>
+          Defina la profundidad de S en derivaciones:<br>
+          D3<input type="number" id="SenD3" class="txtQRS"onmouseenter="CritHVI()"> &nbsp;mm&nbsp;
+          ,aVR<input type="number" id="SenVR" class="txtQRS"onmouseenter="CritHVI()"> &nbsp;mm &nbsp;
+          , v1<input type="number" id="Senv1" class="txtQRS"onmouseenter="CritHVI()"> &nbsp;mm &nbsp;
+          , v2<input type="number" id="Senv2" class="txtQRS"onmouseenter="CritHVI()"> &nbsp;mm&nbsp;
+          y v3<input type="number" id="SenV3" class="txtQRS"onmouseenter="CritHVI()"> &nbsp;mm. &nbsp;<br><br>
+          Existen ondas Q, significativas(más de la cuarta parte de la onda R y de más de 30 mSeg), favor de marcar las derivaciones afectadas:<br>
+          D1<input type="checkbox" id="chkQD1" name="ondaQ" value="Q en D1" onmouseenter="ondasQ()">,&nbsp;D2<input type="checkbox" id="chkQD2" name="ondaQ" value="Q en D2" onmouseenter="ondasQ2()">,&nbsp;D3<input type="checkbox" id="chkQD3" name="ondaQ" value="Q en D3" onmouseenter="ondasQ()">,
+          &nbsp;avR<input type="checkbox" id="chkQVR" name="ondaQ" value="Q en aVR"onmouseenter="ondasQ2()">,&nbsp;avL<input type="checkbox" id="chkQVL" name="ondaQ" value="Q en aVL"onmouseenter="ondasQ()">, &nbsp;avF<input type="checkbox" id="chkQVF" name="ondaQ" value="Q en aVF" onmouseenter="ondasQ2()">,
+          &nbsp;V1<input type="checkbox" id="chkQV1" name="ondaQ" value="Q en v1">,&nbsp;V2<input type="checkbox" id="chkQV2" name="ondaQ" value="Q en v2"onmouseenter="ondasQ2()">,&nbsp;V3<input type="checkbox" id="chkQV3" name="ondaQ" value="Q en v3"onmouseenter="ondasQ()">,
+          &nbsp;V4<input type="checkbox" id="chkQV4" name="ondaQ" value="Q en v4">,&nbsp;V5<input type="checkbox" id="chkQV5" name="ondaQ" value="Q en v5">,&nbsp;V6<input type="checkbox" id="chkQV6" name="ondaQ" value="Q en v6"onmouseenter="ondasQ2()">.<br><br>
+          Existe complejos R o S empastados o ensanchados:(De ser así favor de señalar las derivaciones afectadas, en la onda R)<br>
+          D1<input type="checkbox" id="chkERD1" name="ondaER" value="R empastada en D1" onmouseenter="ondasEmp()">,&nbsp;D2<input type="checkbox" id="chkERD2" name="ondaER" value="R empastada en D2">,&nbsp;D3<input type="checkbox" id="chkERD3" name="ondaER"  value="R empastada en D3">,
+          &nbsp;avR<input type="checkbox" id="chkERVR" name="ondaER"  value="R empastada en aVR">,&nbsp;avL<input type="checkbox" id="chkERVL" name="ondaER"  value="R empastada en aVL">, &nbsp;avF<input type="checkbox" id="chkERVF" name="ondaER"  value="R empastada en aVF">,
+          &nbsp;V1<input type="checkbox" id="chkERV1" name="ondaER"  value="R empastada en v1">,&nbsp;V2<input type="checkbox" id="chkERV2" name="ondaER" value="R empastada en v2">,&nbsp;V3<input type="checkbox" id="chkERV3" name="ondaER" value="R empastada en v3">,
+          &nbsp;V4<input type="checkbox" id="chkERV4" name="ondaER"  value="R empastada en v4">,&nbsp;V5<input type="checkbox" id="chkERV5" name="ondaER" value="R empastada en v5">,&nbsp;V6<input type="checkbox" id="chkERV6" name=="ondaER" value="R empastada en v6">.<br><br>
+          Complejos S empastados o ensanchados:<br>
+          D1<input type="checkbox" id="chkESD1" name="ondaES" value="R empastada en D1" onmouseenter="ondasEmp()">,&nbsp;D2<input type="checkbox" id="chkESD2" name="ondaER" value="S empastada en D2">,&nbsp;D3<input type="checkbox" id="chkESD3" name="ondaES"  value="S empastada en D3">,
+          &nbsp;avR<input type="checkbox" id="chkESVR" name="ondaES"  value="SECTION -  empastada en aVR">,&nbsp;avL<input type="checkbox" id="chkESVL" name="ondaER"  value="S empastada en aVL">, &nbsp;avF<input type="checkbox" id="chkESVF" name="ondaER"  value="S empastada en aVF">,
+          &nbsp;V1<input type="checkbox" id="chkESV1" name="ondaES"  value="S empastada en v1">,&nbsp;V2<input type="checkbox" id="chkESV2" name="ondaER" value="S empastada en v2">,&nbsp;V3<input type="checkbox" id="chkESV3" name="ondaES" value="S empastada en v3">,
+          &nbsp;V4<input type="checkbox" id="chkESV4" name="ondaES"  value="S empastada en v4">,&nbsp;V5<input type="checkbox" id="chkESV5" name="ondaER" value="S empastada en v5">,&nbsp;V6<input type="checkbox" id="chkESV6" name=="ondaES" value="S empastada en v6"><br><br>
+        </div>
+      </div><br>
+
+      <div id="irArep">
+        <a href="#repolariza">Mandar puntero a repolarización</a>
+      </div>
+  </div><br><br>
+  <div id="repolarizacion">
+    <div id="dvImagen4">
+        <canvas id="canvas4" width="517" height="420"></canvas>
+    </div>
+      <div id="Repolariza">
+        <a name="repolariza"></a>
+      </div>
+    <div id="txtRepolariza">
+      Cuanto mide el espacio QT&nbsp;<input type="number" id="txtEQT" class="txtEQT">&nbsp;mm.<br><br>
+      Marque las derivaciones con desnivel negativo del segmento QT<br><br>
+      D1<input type="checkbox" id="chkEnQTD1" name="chkEnQT" class="chkEnQTD1" value="desnivel negativo de QT en D1">,&nbsp;D2<input type="checkbox" id="chkEpQTD2" name="chkEpQT" class="chkEpQTD2" value="desnivel positivo en D2">,&nbsp;D3<input type="checkbox" id="chkEnQTD3" name="ochkEnQT"  value="S empastada en D3">,
+      &nbsp;avR<input type="checkbox" id="chkEnQTVR" name="chkEnQT" class="chkEnQT" value="desnivel negativo de QT en aVR">,&nbsp;avL<input type="checkbox" id="chkEnQTVL" name="ochkEnQT"  class="chkEnQTVL" value="desnivel negativo en aVL">, &nbsp;avF<input type="checkbox" id="chkEnQTVF" name="chkEnQT"  value="S empastada en aVF">,
+       &nbsp;V1<input type="checkbox" id="chkEnQTV1" name="chkEnQT"  class="chkEnQT" value="desnivel negativo de QT en v1">,&nbsp;V2<input type="checkbox" id="chkEnQTV2" name="chkEnQT" class="chkEnQTV2" value="desnivel negativo en v2">,&nbsp;V3<input type="checkbox" id="chkEnQTV3" name="chkEnQT" value="S empastada en v3">,
+      &nbsp;V4<input type="checkbox" id="chkEnQTV4" name="chkEnQT"  class="chkEnQT" value="desnivel negativo de QT v4">,&nbsp;V5<input type="checkbox" id="chkEnQTV4" name="chkEnQT" class="chkEnQTV4" value="desnivel negativo en v5">,&nbsp;V6<input type="checkbox" id="chkEnQTV6" name="chkEnQT" value="S empastada en v6"><br><br>
+      Marque las derivaciones con desnivel positivo del segmento QT:<br><br>
+      D1<input type="checkbox" id="chkEpQTD1" name="chkEpQT" class="chkEpQTD1" value="desnivel positivo en D1">,&nbsp;D2<input type="checkbox" id="chkEpQTD2" name="chkEpQT" class="chkEpQTD2" value="desnivel positivo en D2">,&nbsp;D3<input type="checkbox" id="chkEpQTD3" name="chkEpQT" class="chkEpQTD3" value="desnivel positivo en D3">,
+      &nbsp;avR<input type="checkbox" id="chkEpQTVR" name="chkEpQT" class="chkEpQTVR" value="desnivel positivo de aVR">,&nbsp;avL<input type="checkbox"id="chkEpQTVR" name="chkEpQT" class="chkEpQTVL" value="desnivel positivoen aVL">, &nbsp;avF<input type="checkbox" id="chkEpQTVF" name="chkEpQT" class="chkEpQTVF" value="desnivel positivo en aVF">,
+      &nbsp;V1<input type="checkbox" id="chkEpQTV1" name="chkEpQT" class="chkEpQTV1" value="desnivel positivo en v1">,&nbsp;V2<input type="checkbox" id="chkEpQTV2" name="chkEpQT" class="chkEpQTV2" value="desnivel positivoen v2">,&nbsp;V3<input type="checkbox" id="chkEpQTV3" name="chkEpQT" class="chkEpQTv3" value="desnivel positivo en v3">,
+      &nbsp;V4<input type="checkbox" id="chkEpQTV4" name="chkEpQT" class="chkEpQTV4" value="desnivel positivo en v4">,&nbsp;V5<input type="checkbox" id="chkEpQTV5" name="chkEpQT" class="chkEpQTV5" value="desnivel positivoen v5">,&nbsp;V6<input type="checkbox"id="chkEpQTV6" name="chkEpQT" class="chkEpQTV6" value="desnivel positivo en v6"><br><br>
+      Marque las ondas T negativas:<br><br>
+      D1<input type="checkbox" id="chkTnD1" name="ondaTn" class="chkTnD1" value="T negativa en D1">,&nbsp;D2<input type="checkbox" id="chkTnD2" class="chkTnD2" id="chkTnD2" name="ondaTn"  value="T negativa en D2">, &nbsp;D3<input type="checkbox" id="chkTnD3" class="chkTnD2" id="chkTnD3" name="ondaTn"  value="T negativa en D3">,
+      &nbsp;aVR<input type="checkbox" id="chkTnVr" name="ondaTn" class="chkTnVr" value="T negativa en aVR">&nbsp;aVL<input type="checkbox" id="chkTnVL" name="ondaTn" class="chkTnVl" value="T negativa en aVL"> &nbsp;avF<input type="checkbox" id="chkTnVF" name="ondaTn" class="chkTnVF" value="T negativa en aVF">,
+      &nbsp;V1<input type="checkbox" id="chkTnV1" name="ondaTn" class="chkTnV1" value="T negativa en v1">,&nbsp;V2<input type="checkbox" id="chkTnV2" name="ondaER" value="S empastada en v2">,&nbsp;V3<input type="checkbox" id="chkTnV3" name="ondaTn" class="chkTnV3" value="T negativa en v3">,
+      &nbsp;V4<input type="checkbox" id="chkTnV4" name="ondaTn" class="chkTnV4" value="T negativa en v4">,&nbsp;V5<input type="checkbox" id="chkTnV5" name="ondaER" value="S empastada en v5">,&nbsp;V6<input type="checkbox" id="chkTnV6" name="ondaTn" class="chkTnV6" value="T negativa en v6"><br><br>
+    </div><br>
+    <div id="irAD2">
+        <a href="#esD2L">Mandar puntero a D2 largo</a>
+      </div>
+  </div>
+ 
+  <div id="dvD2Largo">
+    <div id="esD2L">
+      <a name="esdD2L"></a>
+    </div>
+    <div id =imRR>
+      <div id="dvimagen5">
+        <canvas id="canvas5"width="512" height="810"></canvas>
+      </div>
+    </div>
+    <div id="txtD2L">
+      &nbsp;Se encuentran extrasistoles de cualquier tipo, en el trazo D2 largo: " <br>
+      &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;Sí&nbsp;<input type="radio" id="qrD2Ls" name="qrD2L" class="qrD2L" value="RR inconstante" onmouseenter="imgCanvas5()">
+      &nbsp;No&nbsp;<input type="radio" id="qrD2Ln" name="qrD2L" class="qrD2L" value="RR constante"><br><br>
+      &nbsp;&nbsp; Señale el tipo de extrasistoles encontradas en el D2 largo<br>
+      &nbsp;&nbsp;&nbsp;Auriculares:&nbsp;<input type="checkbox" id="chkExA" name="chkEx" class="chkEx" value="auriculares">
+      &nbsp;&nbsp;&nbsp;Nodales:&nbsp;<input type="checkbox" id="chkExN" name="chkEx" class="chkEx" value="nodales">
+      &nbsp;&nbsp;&nbsp;Ventriculares:&nbsp;<input type="checkbox" id="chkExV" name="chkEx" class="chkEx" value="ventriculares"><br><br>
+      &nbsp;&nbsp; Señale el número de extrasistoles por minuto encontradas en el D2 largo<br><input Type="number" id="numExD2" name="numExD2" class="numExD2"><br><br><br>
+      Resumen<br>
+       <bbr title="Haga un resumen de las conclusiones del trazo"></bbr> <textarea rows="20" cols="75" id="txtResumen" name="Conclusion"></textarea>
+        <br>
+        Diagnósticos:<br>
+        <bbr title="Señale los diagnósticos a los que se puede llegar"></bbr> <textarea rows="2" cols="75" id="txtDx" name="txtDx"></textarea>
+        <br>
+        Recomendaciones:
+        <bbr title="Recomendaciones :"></bbr> <textarea rows="2" cols="75" id="recomendacion" name="recomendacion"></textarea>
+        <br>
+  </div>
+    </div>
+  </div>
+  <div id="dvConcluye"> 
+  </div>
+  </div>
+    <br><br>
+
+    &nbsp;&nbsp;&nbsp;&nbsp;&emsp;&emsp;&nbsp;&nbsp;&emsp;&nbsp;&nbsp;&emsp;&emsp;&nbsp;&nbsp;&emsp;&nbsp;&nbsp;Atte.____________________________________________<br>
+  </div>
+  <div id="irAlPrin">
+      <a href="#principio">Mandar puntero al principio</a>
+    </div>
+  <footer>
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+    </footer><br><br>
+</body>
+
+</html>
+</body>   

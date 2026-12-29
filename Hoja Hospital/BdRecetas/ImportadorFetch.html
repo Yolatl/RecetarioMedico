@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rcuperador de datos de la base basedeFarms</title>
+  <meta name="keywords" content="HTML5, cc3, y javaScript">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="estiloIndB.css">
+</head>
+
+<body>
+  iniciar
+  <script>
+    function fetchJSONData(){
+      fetch(`sample.json`)
+      .then(response=>{
+        if(response.ok){
+          throw new Error(`HTTP error! Status:${response.status}`);
+        }
+        return response.json();
+      })
+      .then(data=>alert(data))
+      .catch(error=> alert(`Fallo el fetch data: `, error));
+    }
+    fetchJSONData();
+   
+  </script>
+   Termina
+</body>
+</html>

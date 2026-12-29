@@ -1,0 +1,115 @@
+* {
+  font-size: 16px;
+}
+body {
+  width: 100%;
+  margin-left: 20px;
+}
+#titulo {
+  text-align: center;
+  font-size: 2em;
+  margin-left: 5%;
+}
+#cajaformulario {
+  float: left;
+  padding-left: 10px;
+  border: 1px solid #999999;
+  width: 35%;
+  text-align: center;
+}
+#cajaformulario label {
+  width: 80%;
+  text-align: center;
+  font-size: 1em;
+}
+#cajaformulario input {
+  width: 95%;
+  font-size: 1.5em;
+}
+#formulario {
+  width: 100%;
+  text-align: left;
+  font-size: 1.5em;
+}
+#formu1 {
+  width: 100%;
+  background-color: rgb(169, 161, 202);
+}
+#formu1 input {
+  width: 47%;
+}
+#Gramage {
+  margin-left: 8%;
+  padding-right: 15%;
+}
+#lblPresenta {
+  margin-left: 23%;
+}
+
+#lblposologia {
+  margin-left: 8%;
+  padding-right: 15%;
+}
+#lbltdeuso {
+  margin-left: 23%;
+}
+
+#formu2 {
+  width: 100%;
+  background-color: rgb(130, 124, 151);
+}
+#formu2 input {
+  width: 99%;
+}
+#controles {
+  background-color: rgb(125, 125, 148);
+}
+#controles > label {
+  width: 100%;
+  margin-left: 0;
+  text-align: left;
+  display: inline-block;
+  gap: 2px;
+  align-items: center;
+}
+#cajadatos {
+  float: left;
+  width: 58%;
+  margin-left: 20px;
+  padding: 20px;
+  border: 1px solid #999999;
+  font-size: 0.6em;
+}
+#texto {
+  width: 200px;
+}
+#cajadatos > div {
+  padding: 5px;
+  border-bottom: 1px solid #999999;
+  padding-left: 10px;
+}
+#grabar {
+  width: 70%;
+  font-size: 1.2em;
+  margin-left: 15%;
+  background-color: black;
+  color: antiquewhite;
+}
+
+@media (max-width: 1460) {
+  #cajaFormulario{
+    width: 550px;
+  }
+  #cajadatos {
+    width: 40%;
+  }
+}
+
+@media (max-width: 1000) {
+  #cajaFormulario{
+    width: 600px;
+  }
+  #cajadatos {
+    width: 60%;
+  }
+}

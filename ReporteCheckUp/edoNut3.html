@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valoración de estado nutricional</title>
+    <link rel ="stylesheet" href="../css/estiloEN.css">
+    <script src="../JS/CalculaPlic.js"></script>
+</head>
+<body>
+    <header>
+        <h1><div id="title">Valoración de estado nutricional</h1></div>
+    </header> <section>
+         <div id="SeccImp">
+            <a href="#Imp">*Mandar a impresión</a>
+        </div>
+       <p> &emsp;&emsp;Favor de introducir los siguientes datos, para poder hacer los cálculos correspondientes :<div id="dvNomPac"></div></p>
+        <div id="Gral">
+          Estatura&nbsp;<input type="number" id="estat" name="Dgral" min=".3" max="3" placeholder="1.7">&nbsp;metros&emsp;&emsp;
+            Peso&nbsp;<input type="number" id="peso" name="Dgral" max="300" min=".2" placeholder ="70">&nbsp;Kg.<br>
+        </div>
+        <div id="opciones">
+            &nbsp;<input type="button" id="IMC" name="eNut" value="Indice de masa corporal" onclick="calculaIMC()">    
+            &nbsp;<input type="button" id="dC" name="enut" value="Agregar plicometria" onclick="abrePG()">
+            &nbsp;<input type="button" id="calcuCal" value="Cálculo calórico" onclick="abreAct()">
+            &nbsp;<input type="Button" id="calcSC" value="Cálculo de superficie Corporal" onclick="calcSC()">
+        </div>
+         <div id="varios">
+            <div id="actividad">
+                Tipo de actividad física&emsp;Sedentario&nbsp;<input type="radio" id="sedentario" name="acti" value="1.2">
+                leve&nbsp;<input type="radio" id="leve" name="acti" value="1.375">&emsp;
+                Moderado&nbsp;<input type="radio" id="moderado" name="acti" value="1.55">&emsp;
+                Deportista&nbsp;<input type="radio" id="sport" name="acti" value="1.72">&emsp;
+                Atleta&nbsp;<input type="radio" id="atleta" name="acti" value="1.9">
+                <button type="button" id="btnCalAct" onclick="calculaCal()">Calcular cálorias
+            </div>
+        </div>
+        <div id="Plicomet">
+            <div id="Pliegues">
+                <p><h3>Pliegues (en mm.)</h3></p><br><br>
+                <p>&emsp;<abbr title="En la parte posterior del brazo, a la mitad de la distancia entre el hombro y el codo. Se toma en dirección vertical">P.tricipital<input type="number" id="plTr" name="Pliegues" max="150" placeholder="11"></abbr><br><br>
+                &emsp;<abbr title="En la parte anterior y media del brazo, a la misma altura que el pliegue tricipital, sobre el músculo bíceps"> P.Bicipital<input type="number" id="pBi" name="Pliegues" max="150" placeholder="11"></abbr><br><br>
+                &emsp;<abbr title="Justo debajo del ángulo inferior del omóplato o escápula. Se toma de forma oblicua (en un ángulo de 45 grados)">P.Subescapular:<input type="number" id="plSc" name="Pliegues" max="150" placeholder="12"></abbr><br><br>
+                &emsp;<abbr title="Arriba de la cresta ilíaca, en la línea que baja desde la axila. Setoma de forma oblua u horizontal según el protocolo">P.Suprailiaco<input type="number" id="pSIl" name="Pliegues" max="150" placeholder="12" ></abbr><br><br>
+               
+                <button type="button" id="btnCalcula" onclick="calculaPG()">Calculos</button><br><br>
+            </div><br>
+            <div id="Imagen2">
+                <img src="../Imagenes/PuntosPlicom.png" width="324" height="450" alt="Localización anatómica de los puntos de plicometria" >
+            </div>
+        </div>
+        </section>
+        <p><textarea cols="90" rows="3" id="txtComp" placeholder="Resultado de calculos"></textarea></p>
+        <div id="SeccImpr">
+            <a name="Imp">
+                <button type="button" onclick="imprimeDoc()">Imprimir documento</button>
+            </a>
+        </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+*{
+  padding: 0px;
+  margin: 0px;
+}
+body{
+  width: 1100px;
+  font-size: 16px;
+}
+#titulo{
+  width: 100%;
+}
+#fecha{
+ font: bold 1em ArialNarrow,Franklin Gothic Book;
+  margin-left: 65%;
+  margin-top: 15%;
+}
+#nomp{
+    width: 90%;
+    margin-left: 2%;
+    margin-top: 1.5%;
+    font-size: 1.2em;
+    border: solid 2px #000;
+}
+#feNac{
+  width: 90%;
+  margin-left: 8%;
+}
+#sigVit{
+  margin-left: 7%;
+}
+#Diag{
+  margin-left: 12%;
+}
+#indica{
+  font: bold 2.4em Edwardian Script ITC,Brutalism,Helvetica;
+  margin-left: 25px;
+  margin-top: 14px;
+}
+#pDx{
+  margin-left: 50%;
+  font: bold 1em Lucida Handwriting Script ITC,Brutalism,Helvetica;
+  font-style: italic;
+}
+#receta{
+  width: 100%;
+  text-align: center;
+}
+#prescripcion{
+  width: 90%;
+  font: bold 1.2em Lucida Handwriting Script ITC,Brutalism,Helvetica;
+  margin-left: 6%;
+  text-align: center;
+}
+footer{
+  width: 100%;
+  background-color: rgb(217, 245, 245);
+  height: 25%;
+}
+#localizacion{
+  margin-top: 3%;
+  margin-left: 40%;
+}
+#otros{
+  font: bold 1.2em Lucida Handwriting Script ITC,Brutalism;
+  margin-left: 20px;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receta médica de productos controlados</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+       <div id="Describe">Recomendaciones de manejo de paciente inconsciente</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Recomendaciones de manejo de paciente inconsciente")
+    </script>
+  </header> <br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>  
+  <div id="Texto2"><br><br><br><br>
+    Recomendaciones para enfermos en estado de coma:<br><br>
+    1).- Mantener en cama con barandales, usando sabána clínica para facilitar su movilización.<br>
+    2).- La cama debe conservarse seca y sin pliegues de las sabánas.<br>
+    3).- Usar pañal, evitando el uso der sonda urinaria<br>
+    4).- Rotación del cuerpo cada dos horas<br>
+    5).- Usar preferentemente sonda nasoyeyunal para administrar líquidos, nutrientes y algunos medicamentos.<br>
+    6).- Limpiando la sonda con agua despues del paso de cualquier elemento que pudiera taparla<br>
+    7).- Colocar al paciente en posición de Fowler, durante el paso de alimentos y mantenerlo en está posición hasta dos
+    horas despues.<br>
+    8).- En caso de usar sonda de Foley, vigilar que la bolsa recolectora, siempre se conserve por abajo de la cintura
+    del paciente.<br>
+    9).- Palmopercución al tórax, durante 15 minutos cada 8 horas.<br>
+    10).- Mantener las ´piernas, con vendaje compresivo las 24 horas hasta medio muslo.<br>
+    11).- Dar masaje compresivo de extremidades inferiores<br>
+    12).- Realizar movilidad pasiva de las 4 extremidades, cada 8 horas.<br>
+    13).- Mantener vena permeable con catéter largo, los primeros días, de la perdida de consciencia <br>
+    14).- Si es posible usar colchones de presión intermitente, de agua, o en el peor de los casos con salea de
+    borrego<br>
+    15).- Baño de esponja, cada 24 horas<br>
+    16).- Aseo de cavidades, cada 8 horas<br>
+    16).- Lubricar la piel, con algún aceite o crema humectante, cada doce horas<br>
+    17).- Vigilar la presencia de evacuación intestinal, cada 24 horas <br>
+    18).- Administrar 2 litros de líquidos totale,s en 24 horas<br>
+    19).- Administrar aporte calórico, calcualdo de acuerdo a sexo, edad y peso, conservando requerimiento
+    proteicos,lipidico y de carbohidratos<br>
+  </div><br><br>
+  </p><br><br><br><br><br>
+  </div>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()"id="btnImpresion">Imprimir documento</button>
+      </a>
+    </div>
+  </footer><br><br>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Normas de manejo para pacientes con diabetes mellitus</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Recomendaciones de manejo de paciente diabético</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+        localStorage.setItem("Dieta","Recomendaciones de manejo de paciente diabético")
+    </script>
+  </header><br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>  
+  <div id="Texto2"><br><br>
+    <h3><b>La importancia del control en el diabético</b></h3><br><br>
+    <p>La diabetes, es una enfermedad que afecta a las estructuras más pequeñas del sistema cardiovascular, esto es los
+      capilares, que es el sitio donde se lleva a cabo los intercambio de todos los nutrientes que necesita la célula,
+      para poder sobrevivir, por lo que está enfermedad cuando no es bien controlada, afecta a prácticamente todo el
+      cuerpo, siendo más afectadas las estructuras con mayor número de vasos (venas y arterias) y por lo mismo de
+      capilares, o las que se encuentran más retiradas del corazón, como es el caso de la piernas, por lo mismo los
+      grandes fantasmas de los pacientes con esta enfermedad, es la de tener una afectación en las retinas y entonces
+      quedarse ciegos, o la de padecer de insuficiencia renal y padecer por lo mismo de hinchamientos(edemas)
+      generalizados o presentar cuadros de intoxicación, por la acumulación de las substancias que no pudo eliminar el
+      riñón(urea, creatinina, sodio, potasio fosforo etc.), o la amputación de las piernas por gangrena (seca) o el
+      infarto agudo del corazón y entonces limitar severamente la motilidad por fatiga o el accidente vascular cerebral
+      y entonces padecer de hemiplejia</p><br><br>
+    <p>Durante mucho tiempo se pensó que, por ser diabético, se debía de manejar cifras mayores de glucosa en la sangre,
+      concepto que desgraciadamente persiste hasta nuestros días, por algunas personas y es manejado con frecuencia por
+      algunos médicos, lo cual se ha demostrado que es una falsedad, ya que entre más descontrol se tenga en las cifras
+      de azúcar, mayores problemas y en menos tiempo se van presentar.</p><br>
+    <p>Las cifras normales de glucosa en sangre debe estar oscilando entre 85 y 105 como máximo en forma constante,
+      salvo en la primer hora después de haber ingerido alimentos, momento en que las cifras se podrían elevar hasta 180
+      o incluso a 200 mg por dl, pero deberá normalizarse esta situación para la segunda hora, en todas las personas
+      diabéticas o no</p><br>
+    <p>Pero también debemos ser muy estrictos en los controles, ya que la disminución de la glucosa en la sangre también
+      es dañina, podemos tolerar cifras de 75 mg de glucosa en ayunas, pero no menores, porque esta situación nos puede
+      ocasionar hipoglucemia, que puede dañar las células del cerebro, por lo que el diabético siempre debe contar con
+      un medio confiable para medir sus cifras de glucosa, lo cual se logra con un glucómetro. Debe quitarse el miedo a
+      la insulina, que en realidad es el salvavidas del cual debe asirse para controlar la glucosa y evitar las
+      complicaciones. Debe estar dispuesto a la extracción de sangre capilar (Picarse las yemas de los dedos), para
+      checar sus niveles, en cualquier momento y ser muy estricto en mantener sus cifras de glucosa en los límites
+      señalados. Leer e informarse de su enfermedad y asistir por lo menos una vez cada 6 meses al médico de su
+      confianza para llevar sus controles.</p>
+    <br><br><br>
+  </div>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+     <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()"id="btnImpresion">Imprimir documento</button>
+      </a>
+    </div>
+  </footer><br><br>
+</body>
+
+</html>

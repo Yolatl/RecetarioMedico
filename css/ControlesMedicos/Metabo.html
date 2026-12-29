@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <title>API IndexedDB</title>
+  <link rel="stylesheet" href="SigVit.css">
+  <script src="SigVit.js"></script>
+</head>
+
+<body onload="iniciar()">
+  <div id="Generales">
+      <div id="lblNombre">Nombre de pila del paciente: </div>&nbsp;&nbsp;
+    </div> 
+  <div id="titulo">Formato para introducir datos de pacientes</div>
+  <br>
+  <div id="datos">
+    <section id="cajaformulario">
+      <form name="formulario">
+          <div id="SigVit">
+            <button type="button" id="btnIndica" name="recetas" onclick="meteMed()">Control de parametros metabólicos </button><br><br>
+            <label id="lbGl">Glucosa&nbsp;<input type="number" id="inpFC" name="Meta" min="10" max="320">&nbsp;mg/dl&nbsp;&nbsp;</label>
+            <label id="lblUr">Urea&nbsp;<input type="number" id="inpUr"name="Meta" min="5" max="60">&nbsp;mg/dl&nbsp;&nbsp;</label>
+            <label id="lblCreat">Creatinina&nbsp;<input type="number" id="inpCreat"name="Meta" min="32" max="45">&nbsp;mg/dl&nbsp;&nbsp;</label>
+            <label id="lblAcUr">Ácido urico&nbsp;<input type="number" id="inpAcUr"name="Meta" min="20" max="350">&nbsp;mg/dl&nbsp;&nbsp;</label>
+            <label id="lblCol">Colesterol&nbsp;<input type="number" id="inpCol"name="SV"Meta="5" max="160">&nbsp;mg/dl&nbsp;&nbsp;&nbsp;</label><br><br>
+            <label id="lblFrHd">Fracción HDL&nbsp;<input type="number" id="inpFrHDL"name="Meta" min="2" max="450">&nbsp;mg/dl&nbsp;&nbsp;&nbsp;</label>
+            <label id="lblFrLDL">Fraccion LDL&nbsp;<input type="number" id="inpFrLDL"name="Meta" min=".12" max="3">&nbsp; mg/Dl&nbsp;&nbsp;&nbsp;</label>
+            <label id="lblAlb">Albumina&nbsp;<input type="number" id="inpAlb"name="Meta" min="2" max="119">&nbsp;g/dl&nbsp;&nbsp;</label>
+            <label id="lblGlob">Globulina&nbsp;<input type="number" id="inpGlob" name="Meta" min="2" max="700">&nbsp;g/dl&nbsp;&nbsp;</label>
+            <label id="lblNa">Sodio sérico&nbsp;<input type="number" id="inpNa" name="Meta" min="100" max="165">&nbsp;mmol/L</label><br><br>
+            <label id="lblK">Potasio sérico&nbsp;<input type="number" id="inpK" name="Meta" min="2" max="7"></label><br><br>
+            <button type="button" id="btnGuarda" name="recetas" onclick="RevSV()">Guarda los signos vitales</button><br><br>
+          </p>
+        </div>
+      </form>
+    </section>
+  </div>
+  <div id="Resultados">
+    <section id="cajadatos">
+      <p>Información no disponible</p>
+    </section>
+  </div>
+ 
+  </div>
+</body>
+
+</html>

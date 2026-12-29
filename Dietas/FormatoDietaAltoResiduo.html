@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de alto contenido en fibra</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="grales">
+        <div id="Describe">Dieta de alto residuo </div>
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Dieta de alto residuo")
+    </script>
+  </header>
+  <div id="SeccImp">
+      <a href="#Imp">*Mandar a impresión</a>
+    </div>
+  <main>
+  <main><br>
+    <p id="fecha">Fecha de prescripción</p><br>
+    <p id="nomp">Nombre</p>
+    <p id="indica">Rx</p>
+  </main>
+  <h2><b>
+      <div id="subtitulo">Dieta de alto residuo</div>
+    </b></h2>
+  <p><b>Alimentos recomendados:</b></p><br>
+
+  <p>Carnes Res, pollo, pavo, o pescado desgrasados asados o cocidos.</p>
+  <p>Huevos‚ Tibios cocidos estrellados y revueltos con poco aceite. Al vapor o con jitomate.</p>
+  <p>Lácteos‚ Sin grasa leche de acuerdo á tolerancia en poca cantidad básicamente semi - descremada </p>
+  <p>Verduras‚ Espinacas acelgas, berros, alcachofas, flor de calabaza, nopales, elotes, maíz, ejotes, cilantro,
+    quelites, huazontles, huitlacoche, romeritos, verdolagas, chayote, espárrago, apio, zanahoria, tomate, nabo,
+    jitomate crudo o cocido, brócoli, betabel, papaloquelite, etc. (prácticamente todas) Frutas‚ Ciruelas, peras,
+    ciruela pasa, durazno, uva, higo, cerezas, tunas, guayabas, guanábanas, naranjas, toronjas, limas, mandarinas con
+    bagazo, papaya, mango, granada, jicama, zapote, chicozapote, mamey, pitaya, tejocote, cañas de azúcar, plátano,
+    zarzamora, capulines etc.</p>
+  <p>Cereales‚ basándose en trigo entero o con residuo, All-Bran, Bran Flakes, Hojuelas de maíz, Salvado tostado,
+    Granola, Avena, Arroz, palomitas de maíz.</p>
+  <p>Sopas‚ De verduras, arroz, crema hecha en casa, con leche descremada, (no de lata).</p>
+  <p>Pan‚ De trigo entero, negro, multigrano, integral, de centeno, No de dulce, ni bizcocho.</p>
+  <p>Otros Tortillas de maíz, miel, Yoghurt.</p><br>
+
+
+  <p><b>Alimentos no recomendados:</b></p><br>
+  <p>Carnitas, chicharrón, longaniza, chorizo, moronga, cueritos, grasa en exceso, mantecas, moles, salsa, chile,
+    condimentos, col, coliflor, cebolla, papa, chicharo, garbanzo, lenteja, frijol, haba, melón, sandia, piña, pepino,
+    manzana, postres con crema y grasa, chocolate, pastas en general, pasteles, Alcohol, tabaco, café concentrado.</p>
+  <br>
+  <p><b>Recomendaciones:</b></p><br>
+  <p>Procurar que en todas las comidas existan alimentos vegetales como: frutas y cereales, adicionado con otros Por
+    ejemplo: </p>
+  <p>En él desayuno: fruta, cereal y Huevo.</p>
+  <p>En la comida: Verduras, frutas y carne.</p>
+  <p>En la cena: Cereal, fruta y carne o huevos.</p>
+  <p>Tomar por lo menos dos litros de agua al día sin contar la de los alimentos. </p>
+  <p> Hacer ejercicio moderado. (Caminar, Correr, andar en Bicicleta,) diariamente y de preferencia a la misma hora </p>
+  <br>
+  <b>Esta dieta es una sugerencia temporal, ya que es recomendable consultar con un nutriologo, para hacer un programa
+    más adecuado ya que el uso prolongado de este tipo de dieta puede provocar desnutrición,</b>
+
+  </header>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+    <div id="SeccImpr">
+        <a name="Imp">
+        <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+        </a>
+    </div>
+  </footer><br><br>
+  <br>
+
+</body>
+
+</html>

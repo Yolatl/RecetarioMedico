@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indice de formatos con encabezado para el consultorio</title>
+  <meta name="keywords" content="HTML5, cc3, y javaScript">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../css/estiloIndex.css">
+</head>
+<body>
+  <header>
+    <span id="titulo">Programa de papelería para la elaboración de recetas, recetarios, y/o documentos personalizados</span><br><br>
+  </header>
+  <nav>
+     <div id="Textos">
+       <figure>
+          <div id="escudo"><img src="../Imagenes/Cirujanos.jpg" width="561" height="408" id="ImEs"></div>
+       </figure>
+        <main>
+          <div id="recetarios">
+            Recetarios:
+            <ul>
+              <li><a href="SignosV.html">1.-Control de signos vitales(FC.FR.Temperatura,T.A.Peso, Talla, Saturación de oxígeno, glicemia capilar)</a></li>
+              <li><a href="Metabo.html">2.-Controles metabólicos(Glucosa,Urea,Creatinina,Ácido Urico,Albúmina,Globulina,Colesterol total,Fracción HDL,Fracción LDL,Sodio sérico,Potasio sérico)</a></li>
+
+              <li><a href="Hepatico.html">3.-Controles de constantes en enfermedades hepáticas </a></li>
+              <li><a href="Cardio.html">4.-Controles de enfermedades cardiacas</a></li>
+              <li><a href="Reuma.html">5.- Controles de constantes en patología reumática</a></li> 
+              <li><a href="Respiratorias.html">6.-Control de constantes en enfermedades respiratorias</a></li>
+              <li><a href="Recetarios/IndicacionesEnvioHospital.html">7.-Indicaciones de hospitalización(Formato de indicaciones para hospitalización del enfermo)</a></li>
+            </ul>
+          </div><br>
+          <hr><br><br><br><br>
+        </main>
+     </div>
+    </nav>
+    <div id="Regresador"><button type="button" id="btRegresador" onclick="Devuelve()">Cerrar índice de recetarios</button></div>
+    <script>
+      function Devuelve(){
+        FunAc=localStorage.getItem("Indicacion");
+        OtraFun=prompt("Se va a agregar otra indicación a "+ FunAc);
+        document.getElementById("RecetaMed1").innerHTML=FunAc;
+        alert("Recuerde respaldar la información generada, oprimiendo -Respaldar informmación recabada-")
+        close();
+      }
+    </script>
+  <footer>
+    <p>Autor Miguel Angel Valadez Mendoza &nbsp;&nbsp;Teléfonos 5554513395 y 5594894236&nbsp;&nbsp;Correo electrónico
+      miguelangelvaladez46@gmail.com</p>
+  </footer>
+</body>
+
+</html>

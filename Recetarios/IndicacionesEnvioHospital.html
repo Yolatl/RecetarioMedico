@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Envio a hospital</title>
+  <link rel ="stylesheet" href="../css/estiloHosp2.css">
+  <script src="../JS/haceDatosB5.js"></script>
+</head>
+  <body onload="iniciar(3)">
+    <header>
+      <form action="datosmedico">
+        <div id="grales">
+          <div id="titulo">
+            <section id="cajacanvas">
+              <canvas id="canvas" width="160" height="160"></canvas>
+            </section>
+          </div>
+          <div id="Texto">
+            <div id="nomMed"></div>
+            <p id="datosMed"></p>
+            <p id="especialidad"></p>
+            <p id="escuela"></p>
+            <hr><hr><hr><br>
+          </div><br>
+      </form>
+    </header>
+      <div id="dpac">
+    		<div id="nomp"></div>
+    		<div id="fecha"></div>
+      </div>  
+      <main>
+        <div id="indica">
+          <p id="hospital">Nombre del hospital de envio: <input type="text" id="Hosp" name="Hos">
+          &emsp;Diagnóstico<input Type="text" id="Dx" name="Hos"></p>
+        </div>  
+        <div id="Enfermeria">  
+          <h2>Indicaciones de internamiento iniciales:</h2>
+          Reposo:&emsp;Absoluto&nbsp;<input type="radio" value="Absoluto" name="Reposo" id="absoluto" onclick="tipoRep()"> 
+          &emsp;Relativo&nbsp;<input type="radio" value="Relativo" name="Reposo" id="Relativo" onclick="tipoRep()"><br>
+          <script>
+            function tipoRep(){
+              var repA=document.querySelector('input[name="Reposo"]:checked').value;
+              var posi="";
+              var mov="";
+              var colcH="";
+              var tiemp=";"
+              Reposo="";
+              if(repA=="Absoluto"){
+                posi=prompt("¿Cual es la posición en que deberá conservarse al paciente?");
+                mov=prompt("¿Cada cuanto se deberá cambiar de posición al paciente?");
+                colch=prompt("¿Señale el reposo en que tipo de colchón se deberá llevar?");
+                tiemp=prompt("¿Señale el tiempo que deberá mantenerse al paciente en reposo absoluto?");
+                Reposo ="Reposo absoluto en posición de "+ posi + ", con cambios de posición c/" + mov + ", en colchón " + colch + ", durante " + tiemp; 
+              }
+              if(repA=="Relativo"){
+                posi=prompt("¿En que condiciones se debe conservar la cama");
+                mov= prompt("¿ Cada cuanto deberá abandonar la cama ?")
+                Reposo ="Reposo relativo en posición de "+ posi+ ", con abandono de la cama o deambulación cada" + mov;
+              }
+              Guardar=document.getElementById("rep");
+              Guardar.innerHTML=Reposo;
+            }
+          </script>
+          <textarea name="" id="rep" cols="95" rows="2"></textarea>
+          <p alignement="center"><b>Dieta:</b>&emsp;&emsp;</p>
+          Ayuno:&nbsp;<input type="radio" id="Ayuno" name="dieta" value="Ayuno" onclick="indDia()">
+          &emsp;&emsp;Líquida&nbsp;<input type="radio" id="Líquida" name="dieta" value="Liquida" onclick="indDia()">
+          &emsp;&emsp;Papilla&nbsp;<input type="radio" id="Papilla" name="dieta" value="Papilla" onclick="indDia()">
+          &emsp;&emsp;Blanda&nbsp;<input type="radio" id="Blanda" name="dieta" value="blanda" onclick="indDia()">
+          &emsp;&emsp;Especial&nbsp;<input type="radio"id="Especial" name="dieta" value="Especial" onclick="indDia()">
+          &emsp;&emsp;Normal&nbsp;<input type="radio" id="Normal" name="dieta" value="Normal" onclick="indDia()"><br>
+          <script>
+            function indDia(){
+              var cals="";
+              var vol="";
+              var inDieta="";
+              var rD=document.querySelector('input[name="dieta"]:checked').value;
+              if(rD=="ayuno"){
+              inDieta="Nada por vía oral hasta nueva orden";
+              }
+              if(rD=="Liquida"){
+                cals=prompt("¿La dieta será solo de líquidos claros?(si/no)");
+                if(cals=="si"||cals=="SI"||cals=="Si"){
+                  inDieta="Dieta de líquidos claros "
+                }else{
+                  inDieta="Dieta líquida";
+                }
+              }
+              if(rD=="Papilla"){
+                cals=prompt("De cuantas calorías, se deberá dar");
+                vol=prompt("De cuantos c.c. totales");
+                inDieta="Dieta en papillas de "+ cals + " calorias y " + vol + " c.c.";
+              }
+              if(rD=="blanda"){
+                cals=prompt("De cuantas calorías, se deberá dar");
+                vol=prompt("De cuantos c.c. totales");
+                inDieta="Dieta en blanda de "+ cals + " calorias y " + vol + " c.c.";
+              }   
+              if(rD=="Especial"){
+                tipo=prompt("señale las caracteristicas especiales de la dieta");
+                cals=prompt("De cuantas calorías, se deberá dar");
+                vol=prompt("De cuantos c.c. totales");
+                inDieta="Dieta de " + tipo + " de " + cals + " calorias y " + vol + " c.c.";
+              }
+              if(rD=="Normal"){
+                inDieta="Dieta normal";
+              } 
+              guardar=document.getElementById("dieta");
+              guardar.innerHTML=inDieta;
+            }
+          </script><br>    
+          Dieta:<br><textarea name="Comida" id="dieta" cols="95" rows="2"></textarea><br>
+          Control de líquidos:&nbsp;
+          <textarea name="Liquidos" id="cL" cols="95" rows="3" placeholder="Escriba las características y conductas del control de líquidos"></textarea><br>
+          Control de Signos vitales:
+          <textarea name="SigVit" id="SiVi" cols="95" rows="3"placeholder="Escriba las caractéristicas y conductas del control  de signos"></textarea><br><br>
+          Otros cuidados:<br>
+          <input type="button" id="ven" name="otrosC" value="Venoclisis" onclick="inVeno()">
+          <textarea rows="3" cols="95" id="venocli"></textarea><br>
+
+          <input type="button" id="O2" name="otrosC" value="oxígeno" onclick="inOx()">
+          <textarea rows="2" cols="95" id="Ox2"></textarea><br><br>
+          <input type="button" name="otrosC"value="Glicemia capilar" id="GCa" onclick="ingC()">
+          <textarea rows="3" cols="95" id="GlCa"></textarea><br><br>
+          <input type="button" id="mon" name="otrosC" value="Monitores" onclick="inMon()">
+          <textarea rows="2" cols="95" id="Monito"></textarea><br>
+          <input type="button" id="son" name="otrosC" value="Sondas" onclick="inSonda()">
+          <textarea rows="2" cols="95" id="Sondas"></textarea><br>
+          <input type="button" id="vent" name="otrosC" value="Ventiladores" onclick="inVent()">
+          <textarea rows="3" cols="95" id="ventiladores"></textarea><br>
+          <script>
+            var variab ="";
+            var uso="";
+            var cant="";
+            var tiem="";
+            var sols="";
+            var cond="";
+            var Oxig="";
+            var gC="";
+            var moni="";
+            var sond="";
+            var vent="";
+            var otraV="";
+            var otrosCon="";
+            let conTot="";
+            function inVeno(){
+              variab="venoclisis";
+              cant="si";
+              solaP="¿Que solución se pasará?(tipo, volumen y tiempo de paso)";
+              while(cant=="si"||cant=="SI"||cant=="Si"){
+                uso=prompt(solaP);
+                solaP=("¿Con que solución se continuara? (tipo, volumen y tiempo de paso)")              
+                cant=prompt("¿Se pasará otra solución por esta misma venoclisis?");
+                sols=sols + uso + "\n";     
+              }
+              conTot="Venoclisis permeable con :" + sols + "\n"; 
+              guardar=document.getElementById("venocli");
+              guardar.innerHTML=conTot;
+              otravena();
+            }
+            function inOx(){
+              ox="oxígeno"
+              variab="O2";
+              uso=prompt("¿Que instrumento se usará para administrarlo? -mascarilla, catéter nasal, nebulizador etc.-")
+              cant=prompt("¿Cuanto oxígeno deberá pasar por minuto");
+              tiem=prompt("¿El " + variab + " cuanto tiempo y en que forma se usara? (continuo intermitente etc.)")
+              otrosCon="Oxígeno por " + uso + " a " + cant + " " + tiem + "\n"; 
+              guardar=document.getElementById("Ox2");
+              guardar.innerHTML=otrosCon;
+            }
+            function ingC(){
+              variab="Glicemia cápilar";
+              uso=prompt("¿Cada cuanto tiempo se deberá realizar la " + variab +"?");
+              cond=prompt("Defina que se deberá hacer en caso de hipoglicemia o de hiperglicemia")
+              otrosCon= otrosCon + variab +" " + uso + " " + cond + "\n";
+              guardar=document.getElementById("GlCa");
+              guardar.innerHTML=otrosCon;
+            }
+            function inMon(){
+              var contMon="";
+              let hipoter="";
+              let hiperter="";
+              let tb1="";
+              let tb2="";
+              let variab="Uso de monitor "
+              let uso=prompt("Defina el tipo de monitor a usar(fetal o general)")
+              let cond=prompt("¿Se deberá controlar alteraciones cardiacas?");
+              if(cond=="si"||cond=="SI"||cond=="Si"){
+                contMon="Si hay alteraciones cardiacas, avisar a medico encargado " + ". "
+              }
+              cond=prompt("¿Se deberá controlar alteraciones respiratorias?");
+              if(cond=="si"||cond=="SI"||cond=="Si"){ 
+                contMon=contMon + "Si hay alteraciones respiratorias, avisar a medico encargado ";
+              }
+              cond=prompt("¿Se deberá controlar alteraciones de la temperaturas?");
+              if(cond=="si"||cond=="SI"||cond=="Si"){ 
+                hipoter=prompt("Si el monitor detecta hipotermia ¿Que hacer?");
+                if(hipoter!=""){
+                  tb1=". Si hay hipotermia aplicar "+ hipoter;
+                }
+                hiperter=prompt("Si el monitor detecta hipertermia ¿Que hacer?");
+                if(hiperter!=""){
+                  tb2=". Si hay hipertermia aplicar "+ hiperter;
+                }
+              }
+              otrosCon="Usar monitor " + uso + " " +  contMon + tb1 + " " + tb2;
+              guardar=document.getElementById("Monito");
+              guardar.innerHTML=otrosCon;
+            }
+            function inSonda(){
+              var sondaNG="";
+              var sondaU="";
+              otraV="";
+              variab="";
+              sondaNG=prompt("¿La sonda a usar es nasogástrica?")
+              if(sondaNG=="si"||sondaNG=="SI"||sondaNG=="Si"){
+                uso=prompt("¿La sonda nasogástrica deberá permanecer?(abierta o cerrada)")
+                sols=prompt("¿Se podria pasar alimentos o medicamentos por la sonda?(favor de definir)")
+                otraV="Aplicar sonda nasogástrica, la cual debera permanecer " + uso + " y " + sols;
+              }
+              sondaU=prompt("¿La sonda a usar es urinaria?");
+              if(sondaU=="si"||sondaU=="SI"||sondaU=="Si"){
+                uso=prompt("¿Cuanto tiempo deberá permanecer la sonda urinaria?")
+                variab="Aplicar sonda urinaria " + uso
+              }
+              otrosCon = otraV + ". " + variab
+              guardar=document.getElementById("Sondas");
+              guardar.innerHTML=otrosCon;
+            }
+            function inVent(){
+              var prei="";
+              var pree=""
+              var vol="";
+              var temp="";
+              var hum ="";
+              oxig="";
+              uso=prompt("¿El ventilador a usar es de presión?(VPPNI)");
+              if(uso=="si"||uso=="SI"||uso=="Si"){
+                prei=prompt("Señale la presión positiva inspiratoria");
+                pree=prompt("Señale la presión positiva expiratoria");
+                otrosCon ="Ventilador de presion positiva inspiratoria no invasivo ciclado con una presión inspiratoria de " + prei + "cm de agua y expiratoria de " + pree;
+                }else{
+                uso=prompt("El ventilador a usar es volumétrico");
+                if(uso=="si"||uso=="SI"||uso=="Si"){
+                  prei=prompt("Señale la presión positiva inspiratoria");
+                  pree=prompt("Señale la presión positiva expiratoria");
+                  vol=prompt("Señale el volumen inspiratorio");
+                  temp=prompt("señale la temperatura del aire inspirado");
+                  oxig=prompt("Señale la fracción inspiratoria de oxigeno"),
+                  hum =prompt("Señale la humedad del aire inspirado")
+                  otrosCon= "Ventilador columétrico ciclado con una presión inspiratoria de " + prei + "cm de agua y expiratoria de " + pree + " cm de agua, con un volumen inspiratorio de " + vol + " c.c., con una frección inspiratoria de " + oxig + " L/min , con una humedad de " + hum + "% y a una temperatura de " + temp + " grados C";
+                }  
+              }
+              guardar=document.getElementById("Ventiladores");
+              guardar.innerHTML=otrosCon;
+            }
+          </script>
+        </div>
+        <hr>
+        <div id="Medicina">
+          <input type ="button" id="btnPrescrip" name="Receta" value="Medicamentos" onclick="prescribeMed()"><br>
+          <script>
+            var prescripcion1 ="";
+            var prescripcion2 ="";
+            var prescripcion3 = "";
+            var prescripcion4 = "";
+            function prescribeMed(){
+              var medicamento1 = prompt("¿Cual es el nombre comercial del primer medicamento?");
+              var formula1= prompt("¿Cuales son los componentes del " + medicamento1 + " en su fórmula?");
+              var uso1 =prompt("Como se va usar el " + medicamento1 + " ?");
+              var tiempo1 =prompt("¿Cuanto tiempo deberá usar " + medicamento1 +" ?");
+              if (medicamento1 != ""){
+                prescripcion1 = "&emsp;"+ medicamento1 + "&emsp; (" + formula1 +")\n&emsp;" + uso1 + ", durante " + tiempo1;
+              }else{
+                prescripcion1 ="";
+              }
+              var medicamento2 = prompt("¿Cual es el nombre comercial del segundo medicamento?, ya se indico el " + medicamento1);
+              if(medicamento2 !=""){
+                var formula2= prompt("¿Cuales son los componentes del " + medicamento2 + " en su fórmula?");
+                var uso2 =prompt("¿Como se va usar el " + medicamento2 +" ?");
+                var tiempo2 = prompt("¿ Cuanto tiempo deberá usar " + medicamento2 + " ?");
+                if (medicamento2 != ""){
+                  prescripcion2 = "&emsp;"+medicamento2 + "&emsp; (" + formula2 +")\n&emsp;" + uso2 + ", durante " + tiempo2;
+                }else{
+                  prescripcion2 ="";
+                } 
+              }
+              if (medicamento2!=""){
+                var medicamento3 = prompt("¿Cual es el nombre comercial del tercer medicamento?,ya se indico el " + medicamento1 + " y el " + medicamento2);
+                if(medicamento3!=""){
+                  var formula3= prompt("Cuales son los componentes de " + medicamento3 + " en su fórmula?");
+                  var uso3 =prompt("¿Como se va usar el " + medicamento3 + " ?");
+                  var tiempo3 = prompt("¿ Cuanto tiempo se deberá usar " + medicamento3 + " ?")
+                  if (medicamento3 != ""){
+                    prescripcion3 = "&emsp;"+medicamento3 + "&emsp; (" + formula3 +")\n&emsp;" + uso3 + ", durante " + tiempo3;
+                  }else{
+                    prescripcion3 ="";
+                  }
+                }
+              }
+              if(medicamento3!="" && medicamento2!=""){
+                var medicamento4 = prompt("¿Cual es el nombre comercial del cuarto medicamento,ya se indico el " + medicamento1 + ", el " + medicamento2 + " y el " + medicamento3);
+                if(medicamento4!=""){
+                  var formula4= prompt("¿Cuales son los componentes de " + medicamento4 +" en su fórmula?");
+                  var uso4 =prompt("¿Como se va usar el " + medicamento4 + " ?");
+                  var tiempo4= prompt(" ¿ Cuanto tiempo deberá usar " + medicamento4 + " ?")
+                  if (medicamento4 != ""){
+                    prescripcion4 = "&emsp;"+medicamento4 + "&emsp; (" + formula4 +")\n&emsp;" + uso4 + ", durante " + tiempo4;
+                  }else{
+                    prescripcion4 ="";
+                  }
+                }
+              }
+              prescripciones = prescripcion1 + "\n" + prescripcion2 + "\n" + prescripcion3 + "\n" + prescripcion4;
+              agrega();          
+              function agrega(){
+                var elemento=document.getElementById("prescripcion");
+                elemento.innerHTML= prescripciones;
+              }  
+            }       
+          </script>
+          <textarea name="prescrip" id="prescripcion" cols="95" rows="8"></textarea>
+          <p>Laboratorio</p>
+          <textarea name="Lab" id="laboratorio"cols="95" rows="3" placeholder="Escriba en este espacio los posible estudios de laboratorio y gabinete"></textarea>
+          <textarea name="" id="" cols="95" rows="2" placeholder="Señale los nombres y/o especialidades para interconsulta"></textarea>
+        </div>
+      </main>
+    </nav>
+    <footer>
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>  
+      <div id="SeccImpr">
+      <button onclick="imprimeC()">Imprimir documento</button>
+    </div>
+  </section 
+    </footer>
+  </body>  
+</html>

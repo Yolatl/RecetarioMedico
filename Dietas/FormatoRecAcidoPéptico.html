@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dieta de 1000 Kcal</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Dieta alcálina p/gastritis </div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Dieta alcálina para enfermedades ácido-péptica")
+    </script>
+  </header><br>
+  <p id="fecha">Fecha de prescripción</p><br>
+  <p id="nomp">Nombre</p>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>
+  <main>
+  <main>
+    <p id="indica">Rx</p>
+  </main>
+  <h2><b>
+      <div id="subtitulo">Dieta antipéptidica</div>
+    </b></h2>
+  <h3><b>Alimentos permitidos.</b></h3>
+  <ul>
+    <li>Carne de res pescado o ternera. Cocida asada o al horno Sin grasa Pollo cocido o rostizado sin piel, Jamón
+      cocido u horneado Mariscos al natural.
+    <li>Fruta fresca jugo de frutas naturales que NO‚ sean ácidas Papaya, pera, y manzanas cocidas.</li>
+    <li>Agua natural o de frutas No ácidas.</li>
+    <li>Sopa hecha en casa (No de lata no caldos ni consomés con poca Sal.)</li>
+    <li>Purés de frutas y/o verduras.</li>
+    <li>Huevos al gusto sin aceite, condimentos, tocino ni chile.</li>
+    <li>Sopa de arroz blanco seca, Sopa de pasta sin especias No Jitomate.</li>
+    <li>Leche, quesos suaves (NO FUERTES) y/o requesón.</li>
+    <li>Pan blanco, suave.</li>
+    <li>Gelatinas con poco azúcar.</li>
+    <li>Té de manzanilla, yerba buena, limón, naranjo, etc.</li>
+    <li>Tortillas.</li>
+    <li>Verduras cocidas.</li>
+  </ul>
+  <br>
+  <h3><b>Alimentos Prohibidos</b></h3><br><br>
+  <hr>
+  Chile, especias, ajo, cebolla, jitomate, mayonesa, mostaza, catsup, vinagre, refrescos(gaseosas), chocolate café, solo
+  o con leche, café instantáneo, té negro, tés de canela, alcohol, pasteles, pan de dulce, tamales, atole, fruta ácida
+  (naranja limón mandarina toronja fresa guayaba), plátano, jugo de carne, consomé de cualquier tipo, sopas de pasta
+  aguadas, azúcar, salsas dulces, antojos, frituras enlatados, embutidos, encurtidos, Fritangas, carne de puerco,
+  Tabaco.<br><br>
+  Medidas Generales:<br><br>
+  <ul>
+    <li>Comer sentado y hacer sobremesa.</li>
+    <li>Comer a horas fijas, masticando bien y despacio.</li>
+    <li>Tomar líquidos a tragos pequeños.</li>
+    <li>No acostarse al terminar las comidas esperar dos horas.</li>
+    <li>No agacharse doblando la cintura.</li>
+    <li>No levantar objetos pesados</li>
+    <li>No tomar alimentos muy calientes ni muy fríos.</li>
+    <li>Levantar la cabecera de la cama 20 cm</li>
+    <li>No tomar líquidos abundantes durante las comidas.</li>
+    <li>De preferencia cenar alimentos de origen animal.</li>
+    <li>No usar ropa apretada en el abdomen.</li>
+    <li>No hacer esfuerzos con los músculos abdominales.</li>
+    <li>No hacer comidas abundantes.</li>
+    <li>Cenar siempre, (no dejar periodos de ayuno prolongado).</li>
+  </ul>
+  </p><br>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+     <div id="SeccImpr">
+        <a name="Imp">
+        <button type="button" onclick="imprimeB()" id="btnImpresion">Imprimir documento</button>
+        </a>
+    </div>
+  </footer><br><br>
+</body>
+
+</html>

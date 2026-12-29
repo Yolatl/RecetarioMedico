@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valoración de estado físico general</title>
+    <link rel="stylesheet" href="CSS/estiloEN2.css">
+    <script src="./JS/Funciones2.js"></script>
+</head>
+
+<body onload=iniciar(10)>
+    <header>
+    <form action="datosmedico">
+      <div Type="Text" id="Describe" value="Dieta de 800 Kc">Calculo de edo. Nutricional</div>
+      <div id="SeccImp">
+        <a href="#Imp">*Mandar a impresión</a>
+    </div>  
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+    </form>
+    </header><br>
+    <p id="fecha">Fecha de prescripción</p>
+    <p id="nomp">Nombre</p>
+    
+  <main>
+    <p id="indica">Rx</p>
+  </main>
+   
+    <div id="fecha">Fecha</div>
+    <div id="nomp">Nombre</div>
+    <div id="DatosN1">
+        <h2>Valoración de estado nutricional</h2>
+        <div id="Inst1">Favor de introducir los siguientes datos, para hacer los cálculos correspondientes</div>
+        <div id="DGral">
+            <div id="Edad">Edad</div>
+            <div id="estatura">Estatura&nbsp;<input type="number" id="estat" name="Dgral" max="3" min=".5">&nbsp;metros
+            </div>
+            <div id="volumen">Peso&nbsp;<input type="number" id="peso" name="Dgral" min="1" max="400">&nbsp;Kg.</div>
+            <br>
+        </div>
+        <div id="varios">
+            <form name="generos">
+                <div id="SexM">Marque el sexo del paciente</div>
+                <select>
+                    <input type="radio" id="Masculino" name="genS" value="M">
+                    <label for="Masculino">Masculino</label>
+                    <input type="radio" id="Femenino" name="genS" value="F">
+                    <label for="Femenino">Femenino</label>
+                </select>
+                <div id="continua1"><button type="button" id="btCont2" onclick="Continua2()">Continua</button></div>
+            </form>
+        </div>
+    </div>
+    <div id="Medidas">
+        <div id="esquemasPlic">
+            <img src="esquemas/PuntosPlicom.png" width="200" height="277" id="pp1">
+        </div>
+        <div id="valoresPlic">
+            <p id="señal1">Tomar las siguientes medidas, de los pliegues y el diámetro abdominal, señalados</p><br>
+            Pectoral&nbsp;<input type="number" id="Pectoral" name="Plicometria">&nbsp;mm.&nbsp;&nbsp;
+            Abdominal&nbsp;<input type="number" id="Abdominal" name="Plicometria">&nbsp;mm.&nbsp;&nbsp;
+            Cresta Ilíaca&nbsp;<input type="number" id="CrestIl" name="Plicometria">&nbsp;mm.<br>
+            Muslo&nbsp;<input type="number" id="Muslo" name="Plicometria">&nbsp;mm.&nbsp;&nbsp;&nbsp;&nbsp;
+            Tríceps&nbsp;<input type="number" id="Triceps" name="Plicometria">&nbsp;mm.<br>
+            Périmétro de la cintura abdominal<input type="number" id="Cintura" name="Plicometria">&nbsp;cm.<br>
+            <div id="continua2">
+                <input type="button" id="SigueRe" name="boton" value="Continua" onclick="calculaPG()">
+            </div>
+        </div>
+    </div>
+    <div id="Resultados">
+        <div id="pg">Valor de pg</div>
+        <div id="imc">Valor de MCG</div>
+        <div id="MCG">Valor de peso corporal graso</div>
+        <div id="Dc">Valor de densidad corporal</div>
+        <div id="Siri">Valor de grasa corporal según Siri</div>
+        <div id="IMCo">Indice de masa corporal</div>
+        <div id="CalCalor">Necesidades calóricas calculadas</div>
+        <div id="SupCor">Superficie corporal calculada</div>
+        <div id="Dx">Diagnóstico</div><br>
+        <div id="Ancla1"><a href="#secc1">Mandar a impresión</a></div>
+    </div><br><br><br><br><br><br><br>
+    <div id="firma ">
+        Firma..........................
+    </div>
+    <div id="Final2">
+        <a href="#Sección2">Volver al inicio</a><br>
+        
+        <button type="button" id="buttonImp" onclick="imprimeDoc()">-Imprimir informe-</button>
+        <a name="secc1"></a>
+    </div>
+
+</body>
+
+</html>

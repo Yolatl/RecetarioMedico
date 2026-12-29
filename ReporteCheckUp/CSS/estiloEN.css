@@ -1,0 +1,260 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  width: 100%x;
+  height: auto;
+  font: 16px;
+  text-align: center;
+}
+header {
+  text-align: center;
+  width: 96%;
+  height: 1%;
+  padding: 1% 0.2%;
+}
+header h1 {
+  font: bold 1.8em Arial, sans-serif;
+  color: rgb(40, 24, 304, 204);
+  box-shadow: rgb(150, 150, 150, 150) 5px 5px 5px 5px;
+}
+#nomMed {
+  width: 100%;
+  font: bold 1em Arial, sans-serif;
+  text-align: center;
+}
+#fecha{
+  margin-left: 40%;  
+}
+#nomp{
+  text-align: left;
+}
+#Grales {
+  width: 100%;
+  background-color: #9fbbd8;
+  height: 2%;
+  text-align: center;
+}
+#Grales btnCE{
+  width: 10%;
+  font: bold .6em;
+}
+#LosSignos{
+  width: 100%;
+}
+#LosSignos input{
+  width: 40px;
+}
+#CalcEd{
+  width: 100%;
+}
+#CalcEd FechN{
+  width: 90px;
+}
+#Inst1 {
+  font-size: 1.6em;
+}
+#Gral{
+  width: 100%;
+  margin-left: 1%;
+  border: 1px solid #000;
+}
+#Edad {
+  width: 220px;
+  float: left;
+}
+#estatura {
+  width: 90x;
+  float: left;
+  padding-left: 15px;
+}
+#Peso {
+  width: 90px;
+  float: left;
+}
+#varios {
+  width: 53%;
+  flex: 15%;
+  border: solid 1px #000;
+  padding-right: 20px;
+  align-items: center;
+  height: 25px;
+  margin-left: 23%;
+  background-color: aqua;
+  font-size: 1.3em;
+}
+#varios select {
+  text-align: center;
+}
+#actividad {
+  flex: 55%;
+  background-color: rgb(190, 236, 159);
+  border: solid 1px #000;
+  padding-left: 20px;
+  margin-left: 15px;
+  align-items: center;
+  height: 25px;
+}
+#opciones {
+  width: 90%;
+  margin-left: 7%;
+}
+#opciones .eNut {
+  width: 700px;
+  padding: auto;
+  margin-top: 1%;
+}
+#txtComp {
+  width: 90%;
+  margin-left: 6px;
+  background-color: aquamarine;
+  font-size: 1.2em;
+  margin-top: 0.5%;
+}
+#Medidas {
+  width: 100%;
+  margin-top: 0.5%;
+  background-color: burlywood;
+  text-align: center;
+}
+#esquemasPlic {
+  width: 15%;
+  float: left;
+  margin-top: 1%;
+}
+#valoresPlic {
+  width: 60%;
+  margin-top: 2.5%;
+  float: right;
+  font-size: 1.5em;
+  margin-left: 15%;
+}
+#valoresPlic p {
+  font-size: 1.5em;
+}
+#valoresPlic input {
+  width: 70px;
+}
+#valoresPlic > #Continua {
+  width: 30%;
+  background-color: red;
+  margin-top: 6%;
+  font-size: 1.5em;
+}
+#Resultados {
+  width: 45%;
+  float: right;
+  margin-top: 1%;
+  margin-right: 5%;
+
+  border: 1px solid #000;
+}
+#pg {
+  visibility: hidden;
+}
+#imc {
+  visibility: hidden;
+}
+#MCG {
+  visibility: hidden;
+}
+#mca {
+  visibility: hidden;
+}
+#Dc {
+  visibility: hidden;
+}
+#Siri {
+  visibility: hidden;
+}
+#Bronzel {
+  visibility: hidden;
+}
+#USAn {
+  visibility: hidden;
+}
+#InMaC {
+  visibility: hidden;
+}
+#CalCalor {
+  visibility: hidden;
+}
+#SupCor {
+  visibility: hidden;
+}
+#Dx {
+  visibility: hidden;
+}
+#continua1 {
+  margin-top: 45%;
+  margin-left: 30%;
+  visibility: hidden;
+}
+#valorDeCruce {
+  width: 80%;
+  border: 1px solid #000;
+  text-align: center;
+  margin-top: 25%;
+}
+#cruzaInf {
+  width: 100%;
+  margin-top: 2%;
+  margin-left: 2%;
+}
+#CruceDeInf {
+  width: 20%;
+  float: left;
+}
+#Tablas {
+  width: 30%;
+  float: right;
+  margin-right: 20%;
+}
+#Concluye {
+  width: 100%;
+  margin-top: 1%;
+}
+#TablaDeVal {
+  margin-top: 3%;
+  float: left;
+  margin: 0;
+}
+#Concluye2 {
+  margin-top: 5%;
+  margin-left: 4%;
+}
+#continua2 {
+  margin-top: 48%;
+}
+#Regresa {
+  margin-top: 56%;
+  margin-left: 10%;
+  font-size: 2em;
+}
+
+@media (max-width: 1367px) {
+  #Medidas {
+    margin-top: 0.5%;
+  }
+  #esquemaPlic {
+    margin-top: 0.5%;
+  }
+  #pp1 {
+    width: 249px;
+    height: 350px;
+  }
+  #valoresPlic {
+    font-size: 1.2em;
+    margin-top: 1%;
+  }
+  #valoresPlic p {
+    font-size: 1.2em;
+  }
+  #valoresPlic input {
+    width: 70px;
+  }
+  #Resultados {
+    margin-top: 0%;
+  }
+}

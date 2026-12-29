@@ -1,0 +1,51 @@
+*{
+    width: 100%;
+    font-size: 16px;
+}
+body{
+    text-align: center;
+    background: color #557192;;
+}
+#Generales{
+    width: 80%;
+    font-size: 1.5em;
+    margin-left: 15%;
+    border: 2px solid #000;
+}
+#lblNombre{
+    width: 80%;
+}
+#lblApellidos{
+    width: 28%;
+}
+#lblDx{
+    width: 28%;
+}
+#cajaformulario{
+    width: 80%;
+    height: 15%;
+    margin-left: 15%;
+    background-color: rgb(136, 131, 207);
+    color: antiquewhite;
+}
+#formulario{
+    width: 75%;
+    height: 12%;
+}
+#btnIndica{
+    width: 17%;
+    background-color: cornflowerblue;
+    color: beige;
+}
+#SigVit{
+    width: 90%;
+}
+
+#SigVit input{
+    width: 5%;
+}
+#btnGuarda{
+    width: 17%;
+    background-color: cornflowerblue;
+    color: beige;
+}

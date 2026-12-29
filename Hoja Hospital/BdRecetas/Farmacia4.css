@@ -1,0 +1,47 @@
+* {
+  font-size: 16px;
+}
+body {
+  width: 100%;
+  margin-left: 20px;
+  background-color: cornflowerblue;
+}
+#titulo {
+  text-align: center;
+  font-size: 2em;
+  margin-left: 5%;
+}
+#datos{
+  width: 45%;
+  overflow-x: auto;
+  height: 70%;
+background-color: rgb(133, 171, 240);
+
+  
+}
+#cajadatos {
+  width: 43%;
+  overflow-x: auto;
+  height: 455px;
+  overflow-y: auto;
+  float: left;
+  margin-left: 20px;
+  padding: 20px;
+  border: 1px solid #999999;
+  background-color: aliceblue;
+}
+#clave,
+#texto {
+  width: 200px;
+}
+#cajadatos > div {
+  padding: 5px;
+  border-bottom: 1px solid #999999;
+}
+#cajaPresc {
+  width: 45%;
+  height: 30%;
+  overflow-y: auto;
+  float: left;
+  padding: 30px;
+} 

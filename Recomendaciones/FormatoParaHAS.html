@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reccomendación para problemas respiratorios</title>
+  <link rel="stylesheet" href="../css/estiloRecetaB.css">
+  <script src="../JS/Funciones.js"></script>
+</head>
+
+<body onload="iniciar(1)">
+  <header>
+    <form action="datosmedico">
+      <div id="Describe">Recomendaciones de manejo de paciente hipertenso arterial sistémica</div>
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr>
+          <hr>
+          <hr>
+        </div>
+      </div>
+    </form>
+     <script>
+      localStorage.setItem("Dieta","Recomendaciones de manejo de paciente hipertenso")
+    </script>
+  </header> <br>
+  <p id="fecha">Fecha de prescripción</p>
+  <p id="nomp">Nombre</p>
+   <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>  
+  <div id="Texto2"><br><br><br><br>
+    Primero definir cuando hay hipertensión, la cual e define como cifras sistólicas mayores de 145 mm de Hg y/o diastólicas mayores de 90 mm de Hg, ya que la TA se modifica frecuentemente por lo tanto la normalidad se manejará en rangos, la cifra sistólica pordria decir se mueve entre 95 y 145 mmde Hg y la diastólica en rangos de 55 a 85 mm de Hg<br><br>
+    Debe evitar la ingestión de sal (cloruro de sodio) como es el caso delos embutidos, los quesos, las fituras comerciales, el chamoy, algunas semillas usadas como botanas<br><br>
+    Debe contar con un baumanometro digital idealmente para el brazo, con el cual deberá tomar la presión arterial por lo menos tres veces al día, llevando un registro de las cifras registradas, ya que frecuentemente las crisis cursa asintomáticas, pudiendo por lo mismo presentarse las complicaciones secundarias<br><br>
+    En caso de registros muy altos o presentar molestias secundarias a la elevación como es la cefales, precordialgia o taquicardia idealmente la recomendación es comunicarse al médico tratante, recordar que es preferible la disminución progresiva de  las cifras que hacerlo energicámente<br><br>
+    Evitar el uso de nifedipino o captopril, como alternativ inmediata y en su lugar se podria recurrir a algún nitrato como la nitrglicerina de 5 mg o el isisorbide de 5 mg, manteniendoseen reposo hasta lograr una mejoria (por lo menos una hora)<br><br>
+    En caso de sobrepeso, es recomendable buscar la reducción a cifras consideradas normales, no debe suspender la actividad física, por lo cual se recomienda un minimo de 20 minutos diarios de ejercicio, el cual debe ser recreativo<br><br>
+    </p><br><br><br><br><br>
+  </div>
+  <footer>
+    <div id="Final">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p><br>
+      </div>
+      <div id="Hosp">
+        <img src="../Imagenes/EscudoMed.png" width="100" height="103">
+      </div>
+    </div>
+    <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeB()"id="btnImpresion">Imprimir documento</button>
+      </a>
+    </div>
+  </footer><br><br>
+</body>
+
+</html>

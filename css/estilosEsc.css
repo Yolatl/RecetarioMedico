@@ -1,0 +1,88 @@
+*{ 
+    Padding:0;
+}
+body{
+    margin-left: 2%;
+    padding: 0;
+}
+#titulo2{
+  margin-left: 45%;
+}
+#grales{
+  width: 100%;
+  border-top: 5px;
+  background-color: rgb(89, 177, 177);
+}
+#escudo{
+  float: left;
+}
+#Texto{
+  width: 80%;
+  float: left;
+}
+#nomMed{
+  font-size: 1.5em;
+  text-align: center;
+  margin-top: 2%;
+}
+#datosMed{
+  text-align: center;
+}
+#especialidad{
+  text-align: center;
+}
+#escuela{
+ text-align: center;
+}
+#fecha{
+  font: bold .8em ArialNarrow,Franklin Gothic Book;
+  margin-left: 50%;
+}
+#nomp{
+  margin-left: 6%;
+}
+#dGral{
+  margin-top: 1%;
+  margin-left: 3%;
+  font: bold 1.3em;
+}
+#Estilos{
+  margin-top: 2%;
+}
+#antFam{
+  margin-left: 1%;
+}
+#localizacion{
+  width: 95%;
+  margin-top: 30%;
+  background-color: rgb(217, 245, 245);
+  margin-left: 7%;
+}
+#domicilio1{
+  font: bold .75em Franklin Gothic Book;
+  float: left;
+}
+#telefonoD{
+  font: bold .75em Franklin Gothic Book;
+  float:right;
+}
+#colonia{
+  font: bold .75em Franklin Gothic Book;
+  float: left;
+}
+#telefonoC{
+  font: bold .75em Franklin Gothic Book;
+  float: right;
+}
+#correoE{
+  font: bold .75em Franklin Gothic Book;
+  float:left;
+}
+#ciudad{
+  font: bold .75em Franklin Gothic Book;
+  float: left;
+}
+#otros{
+  font: bold 1.2em Lucida Handwriting Script ITC,Brutalism,Helvetica;
+  margin-left: 20px;
+}

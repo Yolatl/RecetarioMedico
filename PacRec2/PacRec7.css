@@ -1,0 +1,113 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-size: 16px;
+  background-color: rgb(125, 164, 238);
+}
+#titulo{
+  width: 100%;
+  font-size: 2em;
+  text-align: center;
+}
+#datos{
+  width: 100%;
+  margin-top: 10px;
+  margin-left: 10px;
+}
+#cajaformulario{
+  width: 98%;
+  height: 22%;
+  display: flex;
+   background-color: rgb(224, 224, 243);
+   color: black;
+   margin-left:3px;
+}
+#formulario{
+  width: 66%;
+  height: 10%;
+  float: left;
+  text-align: center;
+  font-size: 145%;
+  border: 1px solid #7464d1;
+  margin-left: 2%;
+}
+#formulario input{
+  font-size: 80%;
+}
+#texto{
+  width: 20%;
+}
+#apellidos{
+  width: 40%;
+  margin-left: 15px;
+}
+#lblfechNac{
+  visibility: hidden;
+}
+#fechNac{
+  margin-right: 15px;
+}
+#lblSex{
+  visibility:hidden;
+}
+#lblLocaliza{
+  visibility: hidden;
+}
+#Localiza{
+ width: 20%;
+}
+#lblDx1{
+  visibility: hidden;
+}
+#Dx1{
+  width: 80%;
+}
+#lblContinua{
+  visibility: hidden;
+}
+#Continuación{
+  width: 100%;
+  text-align: center;
+  font-size: 2em;
+}
+#dvContinua button{
+  width: 30%;
+  font-size: 1.14em;
+}
+#decisiones{
+  width: 10%;
+  float: left;
+  text-align: center;
+  border: 1px solid #000;
+  visibility: hidden;
+}
+#OtroTrat button{
+  width: 80%;
+  background-color: cornflowerblue;
+}
+#cajadatos{
+  width: 100%;
+}
+#cajadatos > div {
+  padding: 5px;
+  border-bottom: 1px solid #999999;
+}
+#OtroTrat{
+  border: 1px solid #999999;
+}
+#OtroTrat botton{
+  width: 95%;
+  text-align: center;
+  margin-left: 20%;
+}
+#Resultados{
+  width: 92%;
+  padding: 3%;
+  border: 2px solid #978ec9;
+}
+#Termina{
+  margin-left: 1%;
+
+}

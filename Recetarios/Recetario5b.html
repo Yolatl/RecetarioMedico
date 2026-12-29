@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receta médica</title>
+  <link rel ="stylesheet" href="../css/estiloRecetaBB.css">
+  <script src="../JS/Funciones.js"></script>
+</head> 
+<body onload="iniciar(5)">
+  <header>
+    <form action="datosmedico">
+      <div id="grales">
+        <div id="titulo">
+          <section id="cajacanvas">
+            <canvas id="canvas" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="Texto">
+          <p id="nomMed"></p>
+          <p id="datosMed"></p>
+          <p id="especialidad"></p>
+          <p id="escuela"></p>
+          <hr><hr><hr>
+        </div>
+      </div>
+    </form>
+  </header><br>
+  <div id="SeccImp">
+    <a href="#Imp">*Mandar a impresión</a>
+  </div>
+  <div id="fecha">Fecha de prescripción</div>
+  <div id="nomp">Nombre</div>
+  <p id="fechNacP"></p>
+  <p id="sigVit"></p>
+  <p id="Diag"></p>
+  <p id="indica">Rx</p>
+  <p ><textarea rows="14" cols="86" id="prescripcion" placeholder="Escriba sus indicaciones con la computadora aqui, o si desea escribir manuscritas las indicaciones, simplemente oprima la tecla space, dentro del recuadro"></textarea></p>
+  <footer>
+    <div id="Final1">
+      <div id="localizacion">
+        <hr>
+        <p id="domicilio1"></p><br>
+        <p id="telefonoD"></p>
+      </div>
+      <div="Hosp1">
+        <img src="../Imagenes/EscudoMed.png"width="80"height="80">
+      </div> 
+    </div>  
+  </footer>
+  <br><br><br>
+  <div id="cont2"><a href="#continua">Continue otras indicaciones más abajo, ¡ANTES DE IMPRIMIR!</a></div>
+  <header>
+    <form action="datosmedicoB">
+      <div id="gralesB">
+        <div id="tituloB">
+          <section id="cajacanvasB">
+            <canvas id="canvasB" width="160" height="160"></canvas>
+          </section>
+        </div>
+        <div id="TextoB">
+          <p id="nomMed2"></p>
+          <p id="datosMed2"></p>
+          <p id="especialidad2"></p>
+          <p id="escuela2"></p>
+          <hr><hr><hr>
+        </div>
+      </div>
+    </form>
+  </header><br>
+  <div id="fecha2">Fecha de prescripción</div>
+  <div id="nomp2">Nombre</div>
+  <p id="fechNacPB"></p>
+  <p id="sigVitB"></p>
+  <p id="DiagB"></p>
+  <p id="indicaB">Rx</p>
+  <p ><textarea rows="16" cols="86" id="prescripcion2" placeholder="Escriba las indicaciones complementarias con la computadora aquí"></textarea></p>
+  <footer>
+    <div id="Final">
+      <div id="localizacionB">
+        <hr>
+        <p id="domicilio12"></p><br>
+        <p id="telefonoD2"></p>
+      </div>
+      <div="Hosp">
+        <img src="../Imagenes/EscudoMed.png"width="80"height="80">
+      </div> 
+    </div>  
+  </footer>
+  <a name="continua"></a>
+  <section>
+    <div id="SeccImpr">
+      <a name="Imp">
+        <button type="button" onclick="imprimeD()">Imprimir documento</button>
+      </a>
+    </div>
+  </section>
+</body>
+</html>

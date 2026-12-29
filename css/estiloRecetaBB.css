@@ -1,0 +1,260 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+body {
+  width: 1100px;
+  font-size: 16px;
+  margin-left: 2%;
+  margin-top: 1%;
+}
+#grales{
+  width: 100%;
+}
+#titulo {
+  width: 100%;
+}
+#titulo2{
+  width: 100%;
+  font: bold 1.3em #000;
+  text-align: center;
+}
+#cajacanvas {
+  width: 13%;
+  height: 14%;
+  margin-top: 0px;
+  float: left;
+}
+#escudo{
+  width: .5%;
+  float: left;
+}
+#Texto {
+  width: 80%;
+  float: left;
+  padding: 10px;
+  text-align: center;
+}
+#nomMed {
+  font: bold 2em Edwardian Script ITC, Brutalism;
+  text-align: center;
+}
+#especialidad {
+  width: 100%;
+  font: bold .8em ArialNarrow, Franklin Gothic Book;
+  text-align: center;
+}
+#titulo2{
+  margin-left: 40%;
+  font: .6em italic;
+}
+#Texto2{
+  width: 100%;
+  font: bold .8em ArialNarrow, Franklin Gothic Book;
+  text-align: left;
+  margin-left: 5%;
+}
+#escuela {
+  width: 100%;
+  font: bold .8em ArialNarrow, Franklin Gothic Book;
+  text-align: center;
+}
+#asunto{
+  margin-left: 30%;
+}
+#fecha {
+  font: bold 1em ArialNarrow, Franklin Gothic Book;
+  margin-top:7%;
+  margin-left: 45%;
+}
+#nomp {
+  width: 100%;
+  margin-left: 2%;
+  margin-top: 1%;
+  font-size: 1.2em;
+}
+#fechNacP {
+  width: 90%;
+  margin-left: 25%;
+}
+#sigVit{
+  margin-left: 20%;
+}
+#Diag {
+  margin-left: 32%;
+}
+#subtitulo{
+  width: 100%;
+  margin-left: 44%;
+}
+#indica {
+  font: bold 2.4em Edwardian Script ITC, Brutalism, Helvetica;
+  margin-left: .25%;
+  margin-top:3%;
+}
+#pDx {
+  margin-left: 50%;
+  font: bold 1em Lucida Handwriting Script ITC, Brutalism, Helvetica;
+  font-style: italic;
+}
+#solicita{
+  margin-left: 10%;
+}
+#presc1 {
+  width: 90%;
+  font: bold 1.2em Lucida Handwriting Script ITC, Brutalism, Helvetica;
+  margin-left: 8.5%;
+  text-align: center;
+}
+#sigVita{
+  width: 100%;   
+}
+#sigVita input{
+width: 70px;
+}
+footer {
+  width: 100%;
+  height: 25%;
+}
+#salud {
+  margin-left: 15%;
+  font: bold 1em;
+}
+#salud input {
+  padding: 45%;
+  margin-left: 5%;
+}
+#localizacion {
+  width: 100%;
+  margin-top: 10px;
+  margin-left: 5%;
+}
+#Final1{
+  width: 100%;
+}
+#domicilio1 {
+  width: 85%;
+  font: bold .75em Franklin Gothic Book;
+  text-align: center;
+  float: left;
+}
+#telefonoD {
+  font: bold .75em Franklin Gothic Book;
+  text-align: center;
+}
+#Hosp1{
+  width:10%;
+  float: left;
+}
+#otros {
+  font: bold 1.3em Lucida Handwriting Script ITC, Brutalism;
+  margin-left: 20px;
+}
+#cont2{
+  font-size: 2em;
+  text-align: center;
+  margin-top: 9%;
+}
+#gralesB{
+  width: 100%;
+  margin-top: 1%;
+}
+#tituloB {
+  width: 12%;
+  float: left;
+}
+#TextoB{
+  width: 83%;
+  float: right;
+}
+#cajacanvasB {
+  width: 13%;
+  height: 14%;
+  margin-top: 0px;
+  float: left;
+}
+#escudoB{
+  width: .5%;
+  float: left;
+}
+#nomMed2 {
+  font: bold 3em Edwardian Script ITC, Brutalism;
+  text-align: center;
+}
+#especialidad2 {
+  width: 100%;
+  font: bold .8em ArialNarrow, Franklin Gothic Book;
+  text-align: center;
+}
+#escuela2 {
+  width: 100%;
+  font: bold .8em ArialNarrow, Franklin Gothic Book;
+  text-align: center;
+}
+#nomp2 {
+  width: 100%;
+  margin-left: 2%;
+  margin-top: 1%;
+  font-size: 1.2em;
+}
+#indicaB {
+  font: bold 2.4em Edwardian Script ITC, Brutalism, Helvetica;
+  margin-left: .25%;
+  margin-top:3%;
+}
+#presc2 {
+  width: 90%;
+  font: bold 1.3em Lucida Handwriting Script ITC, Brutalism, Helvetica;
+  margin-left: 8.5%;
+  text-align: center;
+}
+#final{
+  width: 100%;
+}
+#localizacionB {
+  width: 85%;
+  margin-top: 10px;
+  margin-left: 5%;
+  float: left;
+}
+#domicilio1B {
+  font: bold .75em Franklin Gothic Book;
+  text-align: center;
+}
+#Hosp{
+  width: 10%;
+  float: left;
+}
+#telefonoD2 {
+  font: bold .75em Franklin Gothic Book;
+  text-align: center;
+}
+#fecha2{
+  font: bold 1em ArialNarrow, Franklin Gothic Book;
+  margin-top: 2%;
+  margin-left: 45%;
+}
+#SeccImpr{
+  font: bold 2em Franklin Gothic Book;
+  text-align: center;
+}
+#SeccImpr button{
+  background-color: crimson;
+  font-size: 1.5em;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Formato de captura de datos de certificados para escolares</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <link rel ="stylesheet" href="../css/estilosRQ.css">
+    <script src="../JS/Funciones.js"></script>
+  </head>
+  <body onload="iniciar(7)">
+  <header>
+		<div id="Describe">
+			<div id="Texto">
+				<a href="../Imagenes/SistemasYSalud.png"><img src="../Imagenes/SistemasYSalud.png" width="100" height="115"></a>
+			</div>
+			<div id="titulo">
+				
+			</div>
+		</div><br>
+	</header>
+	<script>
+      localStorage.setItem("Dieta","Hoja de reporte escolar, de salud")
+    </script>
+	<main>
+	<main>
+		<div id="Grales">
+			<form id="miFormulario">
+				<div id="fechDoc"></div>
+			</form>
+		|	<div id="SeccImp">
+        		<a href="#Imp">*Mandar a impresión</a>
+    		</div><br>
+		</div>
+	</main>
+  	<div id="nomp">Nombre</div>
+	<div id="fechNacP">F.de nacimiento</div>
+  	<main>
+    <div id="dGral">1.- Datos generales</div>	
+    <div id="Estilos">
+      <h4>
+        Nombre de la escuela <input type="text" name ="nomEsc" size="55" />&nbsp; 
+        Domicilio <input type="text" name="domEsc" size="45" /></br>
+        Alcaldía <input type="text" name="delEsc" size="35" />&nbsp;&nbsp;&nbsp;
+		Teléfono: <label id="telEsc">...</label>&nbsp;&nbsp;
+        Turno <input type="text" name="turnEsc" size="10" />&nbsp;&nbsp;
+        Grado <input type="text" name="gradEsc" size="6" />&nbsp;&nbsp;
+        NivelEsc <input type="text" name="nivEsc" size="6" /><br>
+
+        Unidad m&eacute;dica de atenci&oacute;n del estudiante <input type="text" name="uMedEst" size="15" />&emsp;&emsp;&nbsp;&nbsp;
+        Nombre del padre o tutor <input type="text" name="padEst" size="35" /><br>
+        Domicilio familiar <input type="text" name="domPadEst" size="35" />&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+        Tel&eacute;fono del familiar <input type ="text" name="telFamEst"  size = "11"/>
+      </h4>
+    </div>
+    <h3><b>2.-Antecedentes hereditarios y familiares</b></h3>
+      <div id="familia">
+									<table>
+										<tr>
+											<th>Patologías</th>
+											<th>Patologías</th>
+											<th>Patologías</th>
+											<th>Patologías</th>
+											<th>Patologías</th>
+										</tr>
+										<tr>
+											<td>
+												<input type="checkbox" name="antfam" id="tuberculosis" value="tuberculosis">01 Tuberculosis
+											</td>
+											<td>
+												<input name="antfam" id="cardiopatías" type="checkbox" value="cardiopatias">02 Cardiopatías
+											</td>
+											<td>
+												<input name="antfam" id="HAsFam" type="checkbox"
+													value="hipertensión arterial">03 Hipertensión arterial
+											</td>
+											<td>
+												<input name="antfam" id="enfermedadesConv" type="checkbox"
+													value="enfermedades convulsivas">04 Epilepsia
+											</td>
+											<td><input name="antfam" id="enfermedadesMs" type="checkbox"
+													value="enfermedades mentales">05
+												Enfermedades mentales y/o neurológicas
+											</td>
+										</tr>
+										<tr>
+												<td>
+													<input name="antfam" id="diabetesM" type="checkbox" value="diabetes mellitus">06
+													Diabetes
+												</td>
+												<td>
+													<input name="antfam" id="sifilis" type="checkbox" value="sifilis">07 Sifilis
+												</td>
+												<td>
+													<input name="antfam" id="hemofilia" type="checkbox" value="trastorno hemorragiparos">08
+													Hemofilia
+												</td>
+												<td>
+													<input name="antfam" id="alcFam" type="checkbox" value="alcoholismo"> 09 Alcoholismo
+												</td>
+												<td>
+													<input name="antfam" id="obesidad" type="checkbox" value="obesidad"> 10 Obesidad
+												</td>
+										</tr>
+										<tr>
+												<td>
+													<input name="antfam" id="hepatitisV" type="checkbox" value="hepatitis viral">11
+													Hepatitis
+												</td>
+												<td>
+													<input name="antfam" id="toxicomanias" type="checkbox" value="toxicomanias">12 Toxicomanias
+												</td>
+												<td>
+													<input name="antfam" id="oncológicos" type="checkbox" value="ocológicos">13 Oncológicos
+												</td>
+												<td>
+													<input name="antfam" id="reumáticos" type="checkbox" value="enfermedades reumáticas">14
+													Reumáticos
+												</td>
+												<td>
+													<input name="antfam" id="trastornosGs" type="checkbox"
+														value="trastornos genéticos y/o hereditarios">15 Trastornos genéticos y hereditarios
+												</td>
+										</tr>
+								</table>
+							</div>
+						</h5>
+						<button type="button" id="btnAntFam" onclick="antefam()">Completar análisis de antecedentes	familiares</button><br>
+						<textarea name="antecedentes" id="antecedentes" rows="6" cols="140"
+							placeholder="Resumen de antecedentes de interes"></textarea>
+					</div>
+					<div id="AntecedentesPP">
+						<section id="antPP">
+							<form name="antPP" method="get" action="procesar:php">
+								<h3><b>3.- Antecedentes personales no patológico y patológicos
+									</b></h3>
+								<h5>Favor de palomear las siguientes posibilidades, si usted sufre o ha sufrido alguno de los siguientes problemas
+									<table>
+										<tr>
+											<th>Patologías</th>
+											<th>Patologías</th>
+											<th>Patologías</th>
+											<th>Patologías</th>
+										</tr>
+										<hr>
+										<tr>
+												<td><input name="antpat" id="alePer" type="checkbox" onclick="alergia('alergia')">01 Alergias
+												</td>
+												<td><input name="antpat" id="cariDPer" type="checkbox" onclick="caries()">02 Caries dentales
+												</td>
+												<td><input name="antpat" id="amiPer" type="checkbox" onclick="amigdalas()">03 Amigdalitis de
+													repetición</td>
+												<td><input name="antpat" id="respOPer" type="checkbox" onclick="respOr('respiración oral')">04
+													Respiración oral</td>
+										</tr>
+										<tr>
+												<td><input name="antpat" id="tosPerPer" type="checkbox" onclick="tosC('tos crónica')">05 Tos
+													persistente</td>
+												<td><input name="antpat" id="asmPer" type="checkbox" onclick="respOr('asma')">06 Asma</td>
+												<td><input name="antpat" id="tbPer" type="checkbox" onclick="tubPers('tuberculosis')">07
+													Tuberculosis</td>
+												<td><input name="antpat" id="cardPer" type="checkbox" onclick="respOr('cardiopatìa')"> 08
+													Cardiopatías</td>
+										</tr>
+										<tr>
+												<td><input name="antpat" id="diarPer" type="checkbox"
+														onclick="diarreas('Diarreas frecuentes','evacuaciones')">09
+													Diarreas frecuentes</td>
+												<td><input name="antpat" id="paraIPer" type="checkbox" onclick="parasitosI()">10 Parasitosis
+													intestinal</td>
+												<td><input name="antpat" id="hepPer" type="checkbox" onclick="hepatitis('hepatitis')">11
+													Hepatitis</td>
+												<td><input name="antpat" id="convPer" type="checkbox" onclick="convulsiones()" > 12
+													Convulsiones
+												</td>
+										</tr>
+										<tr>
+												<td><input name="antpat" id="menPer" type="checkbox" onclick="hepatitis('meningitis')">13
+													Meningitis</td>
+												<td><input name="antpat" id="trauPer" type="checkbox" onclick="hepatitis('traumatismo')">14
+													Traumatismos
+													severos</td>
+												<td><input name="antpat" id="mutPer" type="checkbox" onclick="mutilacion('mutilación')">15
+													Mutilaciones</td>
+												<td><input name="antpat" id="malfPer" type="checkbox" onclick="malformacion()">16
+													Malformaciones
+												</td>
+										</tr>
+										<tr>
+												<td><input name="antpat" id="estPer" type="checkbox" onclick="hepatitis('estrabismo')">17
+													Estrabismo</td>
+												<td> <input name="antpat" id="sifPer" type="Checkbox" onclick="hepatitis('sífilis')">18
+													Sífilis
+												</td>
+												<td> <input name="antpat" id="diabPer" type="Checkbox" onclick="hepatitis('diabetes')">19
+													Diabetes mellitus</td>
+												<td> <input name="antpat" id="hasPer" type="Checkbox"
+														onclick="hepatitis('hipertensión arterial')">20 Hipertensión
+													arterial</td>
+										</tr>
+										<tr>
+												<td> <input name="antpat" id="colePer" type="Checkbox" onclick="colecistitis()">21 Colecistits
+												</td>
+												<td> <input name="antpat" id="eIsqPer" type="Checkbox"
+														onclick="hepatitis('enfermedad isquémica')">22 Enfermedades
+													isquémicas</td>
+												<td> <input name="antpat" id="bronPer" type="Checkbox"
+														onclick="hepatitis('bronquitis crónica')">23 Bronquitis
+													crónica
+												</td>
+												<td> <input name="antpat" id="apePer" type="Checkbox" onclick="apendicitis()">24 Apendicitis
+												</td>
+										</tr>
+										<tr>
+												<td> <input name="antpat" id="paluPer" type="Checkbox"
+														onclick="hepatitis('paludismo o malaria')">25 Paludismo o
+													malaria
+												</td>
+												<td> <input name="antpat" id="tirPer" type="Checkbox" onclick="hepatitis('hipotiroidismo')">26
+													Hipotiroidismo</td>
+												<td> <input name="antpat" id="hiperTir" type="checkbox"
+														onclick="hepatitis('hipertiroidismo')">27 Hipertiroidismo</td>
+												<td> <input name="antpat" id="bocio" type="checkbox" onclick="hepatitis('Bocio')">28 Bocio
+												</td>
+										</tr>
+										<tr>
+												<td> <input name="antpat" id="cancer" type="checkbox" onclick="hepatitis('cáncer')">29
+													Oncológicos</td>
+												<td> <input name="antpat" id="transPer" type="Checkbox" onclick="transfusion()">30
+													Transfusiones
+													hemáticas</td>
+												<td><input name="antpat" id="otrPer" type="checkbox" onclick="otrasPat()">31 Otras</td>
+												<td><input name="antpat" id="noPer" type="checkbox" onclick="niegaPat()">32 Niega antecedentes
+												</td>
+										</tr>
+									</table>
+								</h5>
+							</form>
+							<textarea name="antecedentes" id="antecedentesP" rows="6" cols="130" placeholder="Resumen de antecedentes personales de interes"></textarea>
+						</section>
+						<section id="antHig">
+							<form name="antHig" method="get" action="procesar:php">
+								<h3><b>4.-Condiciones dietéticas, higienicas y habitacionales</b></h3>
+								<h5>Favor de palomear las siguientes posibilidades de adicciones, habitación, higiene,
+									nutrición, actividad física etc.:
+									<div id="Adicciones">
+										<table>
+											<p>Adicciones:</p>
+											<td><input name="adicc" id="tabaco" type="checkbox"
+												onclick="adiccion('tabaquismo', 'cigarrillos,puros, pipa etc')">1.-Tabaco
+											</td>
+											<td><input name="adicc" id="alcohol" type="checkbox"
+												onclick="adiccion('alcoholismo', 'destilados, cerveza, pulque etc.')">2.-Alcohol
+											</td>
+											<td><input name="adicc" id="otras" type="checkbox"
+												onclick="adiccion('otras adicciones','cocaina, opioides,cannabis etc.')">3.-Otras
+											</td>
+											<td><input name="adicc" id="Medicam" type="radio"
+												onclick="adiccion('medicina', 'corticoesteroide, bezodiacepinas, AINES etc.')">4.-Medicamentos
+											</td>
+										</table>
+									</div>
+									<div id="habitat">
+										<table>
+											<tr>
+												<th>Medio habitacional:</th>
+												<td><input name="medHab" id="MedHab1" type="radio" onclick="medioH('en el campo')">1.-En el
+													campo</td>
+												<td><input name="medHab" id="MedHab2" type="radio" onclick="medioH('en medio rural')">2.-En
+													medio rural</td>
+												<td><input name="medHab" id="MedHab3" type="radio"
+														onclick="medioH('en medio suburbano')">3.-En
+													medio suburbano</td>
+												<td><input name="medHab" id="MedHab4" type="radio" onclick="medioH('en medio citadino')">4.-En
+													medio urbano o citadino</td>
+											</tr>
+										</table>
+									</div>
+									<div id="construccion">
+										<table>
+											<tr>
+												<th>Construcción de la Habitación:</th>
+												<td><input name="casa" id="ConsHab1" type="radio" onclick="matCons('cartón')">2.-De cartón ó
+													madera</td>
+												<td><input name="casa" id="ConsHab2" type="radio" onclick="matCons('adobe')">7.-De adobe</td>
+												<td><input name="casa" id="ConsHab3" type="radio"
+														onclick="matCons('concreto sin baño intradomiciliarios')">12.-Concreto sin baño
+													intradomiciliario</td>
+												<td><input name="casa" id="ConsHab4" type="radio"
+														onclick="matCons('concreto con baño intradomiciliarios')">17.-Concreto con baño
+													intradomiciliario</td>
+											</tr>
+										</table>
+									</div>
+									<div id="convivencia">
+										<table>
+											<tr>
+												<th>Convivencia:</th>
+												<td><input name="convi" id="conv" type="checkbox"
+														onclick="convive('animales de origen selvático','monos,reptiles,felinos etc.')">1.-Con
+													animales de origen silvestre</td>
+												<td><input name="convi" id="Conv1" type="checkbox"
+														onclick="convive('animales de granja','puercos, reses, gallinas etc.')">2.-Con
+													animales de granja</td>
+												<td><input name="convi" id="Conv2" type="checkbox"
+														onclick="convive('animales domesticos','perros gatos etc.')">3.-Con
+													animales domésticos</td>
+												<td><input name="convi" id="Conv3" type="checkbox" onclick="conviveHac()">4.-Sin animales ni
+													mascotas</td>
+											</tr>
+										</table>
+									</div>
+									<div id="higiene">
+										<table>
+											<tr>
+												<th>Higiene personal:</th>
+												<td><input name="anthig" id="HigPer1" type="radio" onclick="lavaB()"
+														value="deficiente con promiscuidad y hacinamiento">1.-promiscuidad y ascinamiento</td>
+												<td><input name="anthig" id="HigPer2" type="radio" onclick="lavaM()"
+														value="deficiente con hacinamiento sin promiscuidad">2.-promiscuidad sin asinamiento</td>
+												<td><input name="anthig" id="HigPer3" type="radio" onclick="lavaC()"
+														value="deficiente sin promiscuidad ní hacinamiento">3.-Sin ascinamiento ni promiscuidad
+													pero
+													deficiente</td>
+												<td><input name="anthig" id="ropa3" type="radio" onclick="lavaR()"
+														value="Adecuada">4.-Adecuada
+												</td>
+											</tr>
+										</table>
+									</div>
+									<div id="dieta">
+										<table>
+											<tr>
+												<th>Dieta:</th>
+												<td><input name="dieta" id="DietaP1" type="radio" onclick="tdieta('t1')">1.-Dieta variada y
+													balanceada</td>
+												<td><input name="dieta" id="DietaP2" type="radio" onclick="tdieta('t2')">2.-Dieta con
+													predominio
+													de carbohidratos
+												</td>
+												<td><input name="dieta" id="DietaP3" type="radio" onclick="tdieta('t3')">3.-Dieta con
+													predominio
+													de grasas</td>
+												<td><input name="dieta" id="DietaP4" type="radio" onclick="tdieta('t4')">4.-Dieta con
+													predominio
+													de proteinas</td>
+											</tr>
+										</table>
+									</div>
+									<div id="sexual">
+										<table>
+											<tr>
+												<th>Sexualidad:</th>
+												<td><input name="sexo" id="sex1" type="radio" onclick="tsexo('s1')">Célibe
+												</td>
+												<td><input name="sexo" id="sex2" type="radio" onclick="tsexo('s2')">Heterosexual</td>
+												<td><input name="sexo" id="sex3" type="radio" onclick="tsexo('s3')">Homosexual</td>
+												<td><input name="sexo" id="sex4" type="radio" onclick="tsexo('s4')">Bisexual</td>
+											</tr>
+										</table>
+									</div>
+									<div id="Ejercicio">
+										<table>
+											<tr>
+												<th>Actividad física:</th>
+												<td><input name="actF" id="act0" type="radio" onclick="deporte('d1')">Nula </td>
+												<td><input name="actF" id="act1" type="radio" onclick="deporte('d2')">Una hora a la semana, un
+												día
+												</td>
+												<td><input name="actF" id="act2" type="radio" onclick="deporte('d3')">Tres horas a la semana, un
+												día, dos o tres días</td>
+												<td><input name="actF" id="act3" type="radio" onclick="deporte('d4')">Más de tres horas a la
+												semana, tres días</td>
+												<td><input name="actF" id="act4" type="radio" onclick="deporte('d5')">Diario más de una hora al
+												día</td>
+											</tr>
+										</table>
+									</div>
+									<br>
+								</h5>
+								<textarea name="antecedentesH" id="antecedentesH" rows="6" cols="120"
+									placeholder="Resumen de antecedentes personales higiénicos, dietéticos, etc."></textarea>
+							</form>
+						</section>
+						</div
+						<section id="escolar">
+						<form name="escolar" method="get" action="procesar:php"><br>
+							<b>5.-Nivel de escolaridad:
+								<h5>Favor de palomear los siguientes niveles máximos de estudios </h5>
+							</b>
+							<table>
+								<tr>
+									<td>Nula</td>
+									<td>Básica</td>
+									<td>Media</td>
+								</tr>
+								<tr>
+										<td><input name="EscO" id="esNul" type="radio" onclick="tipescolar('tes0')">00 Nula (no sabe leer
+											ni
+											escribir)</td>&nbsp;
+										<td><input name="EscO" id="escPrimI" type="radio" onclick="tipescolar('tes3')"> 03Primaria
+											incompleta</td>&nbsp;
+										<td><input name="EscO" id="escBach" type="radio" onclick="tipescolar('tes6')">06 Secundaria
+											completa
+										</td>&nbsp;&nbsp;
+								</tr>&nbsp;&nbsp;
+								<tr>
+										<td><input name="EscO" id="escAlf1" type="radio" onclick="tipescolar('tes1')">
+											01 Nula (pero sabe leer)</td>&nbsp;
+										<td><input name="EscO" id="escPrim" type="radio" onclick="tipescolar('tes4')">
+											04 Primaria completa</td>&nbsp;
+										<td><input name="EscO" id="escCarrYec" type="radio" onclick="tipescolar('tes7')">07 Preparatoria
+											incompleta</td>&nbsp;
+										&nbsp;
+								</tr>&nbsp;&nbsp;
+								<tr>
+										<td><input name="EscO" id="escAlf2" type="radio" onclick="tipescolar('tes2')">
+											02 Nula (pero sabe leer y escribir)</td>&nbsp;
+										<td><input name="EscO" id="escBachI" type="radio" onclick="tipescolar('tes5')"> 05 Secundaria
+											incompleta</td>&nbsp;
+										<td><input name="EscO" id="escLic" type="radio" onclick="tipescolar('tes8')">08 Preparatoria
+											completa</td>&nbsp;
+										&nbsp;
+								</tr>
+							</table><br>
+							<table id="Profesion"><b>
+									<tr> Educación profesional:</tr>
+									<td> <input type="checkbox" name="EduA" id="escTec" value="carrera técnica">&nbsp;Carrera(s)
+										técnica(s)
+									</td>&emsp;
+									<td> <input type="checkbox" name="EduA" id="escU" value="licenciatura">&nbsp;Licenciatura(s)
+										Universitaria(s)</td>&emsp;
+									<td> <input type="checkbox" name="EduA" id="escD" value="diplomado">&nbsp;Diplomado(es)</td>
+								</b>
+							</table>
+							<table id="posgrado"><b>
+									<td> <input type="checkbox" name="EduA" id="escE" value="especialidad">&nbsp;Especialidad(es)</td>
+									&emsp;
+									<td> <input type="checkbox" name="EduA" id="escM" value="maestría">&nbsp;Maestria(s)</td>&emsp;
+									<td> <input type="checkbox" name="EduA" id="escDoc" value="doctorado">&nbsp;Doctorado(s)</td>&emsp;
+									<td> <input type="checkbox" name="EduA" id="escPDoc" value="posdoctorado">&nbsp;Posdoctorado(s)</td>
+									<br>
+								</b>
+							</table>
+							<button type="Button" id="btnEduca" onclick="profesional()">Oprima aquí sí se agregaran estudios
+								profesionales</button>
+						</form>
+					</section>
+          <div id="Ocupación">
+						<div id="laboral">
+							<p><b>¿El ambiente de su paciente presenta alguna de las siguientes comorbilidades?</b></p>
+							<table>
+								<tr>
+									<th>Inhalación</th>
+									<td><input type="checkbox" name="RiesgoL" id="polvo" value="polvo">Polvo</td>
+									<td><input type="checkbox" name="RiesgoL" id="algodon" value="algodón">Algodón</td>
+									<td><input type="checkbox" name="RiesgoL" id="humo" value="humo">Humo</td>
+									<td><input type="checkbox" name="RiesgoL" id="asfalto" value="asfalto">Asfalto</td>
+									<td><input type="checkbox" name="RiesgoL" id="solventes" value="solventes">Solventes</td>
+									<td><input type="checkbox" name="RiesgoL" id="hidrocarburos" value="hidrocarburos">hidrocarburos</td>
+								</tr>
+							</table>
+							<table>
+								<tr>
+									<th>Exposición ambiental</th>
+									<td><input type="checkbox" name="RiesgoL" id="ruido" value="ruido">Ruido</td>
+									<td><input type="checkbox" name="RiesgoL" id="calor" value="calor">Calor</td>
+									<td><input type="checkbox" name="RiesgoL" id="frio" value="frio">Frio</td>
+									<td><input type="checkbox" name="RiesgoL" id="humedad" value="humedad">Humedad</td>
+									<td><input type="checkbox" name="RiesgoL" id="Radiaciones" value="" radiaciones>Radiaciones</td>
+									<td><input type="checkbox" name="RiesgoL" id="intemperie" value="intemperie">Intemperie</td>
+								</tr>
+							</table>
+							<table>
+								<tr>
+									<th>Actividad</th>
+									<td><input type="checkbox" name="RiesgoL" id="sedentarismo" value="sedentarismo">Sedentarismo</td>
+									<td><input type="checkbox" name="RiesgoL" id="stress" value="estress">Estrés</td>
+									<td><input type="checkbox" name="RiesgoL" id="barotrauma" value="barotrauma">Barotrauma</td>
+									<td><input type="checkbox" name="RiesgoL" id="polenes" value="polenes">Polenes o floración</td>
+									<td><input type="checkbox" name="RiesgoL" id="riesgos" value="violencia">Riesgos</td>
+									<td><input type="checkbox" name="RiesgoL" id="infeccion" value="sepsis">Infecciones</td>"
+								</tr>
+							</table>
+							<p><button type="button" id="btnLaboral" onclick="laboral()">oprima para completar factores de riesgo
+									ambiental
+                </button></p>
+							<textarea name="antecedentes" id="antecedentesPdCL" rows="3" cols="120" placeholder="Resumen de factores de comorbilidad laboral">
+							</textarea>
+						</div>
+						<section>
+							<form name="padAct" method="get" action="procesar:algo">
+								<div id="Interrogatorio">
+
+
+
+					
+				
+
+				<section>
+					<form name="padAct"method="get" action="procesar:algo">
+						<h3>6.-Señale sintomatología existente,(Interrogatorio)</h3>
+						<h5> <textarea name="padAct"placeholder="Escriba aquí su resumen" cols="100"rows="5"></textarea>
+						</h5>						
+					</form>
+				</section><br>
+				<h3><b>7.-Examen físico:</b></h3>					
+				<div id="sigVita">
+								<h5>Signos vitales:
+									<table>
+											<tr>
+												<td>Temperatura&nbsp;<input type="text" id="tempPac"></td>
+												<td>Frecuencia Cardiaca.&nbsp;<input type="text" id="fCPac"></td>
+												<td>Frecuencia Respiratoria&nbsp;<input type="text" id="fRPac"></td>
+												<td>T.A.Sistólica.&nbsp;<input type="text" id="tA1Pac"></td>
+												<td>T.A.Diastólica.&nbsp;<input type="text" id="tA2Pac"></td>
+												<td>Saturación de O2&nbsp;<input type="text" id="satO2"></td>
+												<td>Grupo y rH.&nbsp;<input type="text" id="GpoSPac"></td>
+												<td>Peso en Kg.&nbsp;<input type="text" id="pesPac"></td>
+												<td>Estatura en M.&nbsp;<input type="text" id="estPac"></td>
+											</tr>
+									</table>
+								</h5>
+						<button type="button" id="btnSigVit" onclick="exploraSig()">Para hacer análisis de signos vitales oprima aquí</button><br>
+						<textarea name="exploracion" placeholder="Escriba aquí su resumen" id="txtExploracion" cols="100" rows="5"></textarea>		
+				</section>
+
+
+
+
+
+
+
+
+        <hr>
+            <br/><br/>
+        <input type="radio" name="inmPer0" id = "vacPerm"/><b>&iquest;El esquema de inmunizaciones est&aacute; completo?</b>&nbsp;&nbsp;
+        <input type="radio" name="inmPer1" id = "vacPerm"/><b>&iquest;est&aacute; incompleto?</b>&nbsp;&nbsp;
+        <input type="radio" name="inmPer2" id = "vacPerm"/><b>&iquest;est&aacute; ausente?</b>
+      </h4>
+      <h4><b> Califique el estado nutricional </b>
+        <input type="radio" name="eNut0"/>Normal&nbsp;|
+        <input type="radio" name = "eNut1"/>Desnutrici&oacute;n leve &nbsp;|
+        <input type="radio" name= "eNut2"/>Desnutrici&oacute;n Moderada &nbsp;|
+        <input type="radio" name="eNut3"/>Desnutrici&oacute;n severa &nbsp;|
+        <input type="radio" name="eNut4"/>Sobrepeso &nbsp;|
+        <input type="radio" name="eNut5"/>Obesidad&nbsp;|</br>
+        Comentario<input type="text" name eNut size ="145"/>&nbsp;|</br>
+        <b> Califique la agudeza visual </b>
+        <input type="text" name eVis size ="4" value = "20/">ojo derecho&nbsp;|
+        <input type="text" name eVis size ="4" value = "20/">ojo izquierdo &nbsp;|
+        <input type="radio" name="eVis"/>Normal &nbsp;|
+        <input type="radio" name="eVis" id = "eVis"/>Disminuida &nbsp;|
+        <input type="radio" name="eVis" id = "eVis"/>Usa lentes &nbsp;|
+        <input type="radio" name="eVis" id = "eVis"/>Otras&nbsp;|</br>
+        Comentario<input type="text" name eNut size ="145"/>&nbsp;|</br>
+        <b> Califique la agudeza auditiva </b>
+        <input type="radio" name="eNut" id = "eNut"/>Normal&nbsp;|
+        <input type="radio" name="eNut" id = "eNut"/>Disminuida &nbsp;|
+        <input type="radio" name="eNut" id = "eNut"/>Pr&oacute;tesis &nbsp;|
+        <input type="radio" name="eNut" id = "eNut"/>Otras &nbsp;|
+        <input type="radio" name="eNut" id = "eNut"/>O&iacute;do derecho &nbsp;|
+        <input type="radio" name="eNut" id = "eNut"/>O&iacute;do izquierdo&nbsp;|</br>
+        Comentario<input type="text" name eNut size ="145"/>&nbsp;|</br>       
+        <b>Califique situaci&oacute;n gastroenteral </b>
+        <input type="radio" name="eGas" id = "eGas"/>Normal&nbsp;|
+        <input type="radio" name="eGas" id = "eGas"/>Diarreas  &nbsp;|
+        <input type="radio" name="eGas" id = "eGas"/>Parasitosis &nbsp;|
+        <input type="radio" name="eGas" id = "eGas"/>Otra &nbsp;|</br>
+        <b>Comentario<input type="text" name eNut size ="145"/>&nbsp;|</b></br>    
+        <b> Califique los problemas del desarrollo </b>
+        <input type="radio" name="eAu" id = "ePbd"/>Maltrato&nbsp;|
+        <input type="radio" name="eAu" id = "ePbd"/>Problemas de conducta &nbsp;|
+        <input type="radio" name="eAu" id = "ePbd"/>Problemas de aprendizaje &nbsp;|
+        <input type="radio" name="eAu" id = "ePbd"/>Problemas de lenguaje &nbsp;|</br>
+        <b>Comentario<input type="text" name eAu size ="145"/>&nbsp;|</b></br>
+        <b> Califique situaci&oacute;n cardiol&oacute;gica </b>
+        <input type="radio" name="eAu" id = "ePCAR"/>Normal&nbsp;|
+        <input type="radio" name="eAu" id = "ePCAR"/>Soplo fisiol&oacute;gico &nbsp;|
+        <input type="radio" name="eAu" id = "ePCAR"/>Soplo org&aacute;nico &nbsp;|
+        <input type="radio" name="eAu" id = "ePCAR"/>Arritmias &nbsp;|</br>
+        Comentario<input type="text" name eNut size ="145"/>&nbsp;|</br>   
+        <b> Califique la situaci&oacute;n dermatol&oacute;gica </b>
+        <input type="radio" name="eDer" id = "eDeN"/>Normal&nbsp;|
+        <input type="radio" name="eDer" id = "eDeP"/>Piodermatitis &nbsp;|
+        <input type="radio" name="eDer" id = "eDeV"/>Verrugas Vulgares &nbsp;|
+        <input type="radio" name="eDer" id = "eDePe"/>Pediculosis &nbsp;|
+        <input type="radio" name="eDer" id = "eDePi"/>Pitiriasis Alba &nbsp;|
+        <input type="radio" name="eDer" id = "eDeMi"/>Micosis&nbsp;|</br>
+        <input type="radio" name="eDer" id = "eDeE"/>Escabiasis&nbsp;|</br>
+        Comentario<input type="text" name eDer size ="145"/>&nbsp;|</br>
+      
+        <b> Califique la situaci&oacute;n m&uacute;sculo esquel&eacute;tica </b>
+        <input type="radio" name="eMuEr" id = "eMuEn"/>Normal&nbsp;|
+        <input type="radio" name="eMuE" id = "eMuEMs"/>Alteraci&oacute;n de Miembro superior &nbsp;|
+        <input type="radio" name="eMuE" id = "eMuEDc"/>Desviaci&oacute;n de columna &nbsp;|
+        <input type="radio" name="eMuE" id = "eMuRo"/>Rodilla en varo/valgo &nbsp;|
+        <input type="radio" name="eMuE" id = "eMuPie"/>Pie plano &nbsp;|
+        <input type="radio" name="eMuE" id = "eMuETr"/>En tratamiento&nbsp;|</br>
+        Comentario<input type="text" name eMuE size ="145"/>&nbsp;|</br>
+        
+        <b> Califique el estado respiratorio </b>
+        <input type="radio" name="enOt" id = "enOt"/>Normal&nbsp;|
+        <input type="radio" name="enOt" id = "enOt"/>Resfriado &nbsp;|
+        <input type="radio" name="enOt" id = "enOt"/>Amigdalas hipertr&oacute;ficas &nbsp;|
+        <input type="radio" name="enOt" id = "enOt"/>Otitis &nbsp;|
+        <input type="radio" name="enOt" id = "enOt"/>Bronquitis &nbsp;|
+        <input type="radio" name="enOt" id = "enOt"/>Asma&nbsp;|
+        <input type="radio" name="enOt" id = "enOt"/>Otras&nbsp;|</br>
+        Comentario<input type="text" name eNut size ="145"/>&nbsp;|<br>
+            
+        <b> Otras patolog&iacute;as </b><br>
+        Enfermedad <br><input type="text" name enOt1 size ="145"/>&nbsp;<br/>
+        Enfermedad<br><input type="text" name enOt2 size ="145"/>&nbsp;<br/>
+        Enfermedad<br><input type="text" name enOt3 size ="145">/&nbsp;<br/>
+        Enfermedad<br><input type="text" name enOt4 size ="145"/>&nbsp;
+      </h4>
+      <h3 align = "center">Salud Bucal</h3>
+      <img src ="../Imagenes/Odontograma.png" width = "437" heigth="229" align = "right">
+      <h4><b> Califique situación dental de dientes temporales </b>
+        Concepto:&nbsp;
+        <input name="eDenT"  type = "checkbox"/>A -Diente sano&nbsp;|
+        <input name="eDenT"  type = "checkbox"/>B -Diente cariado  &nbsp;|
+        <input name="eDenT"  type = "checkbox"/>C -Diente obturado y cariado &nbsp;|
+        <input name="eDenT"  type = "checkbox"/>D -Diente obturado sin caries<br>
+        <input name="eDenT"  type = "checkbox"/>E -Diente ausente  &nbsp;|
+        <input name="eDenT"  type = "checkbox"/>F -Paradontopat&iacute;as &nbsp;|
+        <input name="eDenT"  type = "checkbox"/>G -Maloclusi&oacute;n &nbsp;|
+        Comentario<input type="text" name eNut size ="75"><br>
+        <b> Califique situaci&oacute;n dental de dientes permanentes </b>
+        Concepto:&nbsp;
+        <input name="eDenP"  type = "checkbox"/>1 Diente sano&nbsp;|
+        <input name="eDenP" type = "checkbox"/>2 Diente cariado  &nbsp;|
+        <input name="eDenP"  type = "checkbox"/>3 Diente obturado y cariado &nbsp;|
+        <input name="eDenP"  type = "checkbox"/>4 Diente obturado sin caries <br>
+        <input name="eDenP"  type = "checkbox"/>5 Diente ausente&nbsp;|
+        <input name="eDenp" type = "checkbox"/>6 Paradontopat&iacute;as &nbsp;|
+        <input name="eDenp" type = "checkbox"/>7 Maloclusi&oacute;n &nbsp;|
+        Comentario<input type="text" name eNut size ="75">&nbsp;|
+      </h4>
+      <h2 align = "center" ><b>Vigencia de documento</b></h2>
+      <form id="miFormulario">
+        <h3 align = "center" ><b>Del día</b> 
+          <input type="date" name="enOt6"  size ="14">&nbsp;&nbsp;
+          Hasta el día<input type="text" name="enOt6" size ="14">
+        </h3> 
+      </form>
+      Se considera clínicamente apto para: &nbsp
+      <input name="enSano"  type = "checkbox" id="iraE"/> asistir a la escuela, &nbsp;&nbsp;
+      <input name="enSano"  type = "checkbox" id="acFis"/>realizar actividades físicas<br/>
+      5.-Diagn&oacute;stico <input type="text" name="enDXOt"  size ="145"><br/>
+      Observaciones<input type="text" name=" enObs" size ="145"><br/>
+      <p>6-.Seguridad Social </p>
+      <div id="salud">
+        <input name="recPac"  type = "checkbox"/>S.S.P.D.F.
+        <input name="recPac"  type = "checkbox"/>S.M.Y.U.D.F.
+        <input name="recPac"  type = "checkbox"/>I.S.S.S.T.E.
+        <input name="recPac"  type = "checkbox"/>S.E.P. 
+        <input name="recPac"  type = "checkbox"/>D.I.F.D.F.
+        <input name="recPac"  type = "checkbox"/>I.M.S.S.
+        <input name="recPac"  type = "checkbox"/>OTRAS. 
+      </div>
+      </br><br/><br/>
+      CONCLUSIONES<input name="cONCpAC" type="text" size ="145"><br/><br/><br/>
+	  <h4><p id="nomMed">Nombre del médico </p></h4>
+		<h6><label id="datosMed"></label> &nbsp;Especialista en: &nbsp;<label id="especialidad"></label><br>
+			Domicilio &nbsp;<label id="domicilio1"></label><br>
+			&nbsp;Firma</b><br><br>
+			<hr><br>
+		</h6>
+		<div id="SeccImpr">
+      		<a name="Imp">
+        		<button type="button" id="btnImpresion" onclick="imprimeB()">Imprimir documento o respaldar como *.pdf</button>
+      		</a>
+    	</div>
+  </body>	
+</html>			
