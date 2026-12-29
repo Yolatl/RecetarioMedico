@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Exportador seguro de IndexedDB</title>
+</head>
+<body>
+  <h1>Exportador seguro de IndexedDB</h1>
+  <p>Ejecute esta herramienta con datos sinteticos antes de usar datos reales.</p>
+  <button id="exportar" type="button">Exportar bases conocidas</button>
+  <pre id="resultado"></pre>
+
+  <script>
+    const sources = [
+      { database: "basedeDePersonas", store: "personaE" },
+      { database: "basedeFarms", store: "farmMedic" },
+      { database: "basedeSV", store: "SignosV" },
+    ];
+
+    function readStore(databaseName, storeName) {
+      return new Promise((resolve, reject) => {
+        const request = indexedDB.open(databaseName);
+
+        request.onerror = () => {
+          reject(new Error("No se pudo abrir " + databaseName));
+        };
+
+        request.onsuccess = (event) => {
+          const database = event.target.result;
+          if (!database.objectStoreNames.contains(storeName)) {
+            database.close();
+            resolve([]);
+            return;
+          }
+
+          const transaction = database.transaction(storeName, "readonly");
+          const store = transaction.objectStore(storeName);
+          const records = store.getAll();
+
+          records.onsuccess = () => {
+            database.close();
+            resolve(records.result);
+          };
+          records.onerror = () => {
+            database.close();
+            reject(new Error("No se pudo leer " + databaseName + "/" + storeName));
+          };
+        };
+      });
+    }
+
+    document.getElementById("exportar").addEventListener("click", async () => {
+      const result = {
+        exportedAt: new Date().toISOString(),
+        databases: {},
+      };
+
+      for (const source of sources) {
+        try {
+          const records = await readStore(source.database, source.store);
+          result.databases[source.database] = {
+            [source.store]: records,
+          };
+        } catch (error) {
+          result.databases[source.database] = {
+            error: error.message,
+          };
+        }
+      }
+
+      const text = JSON.stringify(result, null, 2);
+      document.getElementById("resultado").textContent =
+        "Registros exportados: " +
+        Object.values(result.databases)
+          .reduce((total, database) => {
+            const records = Object.values(database)[0];
+            return total + (Array.isArray(records) ? records.length : 0);
+          }, 0);
+
+      const blob = new Blob([text], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "indexeddb-migration-" + new Date().toISOString().slice(0, 10) + ".json";
+      link.click();
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
