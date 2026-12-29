@@ -1,5 +1,6 @@
 # Datos clinicos y respaldos locales
 *.json
+!docs/*.json
 *backup*
 *respaldo*
 *Backup*

@@ -1,0 +1,1110 @@
+[
+  {
+    "page": "BdRecetas/BuscaFarm2.html",
+    "lines": 23,
+    "scripts": [
+      "BuscaFarm2.js"
+    ],
+    "stylesheets": [
+      "BuscaFarm3.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/BuscaFarm3.html",
+    "lines": 19,
+    "scripts": [
+      "BuscaFarm3.js"
+    ],
+    "stylesheets": [
+      "BuscaFarm3.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/Farmacia.html",
+    "lines": 76,
+    "scripts": [
+      "farmacia3.js"
+    ],
+    "stylesheets": [
+      "Botiquin.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/Farmacia2.html",
+    "lines": 77,
+    "scripts": [
+      "farmacia2.js"
+    ],
+    "stylesheets": [
+      "Botiquin.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/FarmaciaU.html",
+    "lines": 59,
+    "scripts": [
+      "farmacia3.js"
+    ],
+    "stylesheets": [
+      "farmacia.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/Importador.html",
+    "lines": 20,
+    "scripts": [
+      "Importador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/ImportadorFetch.html",
+    "lines": 32,
+    "scripts": [],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/Los Farmacos.html",
+    "lines": 33,
+    "scripts": [],
+    "stylesheets": [
+      "../css/estiloIndexF.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/Receta.html",
+    "lines": 29,
+    "scripts": [
+      "farmacia4.js"
+    ],
+    "stylesheets": [
+      "farmacia4.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/RecetarB.html",
+    "lines": 29,
+    "scripts": [
+      "RecetarB.js"
+    ],
+    "stylesheets": [
+      "RecetarB.css"
+    ]
+  },
+  {
+    "page": "BdRecetas/RecuperaDatosBD.html",
+    "lines": 19,
+    "scripts": [
+      "Recuperador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "boot/css/RitmosRECG.html",
+    "lines": 0,
+    "scripts": [],
+    "stylesheets": []
+  },
+  {
+    "page": "ControlesMedicos/IndRecetariios.html",
+    "lines": 54,
+    "scripts": [],
+    "stylesheets": [
+      "../css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "ControlesMedicos/Metabo.html",
+    "lines": 48,
+    "scripts": [
+      "SigVit.js"
+    ],
+    "stylesheets": [
+      "SigVit.css"
+    ]
+  },
+  {
+    "page": "ControlesMedicos/RecuperaDatosBD.html",
+    "lines": 19,
+    "scripts": [
+      "Recuperador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "ControlesMedicos/SignosV.html",
+    "lines": 46,
+    "scripts": [
+      "SigVit.js"
+    ],
+    "stylesheets": [
+      "SigVit.css"
+    ]
+  },
+  {
+    "page": "css/ControlesMedicos/IndRecetariios.html",
+    "lines": 54,
+    "scripts": [],
+    "stylesheets": [
+      "../css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "css/ControlesMedicos/Metabo.html",
+    "lines": 48,
+    "scripts": [
+      "SigVit.js"
+    ],
+    "stylesheets": [
+      "SigVit.css"
+    ]
+  },
+  {
+    "page": "css/ControlesMedicos/RecuperaDatosBD.html",
+    "lines": 19,
+    "scripts": [
+      "Recuperador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "css/ControlesMedicos/SignosV.html",
+    "lines": 46,
+    "scripts": [
+      "SigVit.js"
+    ],
+    "stylesheets": [
+      "SigVit.css"
+    ]
+  },
+  {
+    "page": "css/RitmosRECG.html",
+    "lines": 0,
+    "scripts": [],
+    "stylesheets": []
+  },
+  {
+    "page": "Dietas/._Dieta800Kc.html",
+    "lines": 7,
+    "scripts": [],
+    "stylesheets": []
+  },
+  {
+    "page": "Dietas/Complementario.html",
+    "lines": 133,
+    "scripts": [
+      "../JS/haceDatosB5.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/Dieta1000Kc.html",
+    "lines": 320,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/Dieta1200Kc6d.html",
+    "lines": 384,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/Dieta1500Kc.html",
+    "lines": 488,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/Dieta1800.html",
+    "lines": 235,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/Dieta2000Kc.html",
+    "lines": 575,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/Dieta2200Kc.html",
+    "lines": 524,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/Dieta800Kc.html",
+    "lines": 260,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/DietaPrueba.html",
+    "lines": 64,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/EdoNut1.html",
+    "lines": 257,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/FormatoDieta1800KparaCirrotico.html",
+    "lines": 122,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/FormatoDieta1800KParaNefropata.html",
+    "lines": 124,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/FormatoDietaAltoResiduo.html",
+    "lines": 105,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/FormatoRecAcidoPéptico.html",
+    "lines": 111,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Dietas/FormatoRecAcidoUr.html",
+    "lines": 106,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/EjercicioColDorsal.html",
+    "lines": 64,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio1.html",
+    "lines": 67,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio10.html",
+    "lines": 66,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio12.html",
+    "lines": 67,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio14.html",
+    "lines": 67,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio16.html",
+    "lines": 68,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio17.html",
+    "lines": 59,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio18.html",
+    "lines": 69,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio19.html",
+    "lines": 67,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio20.html",
+    "lines": 66,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio3.html",
+    "lines": 58,
+    "scripts": [
+      "../JS/Funciones..js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio5.html",
+    "lines": 65,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Ejercicios/FormatoEjercicio7.html",
+    "lines": 64,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Electrocardiograma/ElectroC.HTML",
+    "lines": 232,
+    "scripts": [
+      "ElectroC.js"
+    ],
+    "stylesheets": [
+      "ElectroC.css"
+    ]
+  },
+  {
+    "page": "Electrocardiograma/imagenesECG/FibrilacioAu.html",
+    "lines": 12,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "Electrocardiograma/imagenesECG/RitmosAECG.html",
+    "lines": 12,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "Electrocardiograma/imagenesECG/RitmosRECG.html",
+    "lines": 13,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/BuscaFarm.html",
+    "lines": 25,
+    "scripts": [
+      "BuscaFarm.js"
+    ],
+    "stylesheets": [
+      "farmacia.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/BuscaFarm2.html",
+    "lines": 23,
+    "scripts": [
+      "BuscaFarm.js"
+    ],
+    "stylesheets": [
+      "farmacia3b.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/BuscaFarm3.html",
+    "lines": 19,
+    "scripts": [
+      "BuscaFarm3.js"
+    ],
+    "stylesheets": [
+      "BuscaFarm3.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/Farmacia.html",
+    "lines": 78,
+    "scripts": [
+      "farmacia3.js"
+    ],
+    "stylesheets": [
+      "Botiquin.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/FarmaciaU.html",
+    "lines": 59,
+    "scripts": [
+      "farmacia3.js"
+    ],
+    "stylesheets": [
+      "farmacia.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/Importador.html",
+    "lines": 20,
+    "scripts": [
+      "Importador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/ImportadorFetch.html",
+    "lines": 32,
+    "scripts": [],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/Los Farmacos.html",
+    "lines": 31,
+    "scripts": [],
+    "stylesheets": [
+      "../css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/Receta.html",
+    "lines": 29,
+    "scripts": [
+      "farmacia4.js"
+    ],
+    "stylesheets": [
+      "farmacia4.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/RecetaComp.html",
+    "lines": 28,
+    "scripts": [
+      "RecetaComp.js"
+    ],
+    "stylesheets": [
+      "farmacia4.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/RecetarioSC.html",
+    "lines": 97,
+    "scripts": [
+      "../JS/haceDatosB5.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB2.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/BdRecetas/RecuperaDatosBD.html",
+    "lines": 19,
+    "scripts": [
+      "Recuperador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/FormatoDeIC.html",
+    "lines": 739,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "EscudoMed.png",
+      "../css/estilosRQ.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/FormatoEscolar3.HTML",
+    "lines": 677,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estilosRQ.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/FormatoNotaDeEnvio.html",
+    "lines": 237,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "EscudoMed.png",
+      "../css/estilosRQ.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/FormatoValoraciónDeRiesgoQuirurgico.html",
+    "lines": 757,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "EscudoMed.png",
+      "../css/estilosRQ.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/HistClin.html",
+    "lines": 599,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "EscudoMed.png",
+      "../css/estilosRQ.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/imagenesECG/FibrilacioAu.html",
+    "lines": 12,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/imagenesECG/RitmosAECG.html",
+    "lines": 12,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "Hoja Hospital/imagenesECG/RitmosRECG.html",
+    "lines": 13,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "imagenesECG/FibrilacioAu.html",
+    "lines": 12,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "imagenesECG/RitmosAECG.html",
+    "lines": 12,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "imagenesECG/RitmosRECG.html",
+    "lines": 13,
+    "scripts": [],
+    "stylesheets": [
+      "css/style.css"
+    ]
+  },
+  {
+    "page": "indDietas.html",
+    "lines": 71,
+    "scripts": [],
+    "stylesheets": [
+      "css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "indEjercicios.html",
+    "lines": 48,
+    "scripts": [
+      "prescribe8.js"
+    ],
+    "stylesheets": [
+      "css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "index.html",
+    "lines": 40,
+    "scripts": [],
+    "stylesheets": [
+      "css/estiloIndexA.css"
+    ]
+  },
+  {
+    "page": "indHojaHospital.html",
+    "lines": 39,
+    "scripts": [
+      "prescribe8.js"
+    ],
+    "stylesheets": [
+      "css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "IndRecetariios.html",
+    "lines": 56,
+    "scripts": [],
+    "stylesheets": [
+      "css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "indRecomendacion.html",
+    "lines": 41,
+    "scripts": [
+      "prescribe8.js"
+    ],
+    "stylesheets": [
+      "css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "InformeCO3.html",
+    "lines": 99,
+    "scripts": [
+      "./JS/Funciones2.js"
+    ],
+    "stylesheets": [
+      "CSS/estiloEN2.css"
+    ]
+  },
+  {
+    "page": "PacRec2/PacRec7.html",
+    "lines": 77,
+    "scripts": [
+      "PacRec7.js"
+    ],
+    "stylesheets": [
+      "PacRec7.css"
+    ]
+  },
+  {
+    "page": "Recetarios/FormatoCarta.html",
+    "lines": 65,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recetarios/formatoParaLaboratorioLibre.html",
+    "lines": 63,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recetarios/IndicacionesEnvioHospital.html",
+    "lines": 342,
+    "scripts": [
+      "../JS/haceDatosB5.js"
+    ],
+    "stylesheets": [
+      "../css/estiloHosp2.css"
+    ]
+  },
+  {
+    "page": "Recetarios/IndicacionesHospital.html",
+    "lines": 110,
+    "scripts": [
+      "../JS/Canalizar.js"
+    ],
+    "stylesheets": [
+      "../css/estiloHosp2.css"
+    ]
+  },
+  {
+    "page": "Recetarios/Recetario5b.html",
+    "lines": 99,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaBB.css"
+    ]
+  },
+  {
+    "page": "Recetarios/Recetario6B.html",
+    "lines": 92,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaBB.css"
+    ]
+  },
+  {
+    "page": "Recetarios/RecetarioBD.html",
+    "lines": 101,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB2.css"
+    ]
+  },
+  {
+    "page": "Recetarios/RecetarioS.html",
+    "lines": 95,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB2.css"
+    ]
+  },
+  {
+    "page": "Recetarios/RecetarioS2.html",
+    "lines": 98,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB2.css"
+    ]
+  },
+  {
+    "page": "Recetarios/RecetarioS3.html",
+    "lines": 39,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaBl.css"
+    ]
+  },
+  {
+    "page": "Recomendaciones/FormatoDeComa.html",
+    "lines": 88,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recomendaciones/FormatoParaHAS.html",
+    "lines": 70,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recomendaciones/FormatoRecColesterol.html",
+    "lines": 127,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recomendaciones/FormatoRecDiabetico.html",
+    "lines": 93,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recomendaciones/FormatoRecEnHepatop.html",
+    "lines": 123,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recomendaciones/FormatoRecEnNefropata.html",
+    "lines": 101,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "Recomendaciones/FormatoRecRespiratorio.html",
+    "lines": 81,
+    "scripts": [
+      "../JS/Funciones.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/edoNut3.html",
+    "lines": 60,
+    "scripts": [
+      "../JS/CalculaPlic.js"
+    ],
+    "stylesheets": [
+      "../css/estiloEN.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/BuscaFarm.html",
+    "lines": 25,
+    "scripts": [
+      "BuscaFarm.js"
+    ],
+    "stylesheets": [
+      "farmacia.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/BuscaFarm2.html",
+    "lines": 23,
+    "scripts": [
+      "BuscaFarm.js"
+    ],
+    "stylesheets": [
+      "farmacia3b.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/BuscaFarm3.html",
+    "lines": 19,
+    "scripts": [
+      "BuscaFarm3.js"
+    ],
+    "stylesheets": [
+      "BuscaFarm3.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/Farmacia.html",
+    "lines": 78,
+    "scripts": [
+      "farmacia3.js"
+    ],
+    "stylesheets": [
+      "Botiquin.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/FarmaciaU.html",
+    "lines": 59,
+    "scripts": [
+      "farmacia3.js"
+    ],
+    "stylesheets": [
+      "farmacia.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/Importador.html",
+    "lines": 20,
+    "scripts": [
+      "Importador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/ImportadorFetch.html",
+    "lines": 31,
+    "scripts": [],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/Los Farmacos.html",
+    "lines": 31,
+    "scripts": [],
+    "stylesheets": [
+      "../css/estiloIndex.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/Receta.html",
+    "lines": 29,
+    "scripts": [
+      "farmacia4.js"
+    ],
+    "stylesheets": [
+      "farmacia4.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/RecetaComp.html",
+    "lines": 28,
+    "scripts": [
+      "RecetaComp.js"
+    ],
+    "stylesheets": [
+      "farmacia4.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/RecetarioSC.html",
+    "lines": 97,
+    "scripts": [
+      "../JS/haceDatosB5.js"
+    ],
+    "stylesheets": [
+      "../css/estiloRecetaB2.css"
+    ]
+  },
+  {
+    "page": "ReporteCheckUp/esquemas/BdRecetas/RecuperaDatosBD.html",
+    "lines": 19,
+    "scripts": [
+      "Recuperador.js"
+    ],
+    "stylesheets": [
+      "estiloIndB.css"
+    ]
+  },
+  {
+    "page": "Respaldos/Respaldo.HTML",
+    "lines": 144,
+    "scripts": [],
+    "stylesheets": []
+  }
+]
