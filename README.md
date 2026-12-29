@@ -2,6 +2,9 @@
 
 Aplicacion web de papeleria dinamica para consultorio medico.
 
+Permite digitalizar recetas, diagnosticos y calculos nutricionales de pacientes
+como apoyo al trabajo del profesional medico.
+
 Incluye formatos de prescripciones, dietas, ejercicios, recomendaciones,
 evaluacion nutricional, hospitalizacion y consulta de medicamentos.
 
